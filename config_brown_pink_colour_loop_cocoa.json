@@ -1,0 +1,682 @@
+{
+ "_comment": "Brown & pink board in the centred-stack style (same as the Coraline edits), ordered by colour as a loop: light blush, dusty and hot pink, berry, dark brown, tan and cream, back to blush, so every photo lands with or right after photos of a similar colour and the last leads into the first. Covers (never smaller than what they cover) and photos landing inside a photo. 47 of the board's 50 photos; no moving pins on this board. Hard cuts on the beat (half-beat bursts at the start); 18.5 s = the TikTok sound twice. Opens on the pink fur coat with the cat. Background: deep cocoa (my pick, from the board's browns, so the pinks glow), thin blush borders.",
+ "name": "brown-and-pink",
+ "version": "v1_colour_loop_cocoa",
+ "vibe": "brown and pink: blush knits, fur, lace, cowboy boots, coffee, cocoa leather",
+ "song": "audio/ref-ny-x2.wav",
+ "_song_comment": "The 9.23 s TikTok sound from the user's reference screen recording, played twice back to back (frame-exact).",
+ "end_at": 18.466666666666665,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 8,
+  "saturation": 0.98,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#4B342B",
+ "border": {
+  "px": 5,
+  "color": "#F3DDD6"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "bp-pink-fur-coat-cat": {
+   "kind": "portrait"
+  },
+  "bp-glossy-lips": {
+   "kind": "beauty"
+  },
+  "bp-bouquet-on-street": {
+   "kind": "flowers"
+  },
+  "bp-striped-knit": {
+   "kind": "knit"
+  },
+  "bp-leopard-ballet-flats": {
+   "kind": "shoes"
+  },
+  "bp-pink-fur-jacket-leopard": {
+   "kind": "outfit"
+  },
+  "bp-lace-and-necklaces": {
+   "kind": "jewelry"
+  },
+  "bp-cookies-on-plate": {
+   "kind": "food"
+  },
+  "bp-glasses-case": {
+   "kind": "accessories"
+  },
+  "bp-pink-sweater-brown-bag": {
+   "kind": "outfit"
+  },
+  "bp-tulle-gown-vanity": {
+   "kind": "editorial"
+  },
+  "bp-pink-fur-leopard-bag": {
+   "kind": "accessories"
+  },
+  "bp-pink-lace-ruffle-top": {
+   "kind": "lace"
+  },
+  "bp-pink-iced-coffees": {
+   "kind": "drink"
+  },
+  "bp-ballet-flats-rows": {
+   "kind": "shoes"
+  },
+  "bp-pink-knits-stack": {
+   "kind": "knit"
+  },
+  "bp-old-book-spines": {
+   "kind": "books"
+  },
+  "bp-fur-coat-coffee-cake": {
+   "kind": "portrait"
+  },
+  "bp-latte-lipstick": {
+   "kind": "drink"
+  },
+  "bp-ruffle-lace-skirt": {
+   "kind": "outfit"
+  },
+  "bp-old-photos-pile": {
+   "kind": "photos"
+  },
+  "bp-taper-candles-flower": {
+   "kind": "decor"
+  },
+  "bp-coat-vogue-bag": {
+   "kind": "accessories"
+  },
+  "bp-pink-jacket-white-bag": {
+   "kind": "outfit"
+  },
+  "bp-pink-lace-up-boots": {
+   "kind": "shoes"
+  },
+  "bp-polka-jacket-mirror": {
+   "kind": "outfit"
+  },
+  "bp-fabric-rolls": {
+   "kind": "fabric"
+  },
+  "bp-brown-bag-pink-scarf": {
+   "kind": "accessories"
+  },
+  "bp-coffee-pink-saucer": {
+   "kind": "drink"
+  },
+  "bp-polka-scarf-selfie": {
+   "kind": "outfit"
+  },
+  "bp-townhouse-blossom": {
+   "kind": "place"
+  },
+  "bp-pink-knit-mirror-selfie": {
+   "kind": "outfit"
+  },
+  "bp-satin-pillows-bed": {
+   "kind": "bedroom"
+  },
+  "bp-fur-coat-reclining": {
+   "kind": "portrait"
+  },
+  "bp-slouch-socks-brown-boots": {
+   "kind": "shoes"
+  },
+  "bp-pink-sweater-close": {
+   "kind": "knit"
+  },
+  "bp-lace-skirt-cowboy-boots": {
+   "kind": "shoes"
+  },
+  "bp-bag-with-glasses-knit": {
+   "kind": "accessories"
+  },
+  "bp-heart-pillow-sofa": {
+   "kind": "bedroom"
+  },
+  "bp-paisley-scarf": {
+   "kind": "scarf"
+  },
+  "bp-cat-in-pink-scarf": {
+   "kind": "cat"
+  },
+  "bp-floral-pillows-book": {
+   "kind": "bedroom"
+  },
+  "bp-fringe-jacket-cowboy-boots": {
+   "kind": "outfit"
+  },
+  "bp-striped-robe-wine": {
+   "kind": "portrait"
+  },
+  "bp-candles-kiss-mirror": {
+   "kind": "decor"
+  },
+  "bp-leopard-plates": {
+   "kind": "tableware"
+  },
+  "bp-pink-top-brown-belt": {
+   "kind": "outfit"
+  },
+  "bp-kitten-heels-pile": {
+   "kind": "shoes"
+  }
+ },
+ "not_used": {
+  "pink camera (pin 15), pink Paris buildings (pin 30)": "soft sources (under 500 px)",
+  "17 older pins": "the board has 67 pins; Pinterest's feed only returns the newest 50"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-fur-coat-cat",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-glossy-lips",
+     "at": 0.215,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-bouquet-on-street",
+     "at": 0.412,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-striped-knit",
+    "at": 0.61,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-leopard-ballet-flats"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    0.998
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-fur-jacket-leopard",
+     "at": 1.393,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-lace-and-necklaces",
+     "at": 1.765,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "bp-cookies-on-plate",
+     "at": 2.159,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-glasses-case",
+     "at": 2.357,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-pink-sweater-brown-bag",
+    "at": 2.734,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-tulle-gown-vanity"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    3.14
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-fur-leopard-bag",
+     "at": 3.547,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-lace-ruffle-top",
+     "at": 3.947,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "bp-pink-iced-coffees",
+     "at": 4.336,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-ballet-flats-rows",
+     "at": 4.54,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-pink-knits-stack",
+    "at": 4.923,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-old-book-spines"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    5.317
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-fur-coat-coffee-cake",
+     "at": 5.718,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-latte-lipstick",
+     "at": 6.101,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "bp-ruffle-lace-skirt",
+     "at": 6.496,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-old-photos-pile",
+     "at": 6.693,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-taper-candles-flower",
+    "at": 7.082,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-coat-vogue-bag"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    7.471
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-jacket-white-bag",
+     "at": 7.866,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-lace-up-boots",
+     "at": 8.249,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "bp-polka-jacket-mirror",
+     "at": 8.649,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-fabric-rolls",
+     "at": 8.847,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-brown-bag-pink-scarf",
+    "at": 9.448,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-coffee-pink-saucer"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    9.843
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-polka-scarf-selfie",
+     "at": 10.231,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-townhouse-blossom",
+     "at": 10.626,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "bp-pink-knit-mirror-selfie",
+     "at": 10.998,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-satin-pillows-bed",
+     "at": 11.195,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-fur-coat-reclining",
+    "at": 11.59,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-slouch-socks-brown-boots"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    11.967
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-pink-sweater-close",
+     "at": 12.582,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-lace-skirt-cowboy-boots",
+     "at": 12.989,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "bp-bag-with-glasses-knit",
+     "at": 13.378,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-heart-pillow-sofa",
+     "at": 13.569,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-paisley-scarf",
+    "at": 13.958,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-cat-in-pink-scarf"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    14.353
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-floral-pillows-book",
+     "at": 14.951,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-fringe-jacket-cowboy-boots",
+     "at": 15.334,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-striped-robe-wine",
+     "at": 15.729,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-candles-kiss-mirror",
+     "at": 16.129,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "bp-leopard-plates",
+    "at": 16.512,
+    "scale": 1.0
+   },
+   "insets": [
+    "bp-pink-top-brown-belt"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    16.901
+   ],
+   "margin": 0.1,
+   "gap": 22
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "bp-kitten-heels-pile",
+     "at": 17.482,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
