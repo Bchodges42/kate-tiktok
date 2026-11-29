@@ -1,0 +1,795 @@
+{
+ "_comment": "Papaya / dark purple / dark green board after the user deleted and added pins: photos randomly shuffled (seed 29), with a few similar subjects placed together on purpose where it looks good (the two long dresses as the opening, two bracelet stacks with the second landing on the first, two necklaces, the pansy landing inside the lily, two paintings, the teal print dress inside the teal croc); every other photo stays apart from its own kind. Same four two-colour gradients as before, changing with hard cuts (no fades anywhere). Centred stack, hard cuts on the beat of the reference sound twice (18.5 s).",
+ "name": "papaya-plum-green",
+ "version": "v4_shuffle_subject_pairs",
+ "vibe": "papaya, teal, plum and olive: silk, velvet, turquoise, jewel glass",
+ "song": "audio/ref-ny-x2.wav",
+ "_song_comment": "The 9.23 s TikTok sound from the user's reference screen recording, played twice back to back (frame-exact).",
+ "end_at": 18.466666666666665,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.0,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": {
+  "image": "images/bg-blend-papaya-teal-1080x1920.png"
+ },
+ "border": {
+  "px": 5,
+  "color": "#F6EEE4"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "pairs_ok": [
+  [
+   "pt-teal-gown-ivy-courtyard",
+   "pt-plum-satin-slip-dress"
+  ],
+  [
+   "pt-turquoise-bracelets",
+   "pt-bangle-stack"
+  ],
+  [
+   "pt-turquoise-carnelian-necklace",
+   "pt-pendant-necklaces"
+  ],
+  [
+   "pt-papaya-lily-teal",
+   "pt-pansy-macro"
+  ],
+  [
+   "pt-magenta-lily-painting",
+   "pt-teal-plum-painting"
+  ],
+  [
+   "pt-teal-olive-croc",
+   "pt-teal-leopard-dress-flatlay"
+  ]
+ ],
+ "images": {
+  "pt-painted-wood-mules": {
+   "kind": "shoes"
+  },
+  "pt-plum-feather-gown": {
+   "kind": "outfit"
+  },
+  "pt-teal-scarf-burgundy-trousers": {
+   "kind": "outfit"
+  },
+  "pt-teal-fringe-bag": {
+   "kind": "bag"
+  },
+  "pt-teal-olive-croc": {
+   "kind": "texture"
+  },
+  "pt-suede-blazer-aqua-trousers": {
+   "kind": "outfit"
+  },
+  "pt-plum-ruffle-skirt": {
+   "kind": "outfit"
+  },
+  "pt-velvet-flares-moss-room": {
+   "kind": "outfit"
+  },
+  "pt-purple-knit-velvet-chair": {
+   "kind": "outfit"
+  },
+  "pt-printed-halter-dress": {
+   "kind": "outfit"
+  },
+  "pt-olive-dress-bead-buttons": {
+   "kind": "detail"
+  },
+  "pt-olive-silk-burgundy-bag": {
+   "kind": "outfit"
+  },
+  "pt-blue-pony-hair-bag": {
+   "kind": "bag"
+  },
+  "pt-plisse-sleeves": {
+   "kind": "detail"
+  },
+  "pt-tapestry-boots": {
+   "kind": "shoes"
+  },
+  "pt-jewelled-green-sandals": {
+   "kind": "shoes"
+  },
+  "pt-amber-earrings": {
+   "kind": "portrait"
+  },
+  "pt-turquoise-carnelian-necklace": {
+   "kind": "jewelry"
+  },
+  "pt-turquoise-bracelets": {
+   "kind": "jewelry"
+  },
+  "pt-aqua-feather-cuffs-orange-bag": {
+   "kind": "bag"
+  },
+  "pt-bangle-stack": {
+   "kind": "jewelry"
+  },
+  "pt-teal-leopard-dress-flatlay": {
+   "kind": "flatlay"
+  },
+  "pt-papaya-blouse-gold-cuffs": {
+   "kind": "outfit"
+  },
+  "pt-orange-print-gown": {
+   "kind": "outfit"
+  },
+  "pt-teal-eyelet-suit": {
+   "kind": "outfit"
+  },
+  "pt-papaya-heels-denim": {
+   "kind": "shoes"
+  },
+  "pt-plum-top-sequin-skirt": {
+   "kind": "outfit"
+  },
+  "pt-aqua-heels-tiger-rug": {
+   "kind": "rug"
+  },
+  "pt-papaya-skirt-aqua-top": {
+   "kind": "outfit"
+  },
+  "pt-papaya-lily-teal": {
+   "kind": "flower"
+  },
+  "pt-butterfly-wing-art": {
+   "kind": "texture"
+  },
+  "pt-teal-plum-painting": {
+   "kind": "art"
+  },
+  "pt-pendant-necklaces": {
+   "kind": "jewelry"
+  },
+  "pt-plum-velvet-checks": {
+   "kind": "texture"
+  },
+  "pt-patina-copper": {
+   "kind": "texture"
+  },
+  "pt-terracotta-courtyard": {
+   "kind": "interior"
+  },
+  "pt-plum-gold-nails": {
+   "kind": "nails"
+  },
+  "pt-glass-lanterns": {
+   "kind": "lights"
+  },
+  "pt-magenta-lily-painting": {
+   "kind": "art"
+  },
+  "pt-plum-olive-rug": {
+   "kind": "rug"
+  },
+  "pt-green-eyeshadow": {
+   "kind": "portrait"
+  },
+  "pt-teal-gown-ivy-courtyard": {
+   "kind": "outfit",
+   "crop": [
+    0,
+    46,
+    736,
+    856
+   ],
+   "_crop": "removes the Instagram '1/20' carousel counter baked into the top-right corner (top 46 px)"
+  },
+  "pt-plum-satin-slip-dress": {
+   "kind": "outfit"
+  },
+  "pt-olive-cami-plaid-skirt": {
+   "kind": "outfit"
+  },
+  "pt-pansy-macro": {
+   "kind": "flower"
+  }
+ },
+ "not_used": {
+  "pins 10, 23, 39": "soft sources (under 500 px)",
+  "teal top with a wine glass, papaya jacket with a drink": "drink photos, left out as on the other boards",
+  "41 older pins": "the board has 91 pins; Pinterest's feed only returns the newest 50"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-teal-gown-ivy-courtyard",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-satin-slip-dress",
+     "at": 0.61,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-tapestry-boots",
+     "at": 0.801,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-suede-blazer-aqua-trousers",
+     "at": 0.998,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-velvet-checks",
+     "at": 1.393,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "pt-olive-silk-burgundy-bag",
+     "at": 1.765,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-butterfly-wing-art",
+     "at": 1.962,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-green-eyeshadow",
+     "at": 2.357,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-top-sequin-skirt",
+     "at": 2.734,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-turquoise-bracelets",
+     "at": 3.14,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "pt-bangle-stack",
+     "at": 3.547,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-papaya-skirt-aqua-top",
+     "at": 3.756,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-papaya-heels-denim",
+     "at": 4.145,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-olive-cami-plaid-skirt",
+     "at": 4.54,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-papaya-teal-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-amber-earrings",
+     "at": 4.923,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "pt-orange-print-gown",
+     "at": 5.317,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-gold-nails",
+     "at": 5.509,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-printed-halter-dress",
+     "at": 5.898,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-turquoise-carnelian-necklace",
+     "at": 6.298,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-pendant-necklaces",
+     "at": 6.693,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-velvet-flares-moss-room",
+     "at": 7.082,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-glass-lanterns",
+     "at": 7.471,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-ruffle-skirt",
+     "at": 7.866,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pt-papaya-lily-teal",
+    "at": 8.249,
+    "scale": 1.0
+   },
+   "insets": [
+    "pt-pansy-macro"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    8.649
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": {
+    "image": "images/bg-blend-teal-plum-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-papaya-blouse-gold-cuffs",
+     "at": 9.645,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-patina-copper",
+     "at": 10.034,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-purple-knit-velvet-chair",
+     "at": 10.417,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-jewelled-green-sandals",
+     "at": 10.806,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-teal-fringe-bag",
+     "at": 11.195,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-magenta-lily-painting",
+     "at": 11.59,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-teal-plum-painting",
+     "at": 11.967,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-feather-gown",
+     "at": 12.373,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-painted-wood-mules",
+     "at": 12.78,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plisse-sleeves",
+     "at": 13.18,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "pt-blue-pony-hair-bag",
+     "at": 13.569,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pt-teal-olive-croc",
+    "at": 13.773,
+    "scale": 1.0
+   },
+   "insets": [
+    "pt-teal-leopard-dress-flatlay"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    14.156
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": {
+    "image": "images/bg-blend-plum-olive-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-aqua-feather-cuffs-orange-bag",
+     "at": 14.951,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-olive-papaya-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-teal-scarf-burgundy-trousers",
+     "at": 15.334,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "pt-olive-dress-bead-buttons",
+     "at": 15.729,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-olive-papaya-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-plum-olive-rug",
+     "at": 15.926,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-olive-papaya-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-terracotta-courtyard",
+     "at": 16.315,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-olive-papaya-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-teal-eyelet-suit",
+     "at": 16.704,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-olive-papaya-1080x1920.png"
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pt-aqua-heels-tiger-rug",
+     "at": 17.099,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ],
+   "bg": {
+    "image": "images/bg-blend-olive-papaya-1080x1920.png"
+   }
+  }
+ ]
+}

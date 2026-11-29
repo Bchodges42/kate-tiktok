@@ -1,0 +1,93 @@
+45 steps, 45 photos, 38 slides, 18.47 s (music ends 18.47 s)
+sync: every change within 0.49 frames of its beat (mean 0.23) -> PASS
+stillness: max held-frame change 0.074 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS (except 6 similar-subject pairs placed together on purpose)
+position: every photo and every arrangement centred on the screen's vertical centre line
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   52%
+  slide  2 stack   56%
+  slide  3 stack   63%
+  slide  4 stack   64%
+  slide  5 stack   55%
+  slide  6 stack   48%
+  slide  7 stack   48%
+  slide  8 stack   65%
+  slide  9 stack   63%
+  slide 10 stack   36%
+  slide 11 stack   35%
+  slide 12 stack   67%
+  slide 13 stack   58%
+  slide 14 stack   64%
+  slide 15 stack   68%
+  slide 16 stack   62%
+  slide 17 stack   60%
+  slide 18 stack   62%
+  slide 19 stack   64%
+  slide 20 stack   64%
+  slide 21 inset   48%  (frame of base photo 99 px, gap 22 px)
+  slide 22 stack   64%
+  slide 23 stack   64%
+  slide 24 stack   63%
+  slide 25 stack   55%
+  slide 26 stack   63%
+  slide 27 stack   67%
+  slide 28 stack   62%
+  slide 29 stack   66%
+  slide 30 stack   48%
+  slide 31 stack   60%
+  slide 32 inset   64%  (frame of base photo 99 px, gap 22 px)
+  slide 33 stack   65%
+  slide 34 stack   64%
+  slide 35 stack   60%
+  slide 36 stack   67%
+  slide 37 stack   55%
+  slide 38 stack   36%
+
+ 1.  0.00s  slide 1  swap  pt-teal-gown-ivy-courtyard [outfit]
+ 2.  0.61s  slide 2  swap  pt-plum-satin-slip-dress [outfit]
+ 3.  0.80s  slide 3  swap  pt-tapestry-boots [shoes]
+ 4.  1.00s  slide 4  swap  pt-suede-blazer-aqua-trousers [outfit]
+ 5.  1.39s  slide 5  swap  pt-plum-velvet-checks [texture]
+ 6.  1.76s  slide 5  cover pt-olive-silk-burgundy-bag [outfit]
+ 7.  1.96s  slide 6  swap  pt-butterfly-wing-art [texture]
+ 8.  2.36s  slide 7  swap  pt-green-eyeshadow [portrait]
+ 9.  2.73s  slide 8  swap  pt-plum-top-sequin-skirt [outfit]
+10.  3.14s  slide 9  swap  pt-turquoise-bracelets [jewelry]
+11.  3.55s  slide 9  cover pt-bangle-stack [jewelry]
+12.  3.76s  slide 10 swap  pt-papaya-skirt-aqua-top [outfit]
+13.  4.14s  slide 11 swap  pt-papaya-heels-denim [shoes]
+14.  4.54s  slide 12 swap  pt-olive-cami-plaid-skirt [outfit]
+15.  4.92s  slide 13 swap  pt-amber-earrings [portrait]
+16.  5.32s  slide 13 cover pt-orange-print-gown [outfit]
+17.  5.51s  slide 14 swap  pt-plum-gold-nails [nails]
+18.  5.90s  slide 15 swap  pt-printed-halter-dress [outfit]
+19.  6.30s  slide 16 swap  pt-turquoise-carnelian-necklace [jewelry]
+20.  6.69s  slide 17 swap  pt-pendant-necklaces [jewelry]
+21.  7.08s  slide 18 swap  pt-velvet-flares-moss-room [outfit]
+22.  7.47s  slide 19 swap  pt-glass-lanterns [lights]
+23.  7.87s  slide 20 swap  pt-plum-ruffle-skirt [outfit]
+24.  8.25s  slide 21 swap  pt-papaya-lily-teal [flower]
+25.  8.65s  slide 21 inset pt-pansy-macro [flower]
+26.  9.64s  slide 22 swap  pt-papaya-blouse-gold-cuffs [outfit]
+27. 10.03s  slide 23 swap  pt-patina-copper [texture]
+28. 10.42s  slide 24 swap  pt-purple-knit-velvet-chair [outfit]
+29. 10.81s  slide 25 swap  pt-jewelled-green-sandals [shoes]
+30. 11.20s  slide 26 swap  pt-teal-fringe-bag [bag]
+31. 11.59s  slide 27 swap  pt-magenta-lily-painting [art]
+32. 11.97s  slide 28 swap  pt-teal-plum-painting [art]
+33. 12.37s  slide 29 swap  pt-plum-feather-gown [outfit]
+34. 12.78s  slide 30 swap  pt-painted-wood-mules [shoes]
+35. 13.18s  slide 31 swap  pt-plisse-sleeves [detail]
+36. 13.57s  slide 31 cover pt-blue-pony-hair-bag [bag]
+37. 13.77s  slide 32 swap  pt-teal-olive-croc [texture]
+38. 14.16s  slide 32 inset pt-teal-leopard-dress-flatlay [flatlay]
+39. 14.95s  slide 33 swap  pt-aqua-feather-cuffs-orange-bag [bag]
+40. 15.33s  slide 34 swap  pt-teal-scarf-burgundy-trousers [outfit]
+41. 15.73s  slide 34 cover pt-olive-dress-bead-buttons [detail]
+42. 15.93s  slide 35 swap  pt-plum-olive-rug [rug]
+43. 16.32s  slide 36 swap  pt-terracotta-courtyard [interior]
+44. 16.70s  slide 37 swap  pt-teal-eyelet-suit [outfit]
+45. 17.10s  slide 38 swap  pt-aqua-heels-tiger-rug [rug]

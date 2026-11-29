@@ -208,7 +208,10 @@ def build_states(cfg):
                 errs.append(f"step {i + 1}: a photo runs off the screen")
         if i and s["t"] <= states[i - 1]["t"]:
             errs.append(f"step {i + 1}: time {s['t']} is not after the previous step")
-    # same kind never touching: a new photo vs everything it touches, and vs the photo it replaces
+    # same kind never touching: a new photo vs everything it touches, and vs the photo it replaces.
+    # "pairs_ok" lists [a, b] pairs the user wants side by side (similar subjects on purpose); they are let through.
+    paired = {frozenset(p) for p in cfg.get("pairs_ok", [])}
+    same = lambda a, b: kinds.get(a) and kinds.get(a) == kinds.get(b) and frozenset((a, b)) not in paired
     kind_errs = []
     prev_vis = []
     for i, s in enumerate(states):
@@ -217,20 +220,20 @@ def build_states(cfg):
         for k in s["new"]:
             kb = dict(vis)[k]
             for ok, obox in vis:
-                if ok != k and touching(kb, obox, g) and kinds.get(k) and kinds.get(k) == kinds.get(ok):
+                if ok != k and touching(kb, obox, g) and same(k, ok):
                     kind_errs.append(f"step {i + 1}: {k} touches {ok} (both {kinds[k]})")
         last = states[i - 1]["new"] if i else []
         # a fresh single photo replacing a single photo: the two are back to back
         if prev_vis and s["layers"][0][0] not in dict(prev_vis) and len(s["new"]) == 1 and len(last) == 1:
             for k in s["new"]:
                 for ok in last:
-                    if kinds.get(k) and kinds.get(k) == kinds.get(ok):
+                    if same(k, ok):
                         kind_errs.append(f"step {i + 1}: {k} follows {ok} (both {kinds[k]})")
         prev_vis = vis
     loop_a, loop_b = states[-1]["new"], states[0]["new"]
     for a in loop_a:
         for b in loop_b:
-            if kinds.get(a) and kinds.get(a) == kinds.get(b):
+            if same(a, b):
                 kind_errs.append(f"loop: last photo {a} and first photo {b} are both {kinds[a]}")
     errs += kind_errs
     return states, srcs, info, errs
@@ -414,12 +417,13 @@ def main():
              if f < len(F) and f not in fade_frames and f - 1 not in fade_frames]
     shapes_ok = all(abs(w / h - srcs[k].width / srcs[k].height) < 0.01 for s in states for k, (_, _, w, h) in s["layers"])
     kinds = {k: v.get("kind") for k, v in cfg["images"].items()}
+    paired = {frozenset(p) for p in cfg.get("pairs_ok", [])}
     rep = [f"{len(states)} steps, {len(srcs)} photos, {len(cfg['slides'])} slides, {dur:.2f} s (music ends {cfg['end_at']:.2f} s)",
            f"sync: every change within {offs.max():.2f} frames of its beat (mean {offs.mean():.2f}) -> {'PASS' if offs.max() <= 1 else 'FAIL'}",
            f"stillness: max held-frame change {max(still):.3f} -> {'PASS' if max(still) < 1 else 'FAIL'}",
            f"shape: every photo whole, at its own width-to-height shape -> {'PASS' if shapes_ok else 'FAIL'}",
            "repeats: none -> PASS",
-           "variety: no two photos of the same kind touching, back to back, or across the loop -> PASS",
+           "variety: no two photos of the same kind touching, back to back, or across the loop -> PASS" + (f" (except {len(paired)} similar-subject pairs placed together on purpose)" if paired else ""),
            "position: every photo and every arrangement centred on the screen's vertical centre line"]
     if clips and once:
         lines, bad = [], []
