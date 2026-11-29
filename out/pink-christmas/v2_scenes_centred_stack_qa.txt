@@ -1,0 +1,83 @@
+41 steps, 41 photos, 32 slides, 18.47 s (music ends 18.47 s)
+sync: every change within 0.49 frames of its beat (mean 0.24) -> PASS
+stillness: max held-frame change 0.053 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   65%
+  slide  2 stack   65%
+  slide  3 stack   63%
+  slide  4 stack   32%
+  slide  5 inset   63%  (frame of base photo 99 px, gap 22 px)
+  slide  6 stack   64%
+  slide  7 stack   66%
+  slide  8 stack   55%
+  slide  9 inset   59%  (frame of base photo 87 px, gap 22 px)
+  slide 10 stack   64%
+  slide 11 stack   60%
+  slide 12 stack   36%
+  slide 13 inset   48%  (frame of base photo 99 px, gap 22 px)
+  slide 14 stack   55%
+  slide 15 stack   67%
+  slide 16 stack   60%
+  slide 17 inset   60%  (frame of base photo 99 px, gap 22 px)
+  slide 18 stack   59%
+  slide 19 stack   64%
+  slide 20 stack   68%
+  slide 21 inset   64%  (frame of base photo 99 px, gap 22 px)
+  slide 22 stack   60%
+  slide 23 stack   35%
+  slide 24 stack   48%
+  slide 25 stack   64%
+  slide 26 stack   39%
+  slide 27 stack   36%
+  slide 28 stack   64%
+  slide 29 inset   63%  (frame of base photo 99 px, gap 22 px)
+  slide 30 stack   36%
+  slide 31 stack   36%
+  slide 32 stack   60%
+
+ 1.  0.00s  slide 1  swap  pc-pink-bow-tree-room [room]
+ 2.  0.61s  slide 2  swap  pc-pink-star-topper [ornament]
+ 3.  0.80s  slide 3  swap  pc-pink-stockings-mantel [mantel]
+ 4.  1.00s  slide 4  swap  pc-satin-bow-presents [presents]
+ 5.  1.39s  slide 5  swap  pc-pink-tinsel-tree [tree]
+ 6.  1.76s  slide 5  inset pc-pink-glitter-ornaments [ornament]
+ 7.  2.36s  slide 6  swap  pc-toile-wrapped-presents [presents]
+ 8.  2.73s  slide 7  swap  pc-frilled-stocking [mantel]
+ 9.  2.95s  slide 7  cover pc-ballet-pointe-presents [ballet]
+10.  3.35s  slide 8  swap  pc-pink-tinsel-curtain [tinsel]
+11.  3.76s  slide 9  swap  pc-doorway-bow-tree [room]
+12.  4.14s  slide 9  inset pc-gold-tree-pink-ornaments [tree]
+13.  4.72s  slide 10 swap  pc-ribbon-presents [presents]
+14.  5.12s  slide 11 swap  pc-snow-jump-fur-coat [snow portrait]  (bg #C7D3E6, fade in 6f)
+15.  5.51s  slide 12 swap  pc-snowy-branches-pink-sky [snowy trees]
+16.  5.90s  slide 13 swap  pc-cathedral-in-snow [church]
+17.  6.30s  slide 13 inset pc-snowman-pink-scarf [snowman]
+18.  7.08s  slide 14 swap  pc-pink-umbrella-snow [snow portrait]
+19.  7.47s  slide 15 swap  pc-pink-frosted-trees [snowy trees]
+20.  7.67s  slide 15 cover pc-frosty-sunrise [sunrise]
+21.  8.06s  slide 16 swap  pc-london-wreath-street [street]
+22.  8.46s  slide 17 swap  pc-pink-bow-on-tree [bow]
+23.  8.85s  slide 17 inset pc-frosted-bellflowers [frost flowers]
+24.  9.84s  slide 18 swap  pc-fur-coat-pink-scarf [portrait]  (bg #EFD0D8, fade in 6f)
+25. 10.23s  slide 19 swap  pc-knit-stack [knit]
+26. 10.42s  slide 19 cover pc-pink-boots-box [boots]
+27. 10.81s  slide 20 swap  pc-frosted-freckles [beauty]
+28. 11.20s  slide 21 swap  pc-fur-coat-closet [closet]
+29. 11.59s  slide 21 inset pc-pink-ice-skates [skates]
+30. 12.37s  slide 22 swap  pc-frosted-pink-scarf [scarf]
+31. 12.78s  slide 23 swap  pc-pink-dress-rack-street [street fashion]
+32. 13.18s  slide 24 swap  pc-pink-cardigan [outfit]
+33. 13.57s  slide 25 swap  pc-snow-boots-mittens [boots]
+34. 13.96s  slide 26 swap  pc-ruffle-dress-bag [outfit]
+35. 14.35s  slide 27 swap  pc-pink-cable-knit [knit]
+36. 14.74s  slide 28 swap  pc-flocked-tree-baubles [tree]  (bg #20352C, fade in 6f)
+37. 15.13s  slide 29 swap  pc-gingham-wrapping [wrapping]
+38. 15.53s  slide 29 inset pc-pink-gingerbread-village [gingerbread]
+39. 16.32s  slide 30 swap  pc-pink-peonies [flowers]
+40. 16.70s  slide 31 swap  pc-pink-blossom-orchard [orchard]
+41. 17.10s  slide 32 swap  pc-ribbon-tree [tree]

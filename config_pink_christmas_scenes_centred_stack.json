@@ -1,0 +1,648 @@
+{
+ "_comment": "Pink Christmas remake: centred stack (one photo at a time, covers never smaller than what they cover, photos landing inside a photo) told as four colour scenes, each on its own background that fades in over 0.2 s and lands on the beat: pink trees, bows and presents indoors on raspberry; snow outside on icy blue; knits, furs and boots on blush; gold and green trees on deep pine, which loops back to raspberry. Hard cuts on the beat of the reference sound (twice, 18.5 s). Opens on the pink bow tree in the sitting room, ends on the ribbon tree. Thin white borders.",
+ "name": "pink-christmas",
+ "version": "v2_scenes_centred_stack",
+ "vibe": "pink christmas: bows, presents, snow, knits and fur",
+ "song": "audio/ref-ny-x2.wav",
+ "_song_comment": "The 9.23 s TikTok sound from the user's reference screen recording, played twice back to back (frame-exact).",
+ "end_at": 18.466666666666665,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 8,
+  "saturation": 0.98,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#7A2949",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "pc-doorway-bow-tree": {
+   "kind": "room"
+  },
+  "pc-pink-stockings-mantel": {
+   "kind": "mantel"
+  },
+  "pc-pink-tinsel-tree": {
+   "kind": "tree"
+  },
+  "pc-pink-tinsel-curtain": {
+   "kind": "tinsel"
+  },
+  "pc-london-wreath-street": {
+   "kind": "street"
+  },
+  "pc-pink-bow-tree-room": {
+   "kind": "room"
+  },
+  "pc-satin-bow-presents": {
+   "kind": "presents"
+  },
+  "pc-frilled-stocking": {
+   "kind": "mantel"
+  },
+  "pc-ballet-pointe-presents": {
+   "kind": "ballet"
+  },
+  "pc-fur-coat-closet": {
+   "kind": "closet"
+  },
+  "pc-toile-wrapped-presents": {
+   "kind": "presents"
+  },
+  "pc-pink-boots-box": {
+   "kind": "boots"
+  },
+  "pc-snow-boots-mittens": {
+   "kind": "boots"
+  },
+  "pc-flocked-tree-baubles": {
+   "kind": "tree"
+  },
+  "pc-pink-cable-knit": {
+   "kind": "knit"
+  },
+  "pc-pink-ice-skates": {
+   "kind": "skates"
+  },
+  "pc-pink-peonies": {
+   "kind": "flowers"
+  },
+  "pc-snow-jump-fur-coat": {
+   "kind": "snow portrait"
+  },
+  "pc-snowman-pink-scarf": {
+   "kind": "snowman"
+  },
+  "pc-pink-gingerbread-village": {
+   "kind": "gingerbread"
+  },
+  "pc-knit-stack": {
+   "kind": "knit"
+  },
+  "pc-pink-frosted-trees": {
+   "kind": "snowy trees"
+  },
+  "pc-ribbon-tree": {
+   "kind": "tree"
+  },
+  "pc-frosty-sunrise": {
+   "kind": "sunrise"
+  },
+  "pc-frosted-pink-scarf": {
+   "kind": "scarf"
+  },
+  "pc-pink-blossom-orchard": {
+   "kind": "orchard"
+  },
+  "pc-frosted-freckles": {
+   "kind": "beauty"
+  },
+  "pc-pink-cardigan": {
+   "kind": "outfit"
+  },
+  "pc-frosted-bellflowers": {
+   "kind": "frost flowers"
+  },
+  "pc-gold-tree-pink-ornaments": {
+   "kind": "tree"
+  },
+  "pc-gingham-wrapping": {
+   "kind": "wrapping"
+  },
+  "pc-fur-coat-pink-scarf": {
+   "kind": "portrait"
+  },
+  "pc-pink-dress-rack-street": {
+   "kind": "street fashion"
+  },
+  "pc-ribbon-presents": {
+   "kind": "presents"
+  },
+  "pc-pink-star-topper": {
+   "kind": "ornament"
+  },
+  "pc-pink-bow-on-tree": {
+   "kind": "bow"
+  },
+  "pc-ruffle-dress-bag": {
+   "kind": "outfit",
+   "crop": [
+    72,
+    0,
+    736,
+    545
+   ],
+   "_crop": "removes a 72 px solid black bar down the left edge"
+  },
+  "pc-snowy-branches-pink-sky": {
+   "kind": "snowy trees"
+  },
+  "pc-cathedral-in-snow": {
+   "kind": "church"
+  },
+  "pc-pink-glitter-ornaments": {
+   "kind": "ornament"
+  },
+  "pc-pink-umbrella-snow": {
+   "kind": "snow portrait"
+  }
+ },
+ "not_used": {
+  "pins 10, 12, 16, 23, 38": "soft sources (under 500 px)",
+  "pink cake with champagne coupes (pin 0), gingerbread houses with champagne (pin 44), two hot cocoa mugs (pins 30, 34)": "drink pins, left out as in the other Pink Christmas version",
+  "39 older pins": "the board has 89 pins; Pinterest's feed only returns the newest 50"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-bow-tree-room",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-star-topper",
+     "at": 0.61,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-stockings-mantel",
+     "at": 0.801,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-satin-bow-presents",
+     "at": 0.998,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pc-pink-tinsel-tree",
+    "at": 1.393,
+    "scale": 1.0
+   },
+   "insets": [
+    "pc-pink-glitter-ornaments"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    1.765
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-toile-wrapped-presents",
+     "at": 2.357,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-frilled-stocking",
+     "at": 2.734,
+     "op": "swap",
+     "scale": 0.86
+    },
+    {
+     "image": "pc-ballet-pointe-presents",
+     "at": 2.949,
+     "op": "cover",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-tinsel-curtain",
+     "at": 3.349,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pc-doorway-bow-tree",
+    "at": 3.756,
+    "scale": 1.0
+   },
+   "insets": [
+    "pc-gold-tree-pink-ornaments"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    4.145
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-ribbon-presents",
+     "at": 4.725,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#7A2949"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-snow-jump-fur-coat",
+     "at": 5.12,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#C7D3E6",
+   "enter": {
+    "fade_frames": 6
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-snowy-branches-pink-sky",
+     "at": 5.509,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#C7D3E6"
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pc-cathedral-in-snow",
+    "at": 5.898,
+    "scale": 1.0
+   },
+   "insets": [
+    "pc-snowman-pink-scarf"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    6.298
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": "#C7D3E6"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-umbrella-snow",
+     "at": 7.082,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#C7D3E6"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-frosted-trees",
+     "at": 7.471,
+     "op": "swap",
+     "scale": 1
+    },
+    {
+     "image": "pc-frosty-sunrise",
+     "at": 7.668,
+     "op": "cover",
+     "scale": 1
+    }
+   ],
+   "bg": "#C7D3E6"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-london-wreath-street",
+     "at": 8.057,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#C7D3E6"
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pc-pink-bow-on-tree",
+    "at": 8.458,
+    "scale": 1.0
+   },
+   "insets": [
+    "pc-frosted-bellflowers"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    8.847
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": "#C7D3E6"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-fur-coat-pink-scarf",
+     "at": 9.843,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8",
+   "enter": {
+    "fade_frames": 6
+   }
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-knit-stack",
+     "at": 10.231,
+     "op": "swap",
+     "scale": 1
+    },
+    {
+     "image": "pc-pink-boots-box",
+     "at": 10.417,
+     "op": "cover",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-frosted-freckles",
+     "at": 10.806,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pc-fur-coat-closet",
+    "at": 11.195,
+    "scale": 1.0
+   },
+   "insets": [
+    "pc-pink-ice-skates"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    11.59
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-frosted-pink-scarf",
+     "at": 12.373,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-dress-rack-street",
+     "at": 12.78,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-cardigan",
+     "at": 13.18,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-snow-boots-mittens",
+     "at": 13.569,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-ruffle-dress-bag",
+     "at": 13.958,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-cable-knit",
+     "at": 14.353,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#EFD0D8"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-flocked-tree-baubles",
+     "at": 14.742,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#20352C",
+   "enter": {
+    "fade_frames": 6
+   }
+  },
+  {
+   "type": "inset",
+   "base": {
+    "image": "pc-gingham-wrapping",
+    "at": 15.131,
+    "scale": 1.0
+   },
+   "insets": [
+    "pc-pink-gingerbread-village"
+   ],
+   "tree": 0,
+   "reveal": [
+    [
+     0
+    ]
+   ],
+   "at": [
+    15.531
+   ],
+   "margin": 0.1,
+   "gap": 22,
+   "bg": "#20352C"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-peonies",
+     "at": 16.315,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#20352C"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-pink-blossom-orchard",
+     "at": 16.704,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#20352C"
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "pc-ribbon-tree",
+     "at": 17.099,
+     "op": "swap",
+     "scale": 1
+    }
+   ],
+   "bg": "#20352C"
+  }
+ ]
+}
