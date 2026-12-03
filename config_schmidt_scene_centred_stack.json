@@ -1,0 +1,499 @@
+{
+ "_comment": "Schmidt edit (the user's photos, GIFs and screen-recorded scene). The 9.6 s scene clip plays in full first. Then the user's Schmidt photo appears small for one frame and grows to full size in a quick 3-frame pop (asked for). Then the centred stack: single photos, and 2x2 grids and 3-photo columns whose photos land one at a time in a different order each time (top-left > top-right > bottom-left > bottom-right, then the reverse; top to bottom, then bottom to top). Schmidt-alone photos are spread evenly through the edit, the whole-group photos land about once between each pair of them, and the two GIFs sit about a third and two-thirds through. Hard cuts only, no fades. No song yet: 0.4 s steps; the preview carries the scene's own sound, then silence.",
+ "name": "schmidt",
+ "version": "v1_scene_then_centred_stack",
+ "vibe": "Schmidt: suits, plaid, deadpan, the loft crew",
+ "song": "audio/sch-scene-padded.wav",
+ "_song_comment": "The scene clip's own audio, padded with silence to the end.",
+ "end_at": 32.1,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.0,
+  "lift": 4,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 11
+ },
+ "background": "#E3DACC",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "clips_play_once": true,
+ "clip_max_trim": 6,
+ "images": {
+  "sch-scene-clip": {
+   "kind": "scene",
+   "clip": "clips/sch-scene-clip.mp4",
+   "clip_start": 0,
+   "clip_frames": 287
+  },
+  "sch-intro-plaid-dark-wall": {
+   "kind": "solo"
+  },
+  "sch-see-cece-run-shirt": {
+   "kind": "solo"
+  },
+  "sch-car-window": {
+   "kind": "solo"
+  },
+  "sch-blanket-hood": {
+   "kind": "solo"
+  },
+  "sch-window-ledge": {
+   "kind": "solo"
+  },
+  "sch-defender-shirt": {
+   "kind": "solo"
+  },
+  "sch-couch-blue-tee": {
+   "kind": "solo"
+  },
+  "sch-plaid-smile": {
+   "kind": "solo"
+  },
+  "sch-velvet-rabbit-crew": {
+   "kind": "group"
+  },
+  "sch-group-hug": {
+   "kind": "group"
+  },
+  "sch-laundry-basket-crew": {
+   "kind": "group"
+  },
+  "sch-bw-group-jump": {
+   "kind": "group"
+  },
+  "sch-champagne-toast": {
+   "kind": "group"
+  },
+  "sch-peephole-group": {
+   "kind": "group"
+  },
+  "sch-red-curtain-portraits": {
+   "kind": "group"
+  },
+  "sch-gif-group-stare": {
+   "kind": "group clip",
+   "clip": "clips/sch-gif-group-stare.gif",
+   "clip_start": 2,
+   "clip_frames": 104
+  },
+  "sch-gif-kitchen-dance": {
+   "kind": "trio clip",
+   "clip": "clips/sch-gif-kitchen-dance.gif",
+   "clip_start": 2,
+   "clip_frames": 86
+  },
+  "sch-garage-trio": {
+   "kind": "trio"
+  },
+  "sch-laughing-trio": {
+   "kind": "trio"
+  },
+  "sch-mugs-trio": {
+   "kind": "trio"
+  },
+  "sch-shirtless-couch-trio": {
+   "kind": "trio"
+  },
+  "sch-presenting-trio": {
+   "kind": "trio"
+  },
+  "sch-fist-bump": {
+   "kind": "pair"
+  },
+  "sch-cheek-kiss": {
+   "kind": "pair"
+  },
+  "sch-couch-pair-sweatshirt": {
+   "kind": "pair"
+  },
+  "sch-coral-dress-pair": {
+   "kind": "pair"
+  },
+  "sch-ice-cream-bench": {
+   "kind": "pair"
+  },
+  "sch-bed-chat": {
+   "kind": "pair"
+  },
+  "sch-tie-closeup": {
+   "kind": "detail"
+  }
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-scene-clip",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-intro-plaid-dark-wall",
+     "at": 9.5667,
+     "op": "swap",
+     "scale": 0.55
+    },
+    {
+     "image": "sch-intro-plaid-dark-wall",
+     "at": 9.6,
+     "op": "resize",
+     "scale": 0.75
+    },
+    {
+     "image": "sch-intro-plaid-dark-wall",
+     "at": 9.6333,
+     "op": "resize",
+     "scale": 0.9
+    },
+    {
+     "image": "sch-intro-plaid-dark-wall",
+     "at": 9.6667,
+     "op": "resize",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sch-velvet-rabbit-crew",
+    "sch-fist-bump",
+    "sch-cheek-kiss",
+    "sch-garage-trio"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "at": [
+    10.3667,
+    10.7667,
+    11.1667,
+    11.5667
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-see-cece-run-shirt",
+     "at": 12.3667,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-gif-kitchen-dance",
+     "at": 13.1667,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-group-hug",
+     "at": 16.0333,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-car-window",
+     "at": 16.4333,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sch-champagne-toast",
+    "sch-couch-pair-sweatshirt",
+    "sch-laundry-basket-crew"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "at": [
+    17.2333,
+    17.6333,
+    18.0333
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-blanket-hood",
+     "at": 18.8333,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sch-bw-group-jump",
+    "sch-coral-dress-pair",
+    "sch-ice-cream-bench",
+    "sch-laughing-trio"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "reveal": [
+    [
+     3
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    19.6333,
+    20.0333,
+    20.4333,
+    20.8333
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-window-ledge",
+     "at": 21.6333,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-gif-group-stare",
+     "at": 22.4333,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-tie-closeup",
+     "at": 25.9,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-defender-shirt",
+     "at": 26.3,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-peephole-group",
+     "at": 27.1,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sch-mugs-trio",
+    "sch-bed-chat",
+    "sch-shirtless-couch-trio"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    27.5,
+    27.9,
+    28.3
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-couch-blue-tee",
+     "at": 29.1,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-red-curtain-portraits",
+     "at": 29.9,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-presenting-trio",
+     "at": 30.7,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sch-plaid-smile",
+     "at": 31.1,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}

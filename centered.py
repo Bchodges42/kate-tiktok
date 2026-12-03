@@ -6,10 +6,11 @@
 A config's "slides" run back to back (no blank screen between them unless a slide asks for a
 fade). Each slide is one of:
 
-  {"type": "stack", "shots": [{"image": k, "at": t, "op": "swap"|"cover", "scale": 1.0}, ...]}
+  {"type": "stack", "shots": [{"image": k, "at": t, "op": "swap"|"cover"|"resize", "scale": 1.0}, ...]}
       One centred photo at a time. "swap" replaces what is on screen; "cover" lands a new photo
       centred on top of the one showing, never smaller in area than it. "scale" sizes the photo
-      inside the max box (1.0 = as big as the box allows).
+      inside the max box (1.0 = as big as the box allows). "resize" shows the photo already on screen at a
+      new size (for a small-then-big pop, only when the user asks for one).
 
   {"type": "inset", "base": {"image": k, "at": t, "scale": 1.0},
    "insets": [k, ...], "tree": ["v", 0, 1], "at": [t, ...], "reveal": [[0], [1]], "margin": 0.09, "gap": 22}
@@ -20,10 +21,12 @@ fade). Each slide is one of:
       them as a frame. (Smaller photos covering a bigger one breaks the default stacked-collage
       rule; use it only when the user asks for photos landing inside a photo.)
 
-  {"type": "sym", "images": [k, ...], "tree": [...], "reveal": [[0], [1, 2], ...],
+  {"type": "sym", "images": [k, ...], "tree": [...], "reveal": [[0], [1, 2], ...], "mirror": true,
    "at": [t, ...], "gap": 26, "margin": [60, 150]}
       A collage that is mirror-symmetric about the vertical centre line at every moment: each
       reveal group (one centred photo, or a mirrored pair of the same shape) lands at once.
+      With "mirror": false the finished arrangement is still centred and evenly spaced, but photos may land
+      one at a time in any order (e.g. top-left, top-right, bottom-left, bottom-right).
 
 An image may carry "clip": "clips/<file>.gif|mp4" (its still file in images/ is the clip's first frame, used for
 layout). The clip plays from the moment it lands, at its own speed, and loops if it stays on screen longer; QA
@@ -138,9 +141,16 @@ def build_states(cfg):
                     if w * h < pb[2] * pb[3]:
                         errs.append(f"slide {n + 1}: {k} would be smaller than the photo it covers ({pk})")
                     layers = layers + [(k, box)]
+                elif op == "resize":
+                    # the photo on screen jumps to a new size, still centred (only when the user asks for a
+                    # small-then-big pop); it is the same photo, so it is not a new photo or a repeat
+                    if not layers or layers[-1][0] != k:
+                        errs.append(f"slide {n + 1}: resize must repeat the photo already on screen")
+                    layers = layers[:-1] + [(k, box)]
                 else:
                     errs.append(f"slide {n + 1}: unknown op {op}")
-                states.append(dict(t=sh["at"], bg=bg, layers=list(layers), fade=fade if first else 0, slide=n, new=[k], op=op))
+                states.append(dict(t=sh["at"], bg=bg, layers=list(layers), fade=fade if first else 0, slide=n,
+                                   new=[] if op == "resize" else [k], op=op))
                 first = False
             info.append(dict(type="stack", boxes=[b for _, b in layers]))
         elif typ == "inset":
@@ -182,7 +192,7 @@ def build_states(cfg):
             for t, grp in zip(sl["at"], sl["reveal"]):
                 layers = layers + [(sl["images"][j], boxes[j]) for j in grp]
                 states.append(dict(t=t, bg=bg, layers=list(layers), fade=fade if first else 0, slide=n,
-                                   new=[sl["images"][j] for j in grp], op="sym"))
+                                   new=[sl["images"][j] for j in grp], op="sym" if sl.get("mirror", True) else "grid"))
                 first = False
             if sorted(j for grp in sl["reveal"] for j in grp) != list(range(len(boxes))):
                 errs.append(f"slide {n + 1}: reveal groups must use every photo once")
@@ -395,12 +405,13 @@ def main():
 
     # ---- QA on the rendered file
     F = decode_small(mp4)
+    starts = {s["f0"] for s in states}
     sc = F.shape[2] / W
     d = np.empty(len(F) - 1)
     for f in range(1, len(F)):
         diff = np.abs(F[f].astype(np.float32) - F[f - 1])
         boxes = (clip_boxes[f] if f < N else []) + (clip_boxes[f - 1] if f - 1 < N else [])
-        if boxes:  # moving clips are not a cut and not a wobble: leave them out of the measure
+        if boxes and f not in starts:   # on a planned cut the whole frame counts, clip area included  # moving clips are not a cut and not a wobble: leave them out of the measure
             m = np.ones(diff.shape[:2], bool)
             for x, y, w, h in boxes:
                 m[max(int(y * sc) - 2, 0):int((y + h) * sc) + 2, max(int(x * sc) - 2, 0):int((x + w) * sc) + 2] = False
@@ -411,6 +422,8 @@ def main():
     for s in states[1:]:
         f = s["f0"]
         hit = max(range(max(f - 3, 1), min(f + 4, len(F))), key=lambda i: d[i - 1])
+        if f < len(F) and d[f - 1] >= 0.5 * d[hit - 1]:   # a real cut on the planned frame (steps may be 1 frame apart)
+            hit = f
         offs.append(hit - s["t"] * fps)
     offs = np.abs(np.array(offs))
     still = [d[f - 1] for s in states for f in range(s["f0"] + 1, s["f1"])
