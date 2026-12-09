@@ -1,0 +1,450 @@
+{
+ "_comment": "Chic vibe board, chic and calm: one centred photo at a time on warm greige with thin white borders, plus two 2x2 grids whose photos land one at a time in opposite orders (top-left to bottom-right, then the reverse), and two covers where a photo lands centred on top of the one before, a little bigger, so it peeks out. Opens on the brown backless dress. No two dresses, coats, skirts, trousers, bags or jewelry pieces next to each other. Hard cuts only, no fades, on a steady 150 BPM grid (0.4 s per step) because no song was given. 14.4 s.",
+ "name": "chic-vibe",
+ "version": "v1_centred_stack_greige",
+ "vibe": "chic: long dresses, suede, knits, silver and wood jewellery, muted earth tones",
+ "song": "audio/chic-vibe-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 14.4,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#D8D0C4",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "cv-blue-coat-cobblestones": {
+   "kind": "coat"
+  },
+  "cv-red-knit-dress-cafe": {
+   "kind": "dress"
+  },
+  "cv-suede-jacket-jeans": {
+   "kind": "coat"
+  },
+  "cv-sweatshirt-brick-wall": {
+   "kind": "trousers"
+  },
+  "cv-ceramic-mugs": {
+   "kind": "object"
+  },
+  "cv-brown-wrap-dress": {
+   "kind": "dress"
+  },
+  "cv-zebra-skirt-navy-top": {
+   "kind": "skirt"
+  },
+  "cv-leopard-maxi-dress": {
+   "kind": "dress"
+  },
+  "cv-plum-sweater-stairs": {
+   "kind": "knit"
+  },
+  "cv-sequin-clutch": {
+   "kind": "bag",
+   "crop": [
+    59,
+    84,
+    1235,
+    1691
+   ],
+   "_crop": "removes the black screenshot frame with rounded corners"
+  },
+  "cv-red-floral-slip-dress": {
+   "kind": "dress"
+  },
+  "cv-shell-pendant-collar": {
+   "kind": "jewelry"
+  },
+  "cv-wood-silver-bangles": {
+   "kind": "jewelry"
+  },
+  "cv-knit-skirt-stone-wall": {
+   "kind": "skirt"
+  },
+  "cv-striped-top-khaki-trousers": {
+   "kind": "trousers"
+  },
+  "cv-hoodie-jeans-dock": {
+   "kind": "trousers"
+  },
+  "cv-garden-window": {
+   "kind": "place"
+  },
+  "cv-mustard-coat-scarf": {
+   "kind": "coat"
+  },
+  "cv-brown-skirt-red-bag": {
+   "kind": "skirt"
+  },
+  "cv-studded-leather-bag": {
+   "kind": "bag"
+  },
+  "cv-silver-onyx-cuff": {
+   "kind": "jewelry"
+  },
+  "cv-bead-pendant-white-tank": {
+   "kind": "jewelry"
+  },
+  "cv-fountain-pens": {
+   "kind": "object"
+  },
+  "cv-sage-dress": {
+   "kind": "dress"
+  },
+  "cv-buckle-suede-bag": {
+   "kind": "bag"
+  },
+  "cv-black-trousers-cafe": {
+   "kind": "trousers"
+  },
+  "cv-shirt-jeans-mirror": {
+   "kind": "trousers"
+  },
+  "cv-silver-satin-dress": {
+   "kind": "dress"
+  },
+  "cv-brown-backless-dress": {
+   "kind": "dress"
+  }
+ },
+ "not_used": {
+  "plaid top with a cocktail, sake bottles, black sweater with wine, sake bottle in hand, floral corset with wine, bangles with a wine glass, two iced matcha photos": "drink photos, left out as on the other boards"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-brown-backless-dress",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-blue-coat-cobblestones",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "cv-silver-onyx-cuff",
+    "cv-studded-leather-bag",
+    "cv-fountain-pens",
+    "cv-bead-pendant-white-tank"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "at": [
+    1.2,
+    1.6,
+    2.0,
+    2.4
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-silver-satin-dress",
+     "at": 3.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-shell-pendant-collar",
+     "at": 3.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-striped-top-khaki-trousers",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-leopard-maxi-dress",
+     "at": 4.4,
+     "op": "swap",
+     "scale": 0.84
+    },
+    {
+     "image": "cv-suede-jacket-jeans",
+     "at": 4.8,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-brown-skirt-red-bag",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-red-knit-dress-cafe",
+     "at": 6.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-black-trousers-cafe",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "cv-ceramic-mugs",
+    "cv-sequin-clutch",
+    "cv-garden-window",
+    "cv-wood-silver-bangles"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "reveal": [
+    [
+     3
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    6.8,
+    7.2,
+    7.6,
+    8.0
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-red-floral-slip-dress",
+     "at": 8.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-mustard-coat-scarf",
+     "at": 9.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-brown-wrap-dress",
+     "at": 9.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-buckle-suede-bag",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-zebra-skirt-navy-top",
+     "at": 10.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-shirt-jeans-mirror",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 0.84
+    },
+    {
+     "image": "cv-knit-skirt-stone-wall",
+     "at": 11.2,
+     "op": "cover",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-sage-dress",
+     "at": 12.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-hoodie-jeans-dock",
+     "at": 12.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-plum-sweater-stairs",
+     "at": 12.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cv-sweatshirt-brick-wall",
+     "at": 13.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}

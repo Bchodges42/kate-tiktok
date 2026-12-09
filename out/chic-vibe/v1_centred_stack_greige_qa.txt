@@ -1,0 +1,61 @@
+29 steps, 29 photos, 21 slides, 14.40 s (music ends 14.40 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.040 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   64%
+  slide  2 stack   63%
+  slide  3 sym     43%  (gap 20 px)
+  slide  4 stack   61%
+  slide  5 stack   39%
+  slide  6 stack   55%
+  slide  7 stack   59%
+  slide  8 stack   60%
+  slide  9 stack   64%
+  slide 10 stack   55%
+  slide 11 sym     61%  (gap 20 px)
+  slide 12 stack   65%
+  slide 13 stack   64%
+  slide 14 stack   58%
+  slide 15 stack   63%
+  slide 16 stack   63%
+  slide 17 stack   62%
+  slide 18 stack   64%
+  slide 19 stack   36%
+  slide 20 stack   64%
+  slide 21 stack   60%
+
+ 1.  0.00s  slide 1  swap  cv-brown-backless-dress [dress]
+ 2.  0.80s  slide 2  swap  cv-blue-coat-cobblestones [coat]
+ 3.  1.20s  slide 3  grid  cv-silver-onyx-cuff [jewelry]
+ 4.  1.60s  slide 3  grid  cv-studded-leather-bag [bag]
+ 5.  2.00s  slide 3  grid  cv-fountain-pens [object]
+ 6.  2.40s  slide 3  grid  cv-bead-pendant-white-tank [jewelry]
+ 7.  3.20s  slide 4  swap  cv-silver-satin-dress [dress]
+ 8.  3.60s  slide 5  swap  cv-shell-pendant-collar [jewelry]
+ 9.  4.00s  slide 6  swap  cv-striped-top-khaki-trousers [trousers]
+10.  4.40s  slide 7  swap  cv-leopard-maxi-dress [dress]
+11.  4.80s  slide 7  cover cv-suede-jacket-jeans [coat]
+12.  5.60s  slide 8  swap  cv-brown-skirt-red-bag [skirt]
+13.  6.00s  slide 9  swap  cv-red-knit-dress-cafe [dress]
+14.  6.40s  slide 10 swap  cv-black-trousers-cafe [trousers]
+15.  6.80s  slide 11 grid  cv-wood-silver-bangles [jewelry]
+16.  7.20s  slide 11 grid  cv-garden-window [place]
+17.  7.60s  slide 11 grid  cv-sequin-clutch [bag]
+18.  8.00s  slide 11 grid  cv-ceramic-mugs [object]
+19.  8.80s  slide 12 swap  cv-red-floral-slip-dress [dress]
+20.  9.20s  slide 13 swap  cv-mustard-coat-scarf [coat]
+21.  9.60s  slide 14 swap  cv-brown-wrap-dress [dress]
+22. 10.00s  slide 15 swap  cv-buckle-suede-bag [bag]
+23. 10.40s  slide 16 swap  cv-zebra-skirt-navy-top [skirt]
+24. 10.80s  slide 17 swap  cv-shirt-jeans-mirror [trousers]
+25. 11.20s  slide 17 cover cv-knit-skirt-stone-wall [skirt]
+26. 12.00s  slide 18 swap  cv-sage-dress [dress]
+27. 12.40s  slide 19 swap  cv-hoodie-jeans-dock [trousers]
+28. 12.80s  slide 20 swap  cv-plum-sweater-stairs [knit]
+29. 13.20s  slide 21 swap  cv-sweatshirt-brick-wall [trousers]
