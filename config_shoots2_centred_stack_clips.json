@@ -1,0 +1,507 @@
+{
+ "_comment": "Shoots board (its newest pins) with the user's three clips: lilac in the wind, reeds against the sun and the lotus on a rainy pond. One centred photo at a time on oatmeal with thin white borders, colour-ordered from white doves through pinks into the lilac, then greens (four windows in two columns filling in a zigzag) into the reeds, golds and browns, and a dark finale on the lotus. Each clip plays exactly once, all the way through, and the next photo lands as it ends; the edit ends as the lotus clip ends. Hard cuts only, no fades, on a steady 150 BPM grid (0.4 s per step) because no song was given.",
+ "name": "shoots-2",
+ "version": "v1_centred_stack_oatmeal_clips",
+ "vibe": "soft and romantic: doves, windows, horses, flowers, plaster and pearl",
+ "song": "audio/shoots2-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 18.8,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#E3DACC",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "clips_play_once": true,
+ "clip_max_trim": 6,
+ "pairs_ok": [
+  [
+   "sh2-doves-pair",
+   "sh2-white-doves-flying"
+  ],
+  [
+   "sh2-horse-mane",
+   "sh2-horse-eye"
+  ],
+  [
+   "sh2-window-green-hills",
+   "sh2-window-blossom-tree"
+  ],
+  [
+   "sh2-round-window-tree",
+   "sh2-shuttered-window"
+  ],
+  [
+   "sh2-window-green-hills",
+   "sh2-round-window-tree"
+  ],
+  [
+   "sh2-window-blossom-tree",
+   "sh2-shuttered-window"
+  ]
+ ],
+ "images": {
+  "sh2-armchair-pink-dress": {
+   "kind": "interior"
+  },
+  "sh2-berries-rosemary": {
+   "kind": "food"
+  },
+  "sh2-birds-sunset": {
+   "kind": "sky"
+  },
+  "sh2-button-back-shirt": {
+   "kind": "outfit"
+  },
+  "sh2-carved-fan": {
+   "kind": "object"
+  },
+  "sh2-cherry-blossom-village": {
+   "kind": "place"
+  },
+  "sh2-daisy-wooden-steps": {
+   "kind": "garden"
+  },
+  "sh2-deer-pair": {
+   "kind": "animal"
+  },
+  "sh2-doves-in-arch": {
+   "kind": "bird"
+  },
+  "sh2-doves-pair": {
+   "kind": "bird"
+  },
+  "sh2-framed-floral-prints": {
+   "kind": "art"
+  },
+  "sh2-green-carved-door": {
+   "kind": "door"
+  },
+  "sh2-horse-eye": {
+   "kind": "horse"
+  },
+  "sh2-horse-mane": {
+   "kind": "horse"
+  },
+  "sh2-lilac-wind": {
+   "kind": "flower",
+   "clip": "clips/sh2-lilac-wind.gif",
+   "clip_start": 5,
+   "clip_frames": 80,
+   "_clip": "the user's own GIF, uploaded with the request"
+  },
+  "sh2-lotus-pond-rain": {
+   "kind": "pond",
+   "clip": "clips/sh2-lotus-pond-rain.gif",
+   "clip_start": 2,
+   "clip_frames": 88,
+   "_clip": "the user's own GIF, uploaded with the request"
+  },
+  "sh2-nacre-spiral": {
+   "kind": "texture"
+  },
+  "sh2-pink-hair-bun": {
+   "kind": "portrait"
+  },
+  "sh2-plaster-roses": {
+   "kind": "texture"
+  },
+  "sh2-pressed-tulips": {
+   "kind": "flower"
+  },
+  "sh2-protea-flowers": {
+   "kind": "flower"
+  },
+  "sh2-reeds-sun": {
+   "kind": "grass",
+   "clip": "clips/sh2-reeds-sun.gif",
+   "clip_start": 1,
+   "clip_frames": 55,
+   "_clip": "the user's own GIF, uploaded with the request"
+  },
+  "sh2-round-window-tree": {
+   "kind": "window"
+  },
+  "sh2-sea-arch-cave": {
+   "kind": "place"
+  },
+  "sh2-shuttered-window": {
+   "kind": "window"
+  },
+  "sh2-stained-glass-dome": {
+   "kind": "architecture"
+  },
+  "sh2-statue-with-vines": {
+   "kind": "statue"
+  },
+  "sh2-white-doves-flying": {
+   "kind": "bird"
+  },
+  "sh2-window-blossom-tree": {
+   "kind": "window"
+  },
+  "sh2-window-green-hills": {
+   "kind": "window"
+  }
+ },
+ "not_used": {
+  "lotus on a pond, reeds and sun (board GIF pins)": "the same clips as the user's uploads, which are sharper and used instead",
+  "sun through leaves": "creator name stamped in the corner (annajosie)",
+  "pesto pasta, couple at a museum, rocky beach, peonies (smaller copy), lighters, two horses, lace, 'with love' plaque, guitar lotus inlay, lace lamp": "too soft (under about 500 px)",
+  "wheat in the wind, hand out of a car window (GIF pins)": "too small; the car clip was already in the last shoots edit",
+  "apple 'sensitive souls see more', bird drawing, couple on a kerb, peonies, white flower mounds, bread and butter, cat paws, chairs with carnations": "left out for length and colour flow"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-doves-pair",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-white-doves-flying",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-nacre-spiral",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-button-back-shirt",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-plaster-roses",
+     "at": 2.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-pressed-tulips",
+     "at": 2.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-armchair-pink-dress",
+     "at": 2.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-protea-flowers",
+     "at": 3.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-cherry-blossom-village",
+     "at": 3.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-pink-hair-bun",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-lilac-wind",
+     "at": 4.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-framed-floral-prints",
+     "at": 7.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sh2-window-green-hills",
+    "sh2-window-blossom-tree",
+    "sh2-round-window-tree",
+    "sh2-shuttered-window"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     2
+    ],
+    [
+     "v",
+     1,
+     3
+    ]
+   ],
+   "reveal": [
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "at": [
+    7.4,
+    7.8,
+    8.2,
+    8.6
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-green-carved-door",
+     "at": 9.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-statue-with-vines",
+     "at": 9.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-daisy-wooden-steps",
+     "at": 10.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-reeds-sun",
+     "at": 10.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-birds-sunset",
+     "at": 12.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-horse-mane",
+     "at": 12.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-horse-eye",
+     "at": 13.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-carved-fan",
+     "at": 13.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-deer-pair",
+     "at": 14.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-stained-glass-dome",
+     "at": 14.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-doves-in-arch",
+     "at": 14.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-berries-rosemary",
+     "at": 15.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-sea-arch-cave",
+     "at": 15.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh2-lotus-pond-rain",
+     "at": 16.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}

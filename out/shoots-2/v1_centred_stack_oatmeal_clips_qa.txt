@@ -1,0 +1,72 @@
+30 steps, 30 photos, 27 slides, 18.80 s (music ends 18.80 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.050 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS (except 6 similar-subject pairs placed together on purpose)
+position: every photo and every arrangement centred on the screen's vertical centre line
+clips: each plays once from its first moving frame, never loops, never freezes, and the next photo lands as it ends -> PASS
+  sh2-lilac-wind: 2.67 s of clip, on screen 2.60 s, 2 frame(s) trimmed off the end
+  sh2-lotus-pond-rain: 2.93 s of clip, on screen 2.80 s, 4 frame(s) trimmed off the end
+  sh2-reeds-sun: 1.83 s of clip, on screen 1.80 s, 1 frame(s) trimmed off the end
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   48%
+  slide  2 stack   58%
+  slide  3 stack   31%
+  slide  4 stack   35%
+  slide  5 stack   36%
+  slide  6 stack   27%
+  slide  7 stack   63%
+  slide  8 stack   59%
+  slide  9 stack   59%
+  slide 10 stack   61%
+  slide 11 stack   36%
+  slide 12 stack   36%
+  slide 13 sym     43%  (gap 20 px)
+  slide 14 stack   49%
+  slide 15 stack   64%
+  slide 16 stack   48%
+  slide 17 stack   27%
+  slide 18 stack   32%
+  slide 19 stack   39%
+  slide 20 stack   36%
+  slide 21 stack   35%
+  slide 22 stack   33%
+  slide 23 stack   64%
+  slide 24 stack   32%
+  slide 25 stack   45%
+  slide 26 stack   48%
+  slide 27 stack   36%
+
+ 1.  0.00s  slide 1  swap  sh2-doves-pair [bird]
+ 2.  0.80s  slide 2  swap  sh2-white-doves-flying [bird]
+ 3.  1.20s  slide 3  swap  sh2-nacre-spiral [texture]
+ 4.  1.60s  slide 4  swap  sh2-button-back-shirt [outfit]
+ 5.  2.00s  slide 5  swap  sh2-plaster-roses [texture]
+ 6.  2.40s  slide 6  swap  sh2-pressed-tulips [flower]
+ 7.  2.80s  slide 7  swap  sh2-armchair-pink-dress [interior]
+ 8.  3.20s  slide 8  swap  sh2-protea-flowers [flower]
+ 9.  3.60s  slide 9  swap  sh2-cherry-blossom-village [place]
+10.  4.00s  slide 10 swap  sh2-pink-hair-bun [portrait]
+11.  4.40s  slide 11 swap  sh2-lilac-wind [flower]
+12.  7.00s  slide 12 swap  sh2-framed-floral-prints [art]
+13.  7.40s  slide 13 grid  sh2-window-blossom-tree [window]
+14.  7.80s  slide 13 grid  sh2-window-green-hills [window]
+15.  8.20s  slide 13 grid  sh2-shuttered-window [window]
+16.  8.60s  slide 13 grid  sh2-round-window-tree [window]
+17.  9.40s  slide 14 swap  sh2-green-carved-door [door]
+18.  9.80s  slide 15 swap  sh2-statue-with-vines [statue]
+19. 10.20s  slide 16 swap  sh2-daisy-wooden-steps [garden]
+20. 10.60s  slide 17 swap  sh2-reeds-sun [grass]
+21. 12.40s  slide 18 swap  sh2-birds-sunset [sky]
+22. 12.80s  slide 19 swap  sh2-horse-mane [horse]
+23. 13.20s  slide 20 swap  sh2-horse-eye [horse]
+24. 13.60s  slide 21 swap  sh2-carved-fan [object]
+25. 14.00s  slide 22 swap  sh2-deer-pair [animal]
+26. 14.40s  slide 23 swap  sh2-stained-glass-dome [architecture]
+27. 14.80s  slide 24 swap  sh2-doves-in-arch [bird]
+28. 15.20s  slide 25 swap  sh2-berries-rosemary [food]
+29. 15.60s  slide 26 swap  sh2-sea-arch-cave [place]
+30. 16.00s  slide 27 swap  sh2-lotus-pond-rain [pond]
