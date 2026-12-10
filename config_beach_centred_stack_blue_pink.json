@@ -1,0 +1,515 @@
+{
+ "_comment": "Beach board (its newest 50 of 70 pins): one photo at a time in the centre, thin white borders, the background hard-cutting between bright blue and bright pink on every new slide (no fades). Colour order: blues, greens (a column of three filling top to bottom), sand, pinks (coral and pink flowers stacked, filling bottom to top), oranges, ending held on the orange villa. Opens on the copper nautilus sink. Hard cuts on a steady 150 BPM grid (0.4 s per step) because no song was given.",
+ "name": "beach",
+ "version": "v1_centred_stack_blue_pink",
+ "vibe": "sunny and colourful: shells, flowers, sea, sand, bright summer colour",
+ "song": "audio/beach-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 14.4,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#1C8CFF",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "bch-shell-sink": {
+   "kind": "sink"
+  },
+  "bch-porthole-gulls": {
+   "kind": "sea"
+  },
+  "bch-jeans-flip-flops": {
+   "kind": "outfit"
+  },
+  "bch-woman-in-river": {
+   "kind": "water"
+  },
+  "bch-blonde-hair-sky": {
+   "kind": "portrait"
+  },
+  "bch-window-legs": {
+   "kind": "room"
+  },
+  "bch-flip-flops-deck": {
+   "kind": "shoes"
+  },
+  "bch-stone-bath": {
+   "kind": "bath"
+  },
+  "bch-willow-tree": {
+   "kind": "tree"
+  },
+  "bch-lotus-pond": {
+   "kind": "flower"
+  },
+  "bch-pergola-daybed": {
+   "kind": "place"
+  },
+  "bch-blossom-wallpaper": {
+   "kind": "art"
+  },
+  "bch-garden-conservatory": {
+   "kind": "interior"
+  },
+  "bch-reading-on-sand": {
+   "kind": "beach"
+  },
+  "bch-rio-bus": {
+   "kind": "street"
+  },
+  "bch-sand-spiral": {
+   "kind": "beach"
+  },
+  "bch-window-sea-decks": {
+   "kind": "room"
+  },
+  "bch-path-to-beach": {
+   "kind": "beach"
+  },
+  "bch-shells": {
+   "kind": "object"
+  },
+  "bch-pelicans": {
+   "kind": "bird"
+  },
+  "bch-beaded-hair-cap": {
+   "kind": "portrait"
+  },
+  "bch-pink-flowers": {
+   "kind": "flower"
+  },
+  "bch-coral": {
+   "kind": "sea life"
+  },
+  "bch-flowers-at-sea": {
+   "kind": "flower"
+  },
+  "bch-flower-wall": {
+   "kind": "flower"
+  },
+  "bch-clothes-hangers": {
+   "kind": "outfit"
+  },
+  "bch-bougainvillea-mosaic": {
+   "kind": "flower"
+  },
+  "bch-sushi": {
+   "kind": "food"
+  },
+  "bch-beaded-bag": {
+   "kind": "accessory"
+  },
+  "bch-blood-orange": {
+   "kind": "food"
+  },
+  "bch-orange-villa": {
+   "kind": "house"
+  }
+ },
+ "not_used": {
+  "tray of drinks, coffee cup on a striped dress": "drink photos, left out as on the other boards",
+  "bikini on a garden sofa": "racy for the account, left out as on the other boards",
+  "plane over the sea": "an aerial photography watermark across the top",
+  "lanterns, tropical fruit, mosaic sink, sari reflections, pink balcony, sea through palms, lake in the pines, turtle on the sand, film strip, friends at dusk, surfer at sunset, record player, palm at sunset, rock pool, swimmer in the shallows": "too soft (under about 500 px)"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-shell-sink",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-porthole-gulls",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-jeans-flip-flops",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-woman-in-river",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-blonde-hair-sky",
+     "at": 2.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-window-legs",
+     "at": 2.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-flip-flops-deck",
+     "at": 2.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-stone-bath",
+     "at": 3.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-willow-tree",
+     "at": 3.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-lotus-pond",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "bg": "#1C8CFF",
+   "images": [
+    "bch-pergola-daybed",
+    "bch-blossom-wallpaper",
+    "bch-garden-conservatory"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "at": [
+    4.4,
+    4.8,
+    5.2
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-reading-on-sand",
+     "at": 6.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-rio-bus",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-sand-spiral",
+     "at": 6.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-window-sea-decks",
+     "at": 7.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-path-to-beach",
+     "at": 7.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-shells",
+     "at": 8.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-pelicans",
+     "at": 8.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-beaded-hair-cap",
+     "at": 8.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "bg": "#FF4FA8",
+   "images": [
+    "bch-coral",
+    "bch-pink-flowers"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    9.2,
+    9.6
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-clothes-hangers",
+     "at": 10.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-flower-wall",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-sushi",
+     "at": 11.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-bougainvillea-mosaic",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-beaded-bag",
+     "at": 12.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-flowers-at-sea",
+     "at": 12.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#1C8CFF",
+   "shots": [
+    {
+     "image": "bch-blood-orange",
+     "at": 12.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "bch-orange-villa",
+     "at": 13.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}

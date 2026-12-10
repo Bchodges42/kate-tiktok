@@ -1,0 +1,78 @@
+36 steps, 36 photos, 31 slides, 16.40 s (music ends 16.40 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.042 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   59%
+  slide  2 stack   63%
+  slide  3 stack   58%
+  slide  4 stack   64%
+  slide  5 sym     55%  (gap 20 px)
+  slide  6 stack   55%
+  slide  7 stack   36%
+  slide  8 stack   63%
+  slide  9 stack   47%
+  slide 10 stack   55%
+  slide 11 stack   36%
+  slide 12 stack   63%
+  slide 13 sym     58%  (gap 20 px)
+  slide 14 stack   55%
+  slide 15 stack   48%
+  slide 16 stack   60%
+  slide 17 stack   64%
+  slide 18 stack   38%
+  slide 19 stack   33%
+  slide 20 stack   48%
+  slide 21 stack   56%
+  slide 22 stack   57%
+  slide 23 stack   39%
+  slide 24 stack   36%
+  slide 25 stack   66%
+  slide 26 stack   64%
+  slide 27 stack   63%
+  slide 28 stack   64%
+  slide 29 stack   64%
+  slide 30 stack   32%
+  slide 31 stack   36%
+
+ 1.  0.00s  slide 1  swap  cth-wreath-snowy-door [house]
+ 2.  0.80s  slide 2  swap  cth-snowman-red-hat [snowman]
+ 3.  1.20s  slide 3  swap  cth-cable-knit-on-door [knit]
+ 4.  1.60s  slide 4  swap  cth-snowy-alpine-houses [town]
+ 5.  2.00s  slide 5  grid  cth-snowy-forest-skier [forest]
+ 6.  2.40s  slide 5  grid  cth-snowy-ivy-cottage [house]
+ 7.  2.80s  slide 5  grid  cth-fur-coats-snowy-street [street]
+ 8.  3.20s  slide 5  grid  cth-snowy-pine-branches [forest]
+ 9.  4.00s  slide 6  swap  cth-cream-knit-sweater [knit]
+10.  4.40s  slide 7  swap  cth-snow-angels [snow play]
+11.  4.80s  slide 8  swap  cth-red-pyjamas-log-cabin [pyjamas]
+12.  5.20s  slide 9  swap  cth-nutcracker-shelves [shop]
+13.  5.60s  slide 10 swap  cth-red-gingham-book [cosy]
+14.  6.00s  slide 11 swap  cth-santa-by-tree [santa]
+15.  6.40s  slide 12 swap  cth-ornaments-striped-pyjamas [ornaments]
+16.  6.80s  slide 13 grid  cth-wrapping-paper-rolls [shop]
+17.  7.20s  slide 13 grid  cth-christmas-morning-family [family]
+18.  7.60s  slide 13 grid  cth-stocking-aisle [shop]
+19.  8.40s  slide 14 swap  cth-grinch-on-tv [film]
+20.  8.80s  slide 15 swap  cth-tree-cookies [food]
+21.  9.20s  slide 16 swap  cth-carrying-tree-street [street]
+22.  9.60s  slide 17 swap  cth-green-blanket-boots [cosy]
+23. 10.00s  slide 18 swap  cth-tree-in-snow [tree]
+24. 10.40s  slide 19 swap  cth-fur-coat-greenery [outfit]
+25. 10.80s  slide 20 swap  cth-christmas-market [town]
+26. 11.20s  slide 21 swap  cth-brown-coat-snow [outfit]
+27. 11.60s  slide 22 swap  cth-coat-wardrobe [interior]
+28. 12.00s  slide 23 swap  cth-friends-baking [film]
+29. 12.40s  slide 24 swap  cth-fireplace-sitting [fire]
+30. 12.80s  slide 25 swap  cth-gingham-trousers-tree [pyjamas]
+31. 13.20s  slide 26 swap  cth-lights-in-snow [lights]
+32. 13.60s  slide 27 swap  cth-log-fire [fire]
+33. 14.00s  slide 28 swap  cth-candlelight-hymnals [candles]
+34. 14.40s  slide 29 swap  cth-church-service [church]
+35. 14.80s  slide 30 swap  cth-church-candles [candles]
+36. 15.20s  slide 31 swap  cth-tree-lights-ornaments [tree]

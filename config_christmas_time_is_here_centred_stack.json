@@ -1,0 +1,554 @@
+{
+ "_comment": "christmas time is here board (its newest 50 of 73 pins), a new centred version: one photo at a time in the centre of warm greige with thin white borders, in colour order: snowy whites (with a 2x2 of four snowy scenes), reds (with a column of three wide red scenes filling bottom to top), greens, then golds by fire and candlelight, ending held on the lit tree. Opens on the red bow on the snowy door. Hard cuts only, no fades, on a steady 150 BPM grid (0.4 s per step) because no song was given.",
+ "name": "christmas-time-is-here",
+ "version": "v2_centred_stack_greige",
+ "vibe": "cosy Christmas: snow, knits, red pyjamas, cookies, candlelight",
+ "song": "audio/cth-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 16.4,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#D8D0C4",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "cth-wreath-snowy-door": {
+   "kind": "house"
+  },
+  "cth-snowman-red-hat": {
+   "kind": "snowman"
+  },
+  "cth-cable-knit-on-door": {
+   "kind": "knit"
+  },
+  "cth-snowy-alpine-houses": {
+   "kind": "town"
+  },
+  "cth-snowy-forest-skier": {
+   "kind": "forest"
+  },
+  "cth-snowy-ivy-cottage": {
+   "kind": "house"
+  },
+  "cth-fur-coats-snowy-street": {
+   "kind": "street"
+  },
+  "cth-snowy-pine-branches": {
+   "kind": "forest"
+  },
+  "cth-cream-knit-sweater": {
+   "kind": "knit"
+  },
+  "cth-snow-angels": {
+   "kind": "snow play"
+  },
+  "cth-red-pyjamas-log-cabin": {
+   "kind": "pyjamas"
+  },
+  "cth-nutcracker-shelves": {
+   "kind": "shop"
+  },
+  "cth-red-gingham-book": {
+   "kind": "cosy"
+  },
+  "cth-santa-by-tree": {
+   "kind": "santa"
+  },
+  "cth-ornaments-striped-pyjamas": {
+   "kind": "ornaments"
+  },
+  "cth-stocking-aisle": {
+   "kind": "shop"
+  },
+  "cth-christmas-morning-family": {
+   "kind": "family"
+  },
+  "cth-wrapping-paper-rolls": {
+   "kind": "shop"
+  },
+  "cth-grinch-on-tv": {
+   "kind": "film"
+  },
+  "cth-tree-cookies": {
+   "kind": "food"
+  },
+  "cth-carrying-tree-street": {
+   "kind": "street"
+  },
+  "cth-green-blanket-boots": {
+   "kind": "cosy"
+  },
+  "cth-tree-in-snow": {
+   "kind": "tree"
+  },
+  "cth-fur-coat-greenery": {
+   "kind": "outfit"
+  },
+  "cth-christmas-market": {
+   "kind": "town"
+  },
+  "cth-brown-coat-snow": {
+   "kind": "outfit"
+  },
+  "cth-coat-wardrobe": {
+   "kind": "interior"
+  },
+  "cth-friends-baking": {
+   "kind": "film"
+  },
+  "cth-fireplace-sitting": {
+   "kind": "fire"
+  },
+  "cth-gingham-trousers-tree": {
+   "kind": "pyjamas"
+  },
+  "cth-lights-in-snow": {
+   "kind": "lights"
+  },
+  "cth-log-fire": {
+   "kind": "fire"
+  },
+  "cth-candlelight-hymnals": {
+   "kind": "candles"
+  },
+  "cth-church-service": {
+   "kind": "church"
+  },
+  "cth-church-candles": {
+   "kind": "candles"
+  },
+  "cth-tree-lights-ornaments": {
+   "kind": "tree"
+  }
+ },
+ "not_used": {
+  "fireplace with a mug, red scarf at the market with a cup, red cup in hand, red sweater with a mug, wine bottle and coffee at a cafe, marshmallows in hot chocolate": "drink photos, left out as on the other boards",
+  "fairy-lit stair rail": "a camera date stamp (2024/12/25) burnt into the corner",
+  "sugar cookies tray": "a Pinterest profile icon over the corner",
+  "snow boots by the door, a snow angel in the snow, Elf still": "too soft (under about 500 px)",
+  "snowy forest at sunset, plaid pyjamas": "left out for length and colour flow"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-wreath-snowy-door",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-snowman-red-hat",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-cable-knit-on-door",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-snowy-alpine-houses",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "cth-snowy-forest-skier",
+    "cth-snowy-ivy-cottage",
+    "cth-fur-coats-snowy-street",
+    "cth-snowy-pine-branches"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "at": [
+    2.0,
+    2.4,
+    2.8,
+    3.2
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-cream-knit-sweater",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-snow-angels",
+     "at": 4.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-red-pyjamas-log-cabin",
+     "at": 4.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-nutcracker-shelves",
+     "at": 5.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-red-gingham-book",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-santa-by-tree",
+     "at": 6.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-ornaments-striped-pyjamas",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "cth-stocking-aisle",
+    "cth-christmas-morning-family",
+    "cth-wrapping-paper-rolls"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    6.8,
+    7.2,
+    7.6
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-grinch-on-tv",
+     "at": 8.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-tree-cookies",
+     "at": 8.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-carrying-tree-street",
+     "at": 9.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-green-blanket-boots",
+     "at": 9.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-tree-in-snow",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-fur-coat-greenery",
+     "at": 10.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-christmas-market",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-brown-coat-snow",
+     "at": 11.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-coat-wardrobe",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-friends-baking",
+     "at": 12.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-fireplace-sitting",
+     "at": 12.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-gingham-trousers-tree",
+     "at": 12.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-lights-in-snow",
+     "at": 13.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-log-fire",
+     "at": 13.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-candlelight-hymnals",
+     "at": 14.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-church-service",
+     "at": 14.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-church-candles",
+     "at": 14.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cth-tree-lights-ornaments",
+     "at": 15.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
