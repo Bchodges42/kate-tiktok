@@ -1,0 +1,42 @@
+17 steps, 17 photos, 14 slides, 14.00 s (music ends 14.00 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.048 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   64%
+  slide  2 stack   64%
+  slide  3 stack   59%
+  slide  4 sym     65%  (gap 20 px)
+  slide  5 stack   63%
+  slide  6 stack   66%
+  slide  7 stack   62%
+  slide  8 stack   63%
+  slide  9 stack   64%
+  slide 10 sym     59%  (gap 20 px)
+  slide 11 stack   64%
+  slide 12 stack   63%
+  slide 13 stack   60%
+  slide 14 stack   63%
+
+ 1.  0.00s  slide 1  swap  fl-reading-nook [nook]
+ 2.  1.20s  slide 2  swap  fl-white-lilies [flower]
+ 3.  2.00s  slide 3  swap  fl-lamp-lit-bedroom [bedroom]
+ 4.  2.80s  slide 4  grid  fl-books-and-coffee [books]
+ 5.  3.20s  slide 4  grid  fl-ipod-wheel [object]
+ 6.  4.00s  slide 5  swap  fl-sunroom-hall [hallway]
+ 7.  4.80s  slide 6  swap  fl-dalmatian-scarf [dog]
+ 8.  5.60s  slide 7  swap  fl-brass-pendant-kitchen [kitchen]
+ 9.  6.40s  slide 8  swap  fl-jasmine-nightstand [vignette]
+10.  7.20s  slide 9  swap  fl-leopard-chaise [living]
+11.  8.00s  slide 10 grid  fl-rooftop-candle-dinner [dinner]
+12.  8.40s  slide 10 grid  fl-sunny-bedroom [bedroom]
+13.  8.80s  slide 10 grid  fl-sony-camera [object2]
+14. 10.00s  slide 11 swap  fl-bookshelf-hall [hallway]
+15. 10.80s  slide 12 swap  fl-white-orchid [flower]
+16. 11.60s  slide 13 swap  fl-lamp-glow-apartment [apartment]
+17. 12.40s  slide 14 swap  fl-lilies-and-candle [flower]

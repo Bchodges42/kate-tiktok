@@ -1,0 +1,294 @@
+{
+ "_comment": "Flowers board: cosy lamp-lit apartments. Rooms alternate with flowers and close-ups (lilies, a dalmatian in a scarf, a nightstand) so no two rooms sit back to back. Tall photos as centred singles held two beats; the two squares stack as a pair and the three wide photos as a column, where they show near their own size. Warm oatmeal, thin white borders, hard cuts only, on a steady 150 BPM grid because no song was given. Opens on the reading nook and ends held on the candle-lit lilies, which loops back to the lamp-lit nook.",
+ "name": "flowers",
+ "version": "v1_cosy_rooms_oatmeal",
+ "vibe": "cosy old apartments: lamplight, herringbone floors, lilies, books",
+ "song": "audio/flowers-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 14.0,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#E9DFD0",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "fl-reading-nook": {
+   "kind": "nook"
+  },
+  "fl-white-lilies": {
+   "kind": "flower"
+  },
+  "fl-lamp-lit-bedroom": {
+   "kind": "bedroom"
+  },
+  "fl-books-and-coffee": {
+   "kind": "books"
+  },
+  "fl-ipod-wheel": {
+   "kind": "object"
+  },
+  "fl-sunroom-hall": {
+   "kind": "hallway"
+  },
+  "fl-dalmatian-scarf": {
+   "kind": "dog"
+  },
+  "fl-brass-pendant-kitchen": {
+   "kind": "kitchen"
+  },
+  "fl-jasmine-nightstand": {
+   "kind": "vignette"
+  },
+  "fl-leopard-chaise": {
+   "kind": "living"
+  },
+  "fl-rooftop-candle-dinner": {
+   "kind": "dinner"
+  },
+  "fl-sunny-bedroom": {
+   "kind": "bedroom"
+  },
+  "fl-sony-camera": {
+   "kind": "object2"
+  },
+  "fl-bookshelf-hall": {
+   "kind": "hallway"
+  },
+  "fl-white-orchid": {
+   "kind": "flower"
+  },
+  "fl-lamp-glow-apartment": {
+   "kind": "apartment"
+  },
+  "fl-lilies-and-candle": {
+   "kind": "flower"
+  }
+ },
+ "not_used": {
+  "floral striped bedding": "already in an earlier edit",
+  "small kitchen with the plant shelf": "a video-sound icon in the corner",
+  "second view of the lamp-glow apartment": "near-duplicate",
+  "Paris street, piano keys, dachshunds in bonnets": "too small (under 700 px)",
+  "Vogue stack, Afghan hounds, horses, Porsches, furs, magazine selfie, museum, New York, Tokyo alley": "a different world from the cosy rooms; kept the edit tight",
+  "outfit shots (reading on a bench, green chairs, hair clip, green flats)": "people and outfits, off-theme here",
+  "bathroom, vanity window, tea tray, gold-screen bed, linen sofa, desk window, wardrobe, wide kitchen, balcony": "trimmed to keep the edit near 14 s"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-reading-nook",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-white-lilies",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-lamp-lit-bedroom",
+     "at": 2.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "fl-books-and-coffee",
+    "fl-ipod-wheel"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "at": [
+    2.8,
+    3.2
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-sunroom-hall",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-dalmatian-scarf",
+     "at": 4.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-brass-pendant-kitchen",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-jasmine-nightstand",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-leopard-chaise",
+     "at": 7.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "fl-sony-camera",
+    "fl-sunny-bedroom",
+    "fl-rooftop-candle-dinner"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    8.0,
+    8.4,
+    8.8
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-bookshelf-hall",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-white-orchid",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-lamp-glow-apartment",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "fl-lilies-and-candle",
+     "at": 12.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
