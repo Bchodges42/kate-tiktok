@@ -1,0 +1,37 @@
+15 steps, 15 photos, 11 slides, 12.40 s (music ends 12.40 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.021 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   32%
+  slide  2 stack   36%
+  slide  3 sym     60%  (gap 20 px)
+  slide  4 stack   36%
+  slide  5 stack   48%
+  slide  6 stack   55%
+  slide  7 stack   48%
+  slide  8 stack   36%
+  slide  9 sym     61%  (gap 20 px)
+  slide 10 stack   27%
+  slide 11 stack   30%
+
+ 1.  0.00s  slide 1  swap  sh3-peonies [flower]
+ 2.  1.20s  slide 2  swap  sh3-cat-paws [animal]
+ 3.  2.00s  slide 3  grid  sh3-couple-at-museum [people]
+ 4.  2.40s  slide 3  grid  sh3-lace-trim [texture]
+ 5.  2.80s  slide 3  grid  sh3-guitar-lotus-inlay [object]
+ 6.  4.00s  slide 4  swap  sh3-bread-and-butter [food]
+ 7.  4.80s  slide 5  swap  sh3-bird-drawing [art]
+ 8.  5.60s  slide 6  swap  sh3-apple-sensitive-souls [art2]
+ 9.  6.40s  slide 7  swap  sh3-white-flower-mounds [flower]
+10.  7.20s  slide 8  swap  sh3-chairs-carnations [chairs]
+11.  8.00s  slide 9  grid  sh3-lace-lamp [lamp]
+12.  8.40s  slide 9  grid  sh3-two-horses [animal]
+13.  8.80s  slide 9  grid  sh3-pesto-pasta [food]
+14. 10.00s  slide 10 swap  sh3-with-love-plaque [object]
+15. 10.80s  slide 11 swap  sh3-couple-on-kerb [people]

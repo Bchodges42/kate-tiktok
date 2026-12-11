@@ -1,0 +1,261 @@
+{
+ "_comment": "Shoots board, a third video made only from pins not used in the earlier shoots videos. Sharp photos as centred singles held two beats each (calmer than the 0.4 s cuts); the smaller pins sit in two columns of three (filling top to bottom, then bottom to top), where they show near their own size. Light sage, thin white borders. Opens on the peonies and ends held on the couple on the kerb. Hard cuts only, no fades, on a steady 150 BPM grid because no song was given.",
+ "name": "shoots-3",
+ "version": "v1_new_pins_light_sage",
+ "vibe": "soft and romantic: peonies, lace, horses, bread and butter, handwritten notes",
+ "song": "audio/shoots3-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 12.4,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#D9E0CF",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "sh3-peonies": {
+   "kind": "flower"
+  },
+  "sh3-cat-paws": {
+   "kind": "animal"
+  },
+  "sh3-couple-at-museum": {
+   "kind": "people"
+  },
+  "sh3-lace-trim": {
+   "kind": "texture"
+  },
+  "sh3-guitar-lotus-inlay": {
+   "kind": "object"
+  },
+  "sh3-bread-and-butter": {
+   "kind": "food"
+  },
+  "sh3-bird-drawing": {
+   "kind": "art"
+  },
+  "sh3-apple-sensitive-souls": {
+   "kind": "art2"
+  },
+  "sh3-white-flower-mounds": {
+   "kind": "flower"
+  },
+  "sh3-chairs-carnations": {
+   "kind": "chairs"
+  },
+  "sh3-pesto-pasta": {
+   "kind": "food"
+  },
+  "sh3-two-horses": {
+   "kind": "animal"
+  },
+  "sh3-lace-lamp": {
+   "kind": "lamp"
+  },
+  "sh3-with-love-plaque": {
+   "kind": "object"
+  },
+  "sh3-couple-on-kerb": {
+   "kind": "people"
+  }
+ },
+ "not_used": {
+  "every other pin among the board's newest 50": "already in the earlier shoots videos",
+  "the board's 59 older pins": "need a Pinterest sign-in",
+  "lighters": "smoking-adjacent, left out",
+  "rocky beach": "474 px wide, too small to show on its own or beside another photo",
+  "sun through leaves": "a creator's name stamped on it",
+  "smaller copy of the peonies": "duplicate",
+  "lotus, reeds, car window and wheat GIFs": "already used, or too small"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-peonies",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-cat-paws",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sh3-couple-at-museum",
+    "sh3-lace-trim",
+    "sh3-guitar-lotus-inlay"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "at": [
+    2.0,
+    2.4,
+    2.8
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-bread-and-butter",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-bird-drawing",
+     "at": 4.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-apple-sensitive-souls",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-white-flower-mounds",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-chairs-carnations",
+     "at": 7.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "sh3-pesto-pasta",
+    "sh3-two-horses",
+    "sh3-lace-lamp"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    8.0,
+    8.4,
+    8.8
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-with-love-plaque",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "sh3-couple-on-kerb",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
