@@ -1,0 +1,82 @@
+34 steps, 34 photos, 33 slides, 17.40 s (music ends 17.40 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.042 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+clips: each plays once from its first moving frame, never loops, never freezes, and the next photo lands as it ends -> PASS
+  cf-nyc-taxis-street: 1.00 s of clip, on screen 1.00 s, 0 frame(s) trimmed off the end
+  cf-chicago-jewelers-row: 1.57 s of clip, on screen 1.40 s, 5 frame(s) trimmed off the end
+  cf-nyc-night-aerial: 1.87 s of clip, on screen 1.80 s, 2 frame(s) trimmed off the end
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   63%
+  slide  2 stack   31%
+  slide  3 stack   36%
+  slide  4 stack   60%
+  slide  5 stack   24%
+  slide  6 stack   63%
+  slide  7 stack   33%
+  slide  8 stack   32%
+  slide  9 stack   36%
+  slide 10 stack   47%
+  slide 11 stack   48%
+  slide 12 stack   27%
+  slide 13 stack   64%
+  slide 14 sym     67%  (gap 20 px)
+  slide 15 stack   63%
+  slide 16 stack   36%
+  slide 17 stack   36%
+  slide 18 stack   36%
+  slide 19 stack   64%
+  slide 20 stack   35%
+  slide 21 stack   30%
+  slide 22 stack   63%
+  slide 23 stack   50%
+  slide 24 stack   62%
+  slide 25 stack   36%
+  slide 26 stack   63%
+  slide 27 stack   65%
+  slide 28 stack   59%
+  slide 29 stack   32%
+  slide 30 stack   49%
+  slide 31 stack   34%
+  slide 32 stack   27%
+  slide 33 stack   27%
+
+ 1.  0.00s  slide 1  swap  cf-zebra-bag-in-car [bag]
+ 2.  0.80s  slide 2  swap  cf-zebra-car-floor-mats [car interior]
+ 3.  1.20s  slide 3  swap  cf-black-convertible [car]
+ 4.  1.60s  slide 4  swap  cf-fur-coat-wreath-door [coat]
+ 5.  2.00s  slide 5  swap  cf-nyc-taxis-street [city]
+ 6.  3.00s  slide 6  swap  cf-long-fur-collar-coat [coat]
+ 7.  3.40s  slide 7  swap  cf-porsche-stone-cottage [car]
+ 8.  3.80s  slide 8  swap  cf-cow-print-coat [coat]
+ 9.  4.20s  slide 9  swap  cf-london-street-walk [street]
+10.  4.60s  slide 10 swap  cf-chicago-jewelers-row [city]
+11.  6.00s  slide 11 swap  cf-bag-with-clementine [bag]
+12.  6.40s  slide 12 swap  cf-jeans-boots-windowsill [outfit]
+13.  6.80s  slide 13 swap  cf-yellow-cosmos-kitchen [flowers]
+14.  7.20s  slide 14 grid  cf-library-bookshelf [books]
+15.  7.60s  slide 14 grid  cf-record-player-rugs [music]
+16.  8.40s  slide 15 swap  cf-rug-stairs-portrait [stairs]
+17.  8.80s  slide 16 swap  cf-sofa-loafers [outfit]
+18.  9.20s  slide 17 swap  cf-blossom-branch-vase [flowers]
+19.  9.60s  slide 18 swap  cf-spiral-staircase [stairs]
+20. 10.00s  slide 19 swap  cf-coats-on-hooks [hallway]
+21. 10.40s  slide 20 swap  cf-green-bedroom [bedroom]
+22. 10.80s  slide 21 swap  cf-park-oak-tree [park]
+23. 11.20s  slide 22 swap  cf-friends-tube-tops [friends]
+24. 11.60s  slide 23 swap  cf-silver-convertible [car]
+25. 12.00s  slide 24 swap  cf-backless-dress-gravel [outfit]
+26. 12.40s  slide 25 swap  cf-car-and-wooden-boat [car]
+27. 12.80s  slide 26 swap  cf-mirror-selfie-jewellery [outfit]
+28. 13.20s  slide 27 swap  cf-luggage-stack [luggage]
+29. 13.60s  slide 28 swap  cf-closet-bags-furs [closet]
+30. 14.00s  slide 29 swap  cf-glass-house-lounge [interior]
+31. 14.40s  slide 30 swap  cf-pear-porridge [food]
+32. 14.80s  slide 31 swap  cf-bedside-lamp [bedroom]
+33. 15.20s  slide 32 swap  cf-nyc-window-view [window]
+34. 15.60s  slide 33 swap  cf-nyc-night-aerial [city]

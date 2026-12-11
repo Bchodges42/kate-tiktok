@@ -1,0 +1,57 @@
+28 steps, 28 photos, 18 slides, 13.20 s (music ends 13.20 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.037 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   48%
+  slide  2 stack   48%
+  slide  3 stack   48%
+  slide  4 stack   48%
+  slide  5 sym     65%  (gap 20 px)
+  slide  6 stack   59%
+  slide  7 stack   48%
+  slide  8 stack   48%
+  slide  9 stack   39%
+  slide 10 sym     62%  (gap 20 px)
+  slide 11 stack   56%
+  slide 12 stack   47%
+  slide 13 stack   48%
+  slide 14 stack   45%
+  slide 15 stack   47%
+  slide 16 stack   48%
+  slide 17 stack   48%
+  slide 18 stack   48%
+
+ 1.  0.00s  slide 1  swap  v26-band-tees-flat-lay [merch]
+ 2.  0.80s  slide 2  swap  v26-emoji-pillows [friends]
+ 3.  1.20s  slide 3  swap  v26-mustache-nails [nails]
+ 4.  1.60s  slide 4  swap  v26-jewelled-headband [portrait2]
+ 5.  2.00s  slide 5  grid  v26-owl-necklaces [jewelry]
+ 6.  2.40s  slide 5  grid  v26-heart-hands-sunset [sunset]
+ 7.  2.80s  slide 5  grid  v26-baby-lips-balms [beauty]
+ 8.  3.20s  slide 5  grid  v26-converse-circle [shoes]
+ 9.  3.60s  slide 5  grid  v26-palm-tree-sky [palm]
+10.  4.00s  slide 5  grid  v26-sparkler-peace-sign [night]
+11.  4.80s  slide 6  swap  v26-unicorn-onesie-selfie [selfie]
+12.  5.20s  slide 7  swap  v26-snapback-duo [friends]
+13.  5.60s  slide 8  swap  v26-teen-magazines [magazines]
+14.  6.00s  slide 9  swap  v26-heart-hair [portrait]
+15.  6.40s  slide 10 grid  v26-flower-crown-trio [friends]
+16.  6.80s  slide 10 grid  v26-sunglasses-palm-reflection [accessory]
+17.  7.20s  slide 10 grid  v26-mustache-phone-case [selfie]
+18.  7.60s  slide 10 grid  v26-makeup-bag [beauty]
+19.  8.00s  slide 10 grid  v26-beach-cruiser-friends [friends]
+20.  8.40s  slide 10 grid  v26-bracelet-stack [jewelry]
+21.  9.20s  slide 11 swap  v26-keep-calm-listen-to-music [text]
+22.  9.60s  slide 12 swap  v26-three-friends-desert-road [friends]
+23. 10.00s  slide 13 swap  v26-macarons-app-logo [food]
+24. 10.40s  slide 14 swap  v26-angel-wings-mural [portrait]
+25. 10.80s  slide 15 swap  v26-ice-cream-cutoffs [summer]
+26. 11.20s  slide 16 swap  v26-three-friends-selfie [friends]
+27. 11.60s  slide 17 swap  v26-spiked-cap [portrait]
+28. 12.00s  slide 18 swap  v26-ferris-wheel-palms [festival]

@@ -186,7 +186,10 @@ def build_states(cfg):
             sizes = [src(k).size for k in sl["images"]]
             aw, ah = W - 2 * mx + 2 * g, H - 2 * my + 2 * g
             bx, _ = tree_layout(sl["tree"], sizes, aw, ah, g)
-            ox, oy = (W - aw) / 2, cy - ah / 2
+            # centre the finished block itself (a block narrower or shorter than the area would otherwise hug its top or left)
+            x0, y0 = min(b[0] for b in bx), min(b[1] for b in bx)
+            x1, y1 = max(b[0] + b[2] for b in bx), max(b[1] + b[3] for b in bx)
+            ox, oy = W / 2 - (x0 + x1) / 2, cy - (y0 + y1) / 2
             boxes = [(int(round(x + ox)), int(round(y + oy)), bw, bh) for x, y, bw, bh in bx]
             layers = []
             for t, grp in zip(sl["at"], sl["reveal"]):

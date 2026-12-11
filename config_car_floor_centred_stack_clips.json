@@ -1,0 +1,540 @@
+{
+ "_comment": "car floor board with the user's three city clips (New York street with taxis, Chicago's Jewelers Row with the L train, New York at night from above). One centred photo at a time on a warm neutral with thin white borders: opens on the zebra bag on the car seat, then the zebra car floor mats the board is named for, then cars and fur coats into the city clips, cosy rooms (with the library stacked over the record player), summer, packing up and home at night, ending as the night aerial clip finishes. Each clip plays exactly once, all the way through, and the next photo lands as it ends. Hard cuts only, no fades, on a steady 150 BPM grid (0.4 s per step) because no song was given.",
+ "name": "car-floor",
+ "version": "v1_centred_stack_neutral_clips",
+ "vibe": "old-money city and cosy home: fur coats, convertibles, rugs, books, New York",
+ "song": "audio/carfloor-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 17.4,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#D5CBBD",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "clips_play_once": true,
+ "clip_max_trim": 6,
+ "images": {
+  "cf-zebra-car-floor-mats": {
+   "kind": "car interior"
+  },
+  "cf-zebra-bag-in-car": {
+   "kind": "bag"
+  },
+  "cf-black-convertible": {
+   "kind": "car"
+  },
+  "cf-fur-coat-wreath-door": {
+   "kind": "coat"
+  },
+  "cf-nyc-taxis-street": {
+   "kind": "city",
+   "clip": "clips/cf-nyc-taxis-street.gif",
+   "clip_start": 1,
+   "clip_frames": 30,
+   "_clip": "the user's own GIF, sent with the request"
+  },
+  "cf-long-fur-collar-coat": {
+   "kind": "coat"
+  },
+  "cf-porsche-stone-cottage": {
+   "kind": "car"
+  },
+  "cf-cow-print-coat": {
+   "kind": "coat"
+  },
+  "cf-london-street-walk": {
+   "kind": "street"
+  },
+  "cf-chicago-jewelers-row": {
+   "kind": "city",
+   "clip": "clips/cf-chicago-jewelers-row.gif",
+   "clip_start": 1,
+   "clip_frames": 47,
+   "_clip": "the user's own GIF, sent with the request"
+  },
+  "cf-bag-with-clementine": {
+   "kind": "bag"
+  },
+  "cf-jeans-boots-windowsill": {
+   "kind": "outfit"
+  },
+  "cf-yellow-cosmos-kitchen": {
+   "kind": "flowers"
+  },
+  "cf-library-bookshelf": {
+   "kind": "books"
+  },
+  "cf-record-player-rugs": {
+   "kind": "music"
+  },
+  "cf-rug-stairs-portrait": {
+   "kind": "stairs"
+  },
+  "cf-sofa-loafers": {
+   "kind": "outfit"
+  },
+  "cf-blossom-branch-vase": {
+   "kind": "flowers"
+  },
+  "cf-spiral-staircase": {
+   "kind": "stairs"
+  },
+  "cf-coats-on-hooks": {
+   "kind": "hallway"
+  },
+  "cf-green-bedroom": {
+   "kind": "bedroom"
+  },
+  "cf-park-oak-tree": {
+   "kind": "park"
+  },
+  "cf-friends-tube-tops": {
+   "kind": "friends"
+  },
+  "cf-silver-convertible": {
+   "kind": "car"
+  },
+  "cf-backless-dress-gravel": {
+   "kind": "outfit"
+  },
+  "cf-car-and-wooden-boat": {
+   "kind": "car"
+  },
+  "cf-mirror-selfie-jewellery": {
+   "kind": "outfit"
+  },
+  "cf-luggage-stack": {
+   "kind": "luggage"
+  },
+  "cf-closet-bags-furs": {
+   "kind": "closet"
+  },
+  "cf-glass-house-lounge": {
+   "kind": "interior"
+  },
+  "cf-pear-porridge": {
+   "kind": "food"
+  },
+  "cf-bedside-lamp": {
+   "kind": "bedroom"
+  },
+  "cf-nyc-window-view": {
+   "kind": "window"
+  },
+  "cf-nyc-night-aerial": {
+   "kind": "city",
+   "clip": "clips/cf-nyc-night-aerial.gif",
+   "clip_start": 1,
+   "clip_frames": 56,
+   "_clip": "the user's own GIF, sent with the request"
+  }
+ },
+ "not_used": {
+  "New York at night from above (board GIF pin)": "the same clip as the user's upload, used instead",
+  "street lamp in the snow (board GIF pin)": "under half a second long and only 500 px wide, too short to play as a clip",
+  "coffee on a saucer, coffee foam, iced drink at dinner, wine with cooking, espressos on a cafe table, muffins with coffee, nap with a mug": "drink photos, left out as on the other boards",
+  "bike by the kerb, autumn windows, fireplace, house in the trees, cottage with a quote, building at dusk, fireside with drinks": "too soft (under about 500 px)"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-zebra-bag-in-car",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-zebra-car-floor-mats",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-black-convertible",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-fur-coat-wreath-door",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-nyc-taxis-street",
+     "at": 2.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-long-fur-collar-coat",
+     "at": 3.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-porsche-stone-cottage",
+     "at": 3.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-cow-print-coat",
+     "at": 3.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-london-street-walk",
+     "at": 4.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-chicago-jewelers-row",
+     "at": 4.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-bag-with-clementine",
+     "at": 6.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-jeans-boots-windowsill",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-yellow-cosmos-kitchen",
+     "at": 6.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "cf-library-bookshelf",
+    "cf-record-player-rugs"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "at": [
+    7.2,
+    7.6
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-rug-stairs-portrait",
+     "at": 8.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-sofa-loafers",
+     "at": 8.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-blossom-branch-vase",
+     "at": 9.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-spiral-staircase",
+     "at": 9.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-coats-on-hooks",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-green-bedroom",
+     "at": 10.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-park-oak-tree",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-friends-tube-tops",
+     "at": 11.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-silver-convertible",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-backless-dress-gravel",
+     "at": 12.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-car-and-wooden-boat",
+     "at": 12.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-mirror-selfie-jewellery",
+     "at": 12.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-luggage-stack",
+     "at": 13.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-closet-bags-furs",
+     "at": 13.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-glass-house-lounge",
+     "at": 14.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-pear-porridge",
+     "at": 14.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-bedside-lamp",
+     "at": 14.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-nyc-window-view",
+     "at": 15.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "cf-nyc-night-aerial",
+     "at": 15.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "_comment": "2026 vibe board (its newest 50 of 61 pins): 2014 Tumblr nostalgia, one centred photo at a time with thin white borders, plus two 2x3 grids of squares, the first filling top-left to bottom-right, the second the reverse. The small sources sit only in the grids, where they show at about their own size. Opens on the band tees and ends held on the ferris wheel and palms. Hard cuts only, no fades, on a steady 150 BPM grid (0.4 s per step) because no song was given. Light purple background.",
+ "name": "2026-vibe",
+ "version": "v1_centred_light_purple",
+ "vibe": "2014 Tumblr nostalgia: band tees, emoji pillows, mustaches, owl necklaces, snapbacks, Coachella",
+ "song": "audio/v26-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 13.2,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.0,
+  "lift": 4,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 11
+ },
+ "background": "#DCCDF0",
+ "border": {
+  "px": 6,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "v26-band-tees-flat-lay": {
+   "kind": "merch"
+  },
+  "v26-emoji-pillows": {
+   "kind": "friends"
+  },
+  "v26-mustache-nails": {
+   "kind": "nails"
+  },
+  "v26-owl-necklaces": {
+   "kind": "jewelry"
+  },
+  "v26-heart-hands-sunset": {
+   "kind": "sunset"
+  },
+  "v26-baby-lips-balms": {
+   "kind": "beauty"
+  },
+  "v26-converse-circle": {
+   "kind": "shoes"
+  },
+  "v26-palm-tree-sky": {
+   "kind": "palm"
+  },
+  "v26-sparkler-peace-sign": {
+   "kind": "night"
+  },
+  "v26-unicorn-onesie-selfie": {
+   "kind": "selfie"
+  },
+  "v26-snapback-duo": {
+   "kind": "friends"
+  },
+  "v26-teen-magazines": {
+   "kind": "magazines"
+  },
+  "v26-heart-hair": {
+   "kind": "portrait"
+  },
+  "v26-bracelet-stack": {
+   "kind": "jewelry"
+  },
+  "v26-beach-cruiser-friends": {
+   "kind": "friends"
+  },
+  "v26-makeup-bag": {
+   "kind": "beauty"
+  },
+  "v26-mustache-phone-case": {
+   "kind": "selfie"
+  },
+  "v26-sunglasses-palm-reflection": {
+   "kind": "accessory"
+  },
+  "v26-flower-crown-trio": {
+   "kind": "friends"
+  },
+  "v26-keep-calm-listen-to-music": {
+   "kind": "text"
+  },
+  "v26-three-friends-desert-road": {
+   "kind": "friends"
+  },
+  "v26-macarons-app-logo": {
+   "kind": "food"
+  },
+  "v26-angel-wings-mural": {
+   "kind": "portrait"
+  },
+  "v26-jewelled-headband": {
+   "kind": "portrait2",
+   "crop": [
+    42,
+    36,
+    1080,
+    1081
+   ],
+   "_crop": "removes the black frame band around the photo"
+  },
+  "v26-ice-cream-cutoffs": {
+   "kind": "summer"
+  },
+  "v26-three-friends-selfie": {
+   "kind": "friends"
+  },
+  "v26-spiked-cap": {
+   "kind": "portrait"
+  },
+  "v26-ferris-wheel-palms": {
+   "kind": "festival"
+  }
+ },
+ "not_used": {
+  "pink drink and sunglasses, coffee among magazines, frappuccino with a sparkly tee": "drink photos, left out as on the other boards",
+  "bikinis in the car boot, friends in the pool, hair flip in the pool": "swimwear, left out as on the other boards (the hair flip also has a TikTok handle on it)",
+  "party with shirtless guys, dark party crowd": "racy or too dark",
+  "hoverboard": "a carousel arrow and dots from a screenshot sit over the photo",
+  "glitter phone cases": "a shop watermark beside the cases that can't be cropped off without cutting a case",
+  "two caps": "a chat-bubble icon from a screenshot over the corner",
+  "arm-party bracelets selfie, fringe band tee, sprinkle lips, wristband stack, fur pillows, two friends in the mirror, convertible at sunset, Forever Young arms, film camera flat lay, feet in the surf, bubblegum and sunglasses": "too small to look sharp (under about 500 px)"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-band-tees-flat-lay",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-emoji-pillows",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-mustache-nails",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-jewelled-headband",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "v26-owl-necklaces",
+    "v26-heart-hands-sunset",
+    "v26-baby-lips-balms",
+    "v26-converse-circle",
+    "v26-palm-tree-sky",
+    "v26-sparkler-peace-sign"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     5
+    ]
+   ],
+   "at": [
+    2.0,
+    2.4,
+    2.8,
+    3.2,
+    3.6,
+    4.0
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-unicorn-onesie-selfie",
+     "at": 4.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-snapback-duo",
+     "at": 5.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-teen-magazines",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-heart-hair",
+     "at": 6.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "v26-bracelet-stack",
+    "v26-beach-cruiser-friends",
+    "v26-makeup-bag",
+    "v26-mustache-phone-case",
+    "v26-sunglasses-palm-reflection",
+    "v26-flower-crown-trio"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "reveal": [
+    [
+     5
+    ],
+    [
+     4
+    ],
+    [
+     3
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    6.4,
+    6.8,
+    7.2,
+    7.6,
+    8.0,
+    8.4
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-keep-calm-listen-to-music",
+     "at": 9.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-three-friends-desert-road",
+     "at": 9.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-macarons-app-logo",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-angel-wings-mural",
+     "at": 10.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-ice-cream-cutoffs",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-three-friends-selfie",
+     "at": 11.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-spiked-cap",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "v26-ferris-wheel-palms",
+     "at": 12.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
