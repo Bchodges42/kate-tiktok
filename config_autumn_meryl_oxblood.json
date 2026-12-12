@@ -1,0 +1,411 @@
+{
+ "_comment": "Autumn board, 18 s as asked. The two Meryl Streep stills (the toast and the sip, from the same video call) share the opening slide, stacked and on screen together from frame 0, as the hook. Then furs, boots, vintage wardrobes and nights out: tall photos as centred singles held two beats, the wide photos in two columns of three and the two squares as a stacked pair. Deep oxblood, thin white borders, hard cuts only, steady 150 BPM grid (45 steps) because no song was given. Ends held on the gold fringe dress.",
+ "name": "autumn",
+ "version": "v1_meryl_open_oxblood",
+ "vibe": "autumn: fur coats, boots, Manolos, vintage racks, nights out",
+ "song": "audio/autumn-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 18.0,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#4B1E22",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "au-meryl-streep-toast": {
+   "kind": "meryl",
+   "crop": [
+    0,
+    0,
+    750,
+    376
+   ],
+   "_crop": "removes a small red app star stamped in the bottom-right corner (bottom 36 px)"
+  },
+  "au-meryl-streep-sip": {
+   "kind": "meryl2"
+  },
+  "au-fur-coat-rack": {
+   "kind": "rack"
+  },
+  "au-striped-tights-fur-heels": {
+   "kind": "legs"
+  },
+  "au-fur-coat-coffee-selfie": {
+   "kind": "friends"
+  },
+  "au-fur-and-studded-boots": {
+   "kind": "boots"
+  },
+  "au-polka-dot-belt": {
+   "kind": "belt"
+  },
+  "au-pink-bag-contents": {
+   "kind": "bag"
+  },
+  "au-jazz-club-door": {
+   "kind": "place"
+  },
+  "au-sequin-knit-top": {
+   "kind": "top"
+  },
+  "au-manolo-row": {
+   "kind": "shoes"
+  },
+  "au-courtyard-cafe-pair": {
+   "kind": "friends"
+  },
+  "au-rainy-nyc-yellow-top": {
+   "kind": "street"
+  },
+  "au-pony-hair-mules": {
+   "kind": "shoes"
+  },
+  "au-vanity-dresser": {
+   "kind": "vanity"
+  },
+  "au-cafe-boots": {
+   "kind": "boots"
+  },
+  "au-clothes-on-bed": {
+   "kind": "pile"
+  },
+  "au-cat-among-shoes": {
+   "kind": "cat"
+  },
+  "au-skirt-on-rug": {
+   "kind": "skirt"
+  },
+  "au-fur-coats-on-street": {
+   "kind": "friends"
+  },
+  "au-white-dress-record": {
+   "kind": "dress"
+  },
+  "au-bag-pile": {
+   "kind": "bag"
+  },
+  "au-sink-shoes-coffee": {
+   "kind": "sink"
+  },
+  "au-gold-fringe-dress": {
+   "kind": "dress"
+  }
+ },
+ "_meryl": "Who is in these two stills is the user's word; both are 750 px wide screen grabs, so they look a little soft.",
+ "not_used": {
+  "wine glasses in the sink, wine bottles, martini on the piano, bottles on ice in the bath, glasses in a steel sink, shelf with wine glasses": "drink photos, left out as on the other boards",
+  "friends holding wine, pink sequin skirt with a cocktail, wine glass at a party, shoes in the fridge with champagne": "drinks in hand or in shot",
+  "fur hug with a cigarette, cigarette in the convertible, cigarettes on the kerb, lighting a cigarette by the bus": "smoking",
+  "man on the train": "text baked onto the photo",
+  "book and sunglasses": "a wine glass and cigarettes in shot",
+  "pink fringe dress, sunglasses trio, peacock, convertible": "too small (under 500 px)",
+  "striped kaftan, blossom window, pink blossom table": "summer and spring, off the autumn theme",
+  "fur rack on the street": "near-duplicate of the fur coat rack",
+  "shoes on the floor, jeans on the zebra sofa, lunch from above": "trimmed to fit 18 s",
+  "2 of the board's 52 pins": "not in Pinterest's feed (only the newest 50 are)"
+ },
+ "slides": [
+  {
+   "type": "sym",
+   "images": [
+    "au-meryl-streep-toast",
+    "au-meryl-streep-sip"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     0,
+     1
+    ]
+   ],
+   "at": [
+    0.0
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-fur-coat-rack",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-striped-tights-fur-heels",
+     "at": 2.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-fur-coat-coffee-selfie",
+     "at": 3.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "au-fur-and-studded-boots",
+    "au-polka-dot-belt",
+    "au-pink-bag-contents"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "at": [
+    4.0,
+    4.4,
+    4.8
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-jazz-club-door",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-sequin-knit-top",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-manolo-row",
+     "at": 7.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-courtyard-cafe-pair",
+     "at": 8.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "au-rainy-nyc-yellow-top",
+    "au-pony-hair-mules"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "at": [
+    8.8,
+    9.2
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-vanity-dresser",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-cafe-boots",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-clothes-on-bed",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "au-cat-among-shoes",
+    "au-skirt-on-rug",
+    "au-fur-coats-on-street"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    12.4,
+    12.8,
+    13.2
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-white-dress-record",
+     "at": 14.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-bag-pile",
+     "at": 14.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-sink-shoes-coffee",
+     "at": 15.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "au-gold-fringe-dress",
+     "at": 16.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
