@@ -1,0 +1,396 @@
+{
+ "_comment": "Euro summer outfits board: one outfit at a time in the centre, thin white borders, the background hard-cutting on every new slide to whichever of six summer brights (turquoise, tangerine, lemon, hot pink, cobalt, lime) stands out most against that slide's photo, never the same colour as the outfit and never either of the two slides before (no fades). Colour order: greens, aqua, yellows and creams, pinks and purples, then reds, zebra and night. The two wide photos stack as a pair. Opens on the lime fringe dress at sunset and ends held on the sequin top at night. Hard cuts on a steady 150 BPM grid (0.4 s per step) because no song was given.",
+ "name": "euro-summer-outfits",
+ "version": "v1_centred_stack_brights",
+ "vibe": "euro summer: fringe, zebra, halters, gold jewellery, bright colour",
+ "song": "audio/euro-summer-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 10.8,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#00C2CB",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "eso-lime-fringe-dress": {
+   "kind": "fringe"
+  },
+  "eso-green-halter-mosaic": {
+   "kind": "halter"
+  },
+  "eso-lime-skirt-pendant": {
+   "kind": "tank"
+  },
+  "eso-zebra-halter-green-bag": {
+   "kind": "zebra"
+  },
+  "eso-mint-kaftan": {
+   "kind": "kaftan"
+  },
+  "eso-denim-and-silver": {
+   "kind": "friends"
+  },
+  "eso-yellow-scarf-top": {
+   "kind": "fringe"
+  },
+  "eso-gold-jewellery": {
+   "kind": "jewellery"
+  },
+  "eso-white-fringe-skirt": {
+   "kind": "fringe"
+  },
+  "eso-white-tee-capris": {
+   "kind": "tee"
+  },
+  "eso-cream-cowl-back": {
+   "kind": "back"
+  },
+  "eso-peach-fringe-skirt": {
+   "kind": "fringe"
+  },
+  "eso-heels-pile": {
+   "kind": "shoes"
+  },
+  "eso-pink-lace-top": {
+   "kind": "lace"
+  },
+  "eso-magenta-off-shoulder": {
+   "kind": "dress"
+  },
+  "eso-magenta-bag": {
+   "kind": "bag"
+  },
+  "eso-snakeskin-purple-skirt": {
+   "kind": "skirt"
+  },
+  "eso-purple-top-zebra-skirt": {
+   "kind": "zebra"
+  },
+  "eso-heels-on-cobbles": {
+   "kind": "shoes"
+  },
+  "eso-red-halter": {
+   "kind": "halter"
+  },
+  "eso-paisley-fringe-skirt": {
+   "kind": "fringe"
+  },
+  "eso-zebra-skirt-mirror": {
+   "kind": "zebra"
+  },
+  "eso-sequin-top-night": {
+   "kind": "sequin"
+  }
+ },
+ "not_used": {
+  "spritz in hand, raised glass in Lisbon, wine glasses on the wall ledge": "drink photos, left out as on the other boards",
+  "striped bikini close-up, sparkly bralette close-up, open shirt, deep-plunge cover-up": "racy for the account, left out as on the other boards",
+  "sequin Jimmy Choo slingbacks": "already in the New Year's edit",
+  "black skirt with belt": "too small (474 px)",
+  "zebra shorts with black top": "a third zebra piece; kept two",
+  "shearling coat at the cafe": "a winter coat on a summer board"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "bg": "#2D6BFF",
+   "shots": [
+    {
+     "image": "eso-lime-fringe-dress",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#00C2CB",
+   "shots": [
+    {
+     "image": "eso-green-halter-mosaic",
+     "at": 0.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FFD83D",
+   "shots": [
+    {
+     "image": "eso-lime-skirt-pendant",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "eso-zebra-halter-green-bag",
+     "at": 1.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF7A1F",
+   "shots": [
+    {
+     "image": "eso-mint-kaftan",
+     "at": 2.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#00C2CB",
+   "shots": [
+    {
+     "image": "eso-denim-and-silver",
+     "at": 2.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#2D6BFF",
+   "shots": [
+    {
+     "image": "eso-yellow-scarf-top",
+     "at": 2.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#9BE15D",
+   "shots": [
+    {
+     "image": "eso-gold-jewellery",
+     "at": 3.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FFD83D",
+   "shots": [
+    {
+     "image": "eso-white-fringe-skirt",
+     "at": 3.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF7A1F",
+   "shots": [
+    {
+     "image": "eso-white-tee-capris",
+     "at": 4.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "eso-cream-cowl-back",
+     "at": 4.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#00C2CB",
+   "shots": [
+    {
+     "image": "eso-peach-fringe-skirt",
+     "at": 4.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#2D6BFF",
+   "shots": [
+    {
+     "image": "eso-heels-pile",
+     "at": 5.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#9BE15D",
+   "shots": [
+    {
+     "image": "eso-pink-lace-top",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FFD83D",
+   "shots": [
+    {
+     "image": "eso-magenta-off-shoulder",
+     "at": 6.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#00C2CB",
+   "shots": [
+    {
+     "image": "eso-magenta-bag",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FF4FA8",
+   "shots": [
+    {
+     "image": "eso-snakeskin-purple-skirt",
+     "at": 6.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "bg": "#FF7A1F",
+   "images": [
+    "eso-purple-top-zebra-skirt",
+    "eso-heels-on-cobbles"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "at": [
+    7.2,
+    7.6
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "bg": "#2D6BFF",
+   "shots": [
+    {
+     "image": "eso-red-halter",
+     "at": 8.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#FFD83D",
+   "shots": [
+    {
+     "image": "eso-paisley-fringe-skirt",
+     "at": 8.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#00C2CB",
+   "shots": [
+    {
+     "image": "eso-zebra-skirt-mirror",
+     "at": 9.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "bg": "#9BE15D",
+   "shots": [
+    {
+     "image": "eso-sequin-top-night",
+     "at": 9.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}

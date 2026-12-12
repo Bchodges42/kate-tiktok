@@ -1,0 +1,56 @@
+23 steps, 23 photos, 22 slides, 10.80 s (music ends 10.80 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.108 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   65%
+  slide  2 stack   59%
+  slide  3 stack   58%
+  slide  4 stack   64%
+  slide  5 stack   63%
+  slide  6 stack   55%
+  slide  7 stack   61%
+  slide  8 stack   64%
+  slide  9 stack   64%
+  slide 10 stack   64%
+  slide 11 stack   54%
+  slide 12 stack   63%
+  slide 13 stack   55%
+  slide 14 stack   65%
+  slide 15 stack   61%
+  slide 16 stack   66%
+  slide 17 stack   64%
+  slide 18 sym     68%  (gap 20 px)
+  slide 19 stack   68%
+  slide 20 stack   67%
+  slide 21 stack   60%
+  slide 22 stack   55%
+
+ 1.  0.00s  slide 1  swap  eso-lime-fringe-dress [fringe]
+ 2.  0.80s  slide 2  swap  eso-green-halter-mosaic [halter]
+ 3.  1.20s  slide 3  swap  eso-lime-skirt-pendant [tank]
+ 4.  1.60s  slide 4  swap  eso-zebra-halter-green-bag [zebra]
+ 5.  2.00s  slide 5  swap  eso-mint-kaftan [kaftan]
+ 6.  2.40s  slide 6  swap  eso-denim-and-silver [friends]
+ 7.  2.80s  slide 7  swap  eso-yellow-scarf-top [fringe]
+ 8.  3.20s  slide 8  swap  eso-gold-jewellery [jewellery]
+ 9.  3.60s  slide 9  swap  eso-white-fringe-skirt [fringe]
+10.  4.00s  slide 10 swap  eso-white-tee-capris [tee]
+11.  4.40s  slide 11 swap  eso-cream-cowl-back [back]
+12.  4.80s  slide 12 swap  eso-peach-fringe-skirt [fringe]
+13.  5.20s  slide 13 swap  eso-heels-pile [shoes]
+14.  5.60s  slide 14 swap  eso-pink-lace-top [lace]
+15.  6.00s  slide 15 swap  eso-magenta-off-shoulder [dress]
+16.  6.40s  slide 16 swap  eso-magenta-bag [bag]
+17.  6.80s  slide 17 swap  eso-snakeskin-purple-skirt [skirt]
+18.  7.20s  slide 18 grid  eso-purple-top-zebra-skirt [zebra]
+19.  7.60s  slide 18 grid  eso-heels-on-cobbles [shoes]
+20.  8.40s  slide 19 swap  eso-red-halter [halter]
+21.  8.80s  slide 20 swap  eso-paisley-fringe-skirt [fringe]
+22.  9.20s  slide 21 swap  eso-zebra-skirt-mirror [zebra]
+23.  9.60s  slide 22 swap  eso-sequin-top-night [sequin]
