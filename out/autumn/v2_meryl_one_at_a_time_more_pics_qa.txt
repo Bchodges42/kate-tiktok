@@ -1,0 +1,62 @@
+29 steps, 29 photos, 22 slides, 18.00 s (music ends 18.00 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.075 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 sym     46%  (gap 20 px)
+  slide  2 stack   54%
+  slide  3 stack   63%
+  slide  4 sym     73%  (gap 20 px)
+  slide  5 stack   59%
+  slide  6 sym     60%  (gap 20 px)
+  slide  7 stack   64%
+  slide  8 stack   60%
+  slide  9 stack   57%
+  slide 10 sym     64%  (gap 20 px)
+  slide 11 stack   64%
+  slide 12 stack   64%
+  slide 13 stack   57%
+  slide 14 stack   54%
+  slide 15 stack   64%
+  slide 16 stack   64%
+  slide 17 sym     56%  (gap 20 px)
+  slide 18 stack   62%
+  slide 19 stack   62%
+  slide 20 stack   60%
+  slide 21 stack   51%
+  slide 22 stack   60%
+
+ 1.  0.00s  slide 1  grid  au-meryl-streep-toast [meryl]
+ 2.  0.40s  slide 1  grid  au-meryl-streep-sip [meryl2]
+ 3.  1.20s  slide 2  swap  au-fur-coat-rack [rack]
+ 4.  2.00s  slide 3  swap  au-striped-tights-fur-heels [legs]
+ 5.  2.40s  slide 4  grid  au-fur-coat-coffee-selfie [friends]
+ 6.  2.80s  slide 4  grid  au-jeans-on-zebra-sofa [jeans]
+ 7.  3.60s  slide 5  swap  au-jazz-club-door [place]
+ 8.  4.40s  slide 6  grid  au-fur-and-studded-boots [boots]
+ 9.  4.80s  slide 6  grid  au-polka-dot-belt [belt]
+10.  5.20s  slide 6  grid  au-pink-bag-contents [bag]
+11.  6.00s  slide 7  swap  au-sequin-knit-top [top]
+12.  6.80s  slide 8  swap  au-manolo-row [shoes]
+13.  7.20s  slide 9  swap  au-courtyard-cafe-pair [friends]
+14.  8.00s  slide 10 grid  au-rainy-nyc-yellow-top [street]
+15.  8.40s  slide 10 grid  au-pony-hair-mules [shoes]
+16.  9.20s  slide 11 swap  au-vanity-dresser [vanity]
+17.  9.60s  slide 12 swap  au-lunch-from-above [table]
+18. 10.00s  slide 13 swap  au-cafe-boots [boots]
+19. 10.80s  slide 14 swap  au-clothes-on-bed [pile]
+20. 11.20s  slide 15 swap  au-shoes-in-fridge [fridge]
+21. 11.60s  slide 16 swap  au-fur-rack-on-street [rack]
+22. 12.40s  slide 17 grid  au-fur-coats-on-street [friends]
+23. 12.80s  slide 17 grid  au-skirt-on-rug [skirt]
+24. 13.20s  slide 17 grid  au-cat-among-shoes [cat]
+25. 14.00s  slide 18 swap  au-white-dress-record [dress]
+26. 14.80s  slide 19 swap  au-shoes-on-floor [shoes]
+27. 15.20s  slide 20 swap  au-bag-pile [bag]
+28. 16.00s  slide 21 swap  au-sink-shoes-coffee [sink]
+29. 16.80s  slide 22 swap  au-gold-fringe-dress [dress]
