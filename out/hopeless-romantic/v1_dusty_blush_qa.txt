@@ -1,0 +1,40 @@
+16 steps, 16 photos, 13 slides, 13.20 s (music ends 13.20 s)
+sync: every change within 0.00 frames of its beat (mean 0.00) -> PASS
+stillness: max held-frame change 0.033 -> PASS
+shape: every photo whole, at its own width-to-height shape -> PASS
+repeats: none -> PASS
+variety: no two photos of the same kind touching, back to back, or across the loop -> PASS
+position: every photo and every arrangement centred on the screen's vertical centre line
+symmetry: mirror-symmetric at every moment; worst mismatch 0 px (0.0% of that photo's width) -> PASS
+
+screen covered by photos, per slide (finished slide):
+  slide  1 stack   60%
+  slide  2 stack   64%
+  slide  3 stack   63%
+  slide  4 stack   60%
+  slide  5 sym     63%  (gap 20 px)
+  slide  6 stack   58%
+  slide  7 stack   63%
+  slide  8 stack   60%
+  slide  9 sym     57%  (gap 20 px)
+  slide 10 stack   64%
+  slide 11 stack   58%
+  slide 12 stack   64%
+  slide 13 stack   60%
+
+ 1.  0.00s  slide 1  swap  hr-couple-at-fountain [couple]
+ 2.  1.20s  slide 2  swap  hr-pink-ballet-flats [shoes]
+ 3.  2.00s  slide 3  swap  hr-night-alley-walk [couple]
+ 4.  2.80s  slide 4  swap  hr-window-desk-teapot [room]
+ 5.  3.60s  slide 5  grid  hr-embrace-at-museum [couple]
+ 6.  4.00s  slide 5  grid  hr-two-mugs [coffee]
+ 7.  4.80s  slide 6  swap  hr-piano-corner [room]
+ 8.  5.60s  slide 7  swap  hr-flowers-in-arms [flowers]
+ 9.  6.40s  slide 8  swap  hr-cat-at-window [cat]
+10.  7.20s  slide 9  grid  hr-couple-mountain-view [couple]
+11.  7.60s  slide 9  grid  hr-horses-nuzzling [horses]
+12.  8.00s  slide 9  grid  hr-street-dance [couple]
+13.  9.20s  slide 10 swap  hr-reading-in-bed [book]
+14. 10.00s  slide 11 swap  hr-tuscan-window [view]
+15. 10.80s  slide 12 swap  hr-photo-booth [couple]
+16. 11.60s  slide 13 swap  hr-flower-newsstand [flowers]

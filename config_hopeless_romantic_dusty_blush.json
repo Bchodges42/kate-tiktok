@@ -1,0 +1,280 @@
+{
+ "_comment": "Hopeless romantic board: couples alternate with the small romantic things (pink ballet flats, two mugs, a piano, an armful of flowers, a cat at the window) so no two couples sit back to back. Tall photos as centred singles held two beats; the two squares stack as a pair (the museum embrace over two mugs) and the three wides make a column (older couple, horses nuzzling, a street dance), where they show near their own size. Dusty blush, thin white borders, hard cuts only, steady 150 BPM grid because no song was given. Opens on the couple at the fountain and ends held on the flower stall.",
+ "name": "hopeless-romantic",
+ "version": "v1_dusty_blush",
+ "vibe": "hopeless romantic: couples in Paris and museums, flowers, ballet flats, coffee for two",
+ "song": "audio/hopeless-romantic-150bpm-guide.wav",
+ "_song_comment": "No song given: a plain 150 BPM beat guide; post the silent copy with any sound near 150 (or 75) BPM.",
+ "end_at": 13.2,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.97,
+  "grain": 2.5,
+  "grain_seed": 11
+ },
+ "background": "#E8D6D0",
+ "border": {
+  "px": 5,
+  "color": "#FFFFFF"
+ },
+ "max_box": [
+  0.92,
+  0.74
+ ],
+ "center_y": 0.48,
+ "images_dir": "images",
+ "images": {
+  "hr-couple-at-fountain": {
+   "kind": "couple"
+  },
+  "hr-pink-ballet-flats": {
+   "kind": "shoes"
+  },
+  "hr-night-alley-walk": {
+   "kind": "couple"
+  },
+  "hr-window-desk-teapot": {
+   "kind": "room"
+  },
+  "hr-embrace-at-museum": {
+   "kind": "couple"
+  },
+  "hr-two-mugs": {
+   "kind": "coffee"
+  },
+  "hr-piano-corner": {
+   "kind": "room"
+  },
+  "hr-flowers-in-arms": {
+   "kind": "flowers"
+  },
+  "hr-cat-at-window": {
+   "kind": "cat"
+  },
+  "hr-couple-mountain-view": {
+   "kind": "couple"
+  },
+  "hr-horses-nuzzling": {
+   "kind": "horses"
+  },
+  "hr-street-dance": {
+   "kind": "couple"
+  },
+  "hr-reading-in-bed": {
+   "kind": "book"
+  },
+  "hr-tuscan-window": {
+   "kind": "view"
+  },
+  "hr-photo-booth": {
+   "kind": "couple"
+  },
+  "hr-flower-newsstand": {
+   "kind": "flowers"
+  }
+ },
+ "not_used": {
+  "cat on a lap, ballroom blur, Dalmatians, rain street, gallery couple, museum lounging, dance blur, Range Rover by the tree": "too small (500 px or less)",
+  "cafe table with wine bottles": "drinks, left out",
+  "sketching at a cafe": "a rolled cigarette on the table",
+  "second pair of pink ballet flats": "near-duplicate of the first",
+  "black-and-white museum couple, couple before the painting": "a third and fourth museum couple; kept one",
+  "yoga studio, patterned staircase, brown Porsche, Range Rover, mudroom": "off the romantic theme or palette",
+  "parlour, fireplace room, matcha and latte, coffee pour, chandelier, jazz bar, snowy house, man with the cat, garden doors, coffee in bed, orchestra": "trimmed to keep the edit near 13 s"
+ },
+ "slides": [
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-couple-at-fountain",
+     "at": 0.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-pink-ballet-flats",
+     "at": 1.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-night-alley-walk",
+     "at": 2.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-window-desk-teapot",
+     "at": 2.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "hr-embrace-at-museum",
+    "hr-two-mugs"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "reveal": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "at": [
+    3.6,
+    4.0
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-piano-corner",
+     "at": 4.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-flowers-in-arms",
+     "at": 5.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-cat-at-window",
+     "at": 6.4,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "sym",
+   "images": [
+    "hr-street-dance",
+    "hr-horses-nuzzling",
+    "hr-couple-mountain-view"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "reveal": [
+    [
+     2
+    ],
+    [
+     1
+    ],
+    [
+     0
+    ]
+   ],
+   "at": [
+    7.2,
+    7.6,
+    8.0
+   ],
+   "gap": 20,
+   "margin": [
+    60,
+    140
+   ],
+   "mirror": false
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-reading-in-bed",
+     "at": 9.2,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-tuscan-window",
+     "at": 10.0,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-photo-booth",
+     "at": 10.8,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "type": "stack",
+   "shots": [
+    {
+     "image": "hr-flower-newsstand",
+     "at": 11.6,
+     "op": "swap",
+     "scale": 1.0
+    }
+   ]
+  }
+ ]
+}
