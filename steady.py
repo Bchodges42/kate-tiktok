@@ -11,6 +11,9 @@
   style "pile":   an overlapping collage. Every photo lands on top of the pile at the same area
                   (so a cover is never smaller than what it covers), with a thin border and a soft
                   shadow, cycling through anchor spots that keep the pile balanced on screen.
+                  "phrases": {"layouts": ["pile", "column", ...]} makes some groups a straight, centred
+                  column instead: one width for every photo, one gap, filled top to bottom or bottom to top
+                  ("column_fill" in the pile block), never overlapping; "steps" may then be a list per group.
 
 No song is needed: cuts sit on an exact beat grid (bpm). The main MP4 carries a plain kick-drum
 beat guide so the timing can be heard; the _silent.mp4 is for posting with any TikTok sound at
@@ -153,9 +156,12 @@ def main():
     total_beats = int(math.ceil(sum(dur) / bar) * bar) if cfg.get("end_on_bar", True) else sum(dur)  # in steps
     # optional phrases: a burst of photos, the finished pile holds, then a clear to the background
     # before the next phrase starts on a fresh bar ("phrases": {"sizes": [6, 6, 7], "steps": 16, "clear_steps": 2})
+    # "steps" may be a list, one per phrase; "layouts" (pile style) names each phrase's look:
+    # "pile" (the stack) or "column" (photos fill a straight, centred column one at a time, no overlap)
     ph = cfg.get("phrases")
     if ph:
         assert sum(ph["sizes"]) == len(order), "phrase sizes must add up to the number of photos"
+        steps_l = ph["steps"] if isinstance(ph["steps"], list) else [ph["steps"]] * len(ph["sizes"])
         step_of, first, clears, i, p0 = [], set(), [], 0, 0
         for n, size in enumerate(ph["sizes"]):
             first.add(i)
@@ -163,7 +169,7 @@ def main():
             for j in range(size):
                 step_of.append(cur); cur += dur[i]; i += 1
             # the finished pile keeps its hold; a phrase with a clip grows to the next bar line
-            L = int(math.ceil((cur - p0 + ph["steps"] - size) / bar) * bar)
+            L = int(math.ceil((cur - p0 + steps_l[n] - size) / bar) * bar)
             if n < len(ph["sizes"]) - 1 and ph["clear_steps"] > 0:  # 0 = no blank screen, the next phrase cuts straight in
                 clears.append(p0 + L - ph["clear_steps"])
             p0 += L
@@ -275,9 +281,29 @@ def main():
         area = min(p["area_frac"] * W * H, fit)
         # optional: each phrase gets its own (bigger) area, capped by that phrase's widest/tallest photo
         starts_ph = sorted(first) + [len(order)]
+        layouts = (ph or {}).get("layouts") or ["pile"] * (len(starts_ph) - 1)
+        lay_of = {j: layouts[n] for n, (a0, a1) in enumerate(zip(starts_ph, starts_ph[1:])) for j in range(a0, a1)}
+        # column phrases: every photo the same width, stacked with one gap, the block centred on screen;
+        # filled top to bottom or bottom to top ("column_fill", cycling), straight and never overlapping
+        col_box, col_n = {}, 0
+        for a0, a1 in zip(starts_ph, starts_ph[1:]):
+            if lay_of[a0] != "column":
+                continue
+            n_c, gap = a1 - a0, p.get("column_gap", 24)
+            fill = (p.get("column_fill") or ["ttb", "btt"])[col_n % len(p.get("column_fill") or ["ttb", "btt"])]; col_n += 1
+            slot = list(range(a0, a1)) if fill == "ttb" else list(range(a1 - 1, a0 - 1, -1))  # top to bottom
+            rs = [srcs[order[j]].width / srcs[order[j]].height for j in slot]
+            wc = min(W - 2 * m - 2 * bord, (bot - m - (n_c - 1) * gap - 2 * bord * n_c) / sum(1 / q for q in rs))
+            hs = [int(wc / q) for q in rs]; wc = int(wc)
+            yy = m + (bot - m - (sum(hs) + 2 * bord * n_c + (n_c - 1) * gap)) / 2
+            for j, hh in zip(slot, hs):
+                col_box[j] = (wc, hh, W / 2, yy + bord + hh / 2)
+                yy += hh + 2 * bord + gap
         ph_area = {}
         if p.get("area_per_phrase"):
             for a0, a1 in zip(starts_ph, starts_ph[1:]):
+                if lay_of[a0] == "column":
+                    continue
                 # "wide_first": a phrase may open on a wide photo at its own (smaller) best fit; the
                 # photos that then cover it are all bigger, so the rest of the stack is not held small
                 rest = order[a0 + 1:a1] if p.get("wide_first") and a1 - a0 > 1 else order[a0:a1]
@@ -303,7 +329,9 @@ def main():
                 h = bot - m - 2 * bord; w = h * r
             w, h = int(round(w)), int(round(h))
             cx, cy = spots[(i - max(f for f in first if f <= i)) % len(spots)]
-            if p.get("final_center") and i == len(order) - 1:
+            if i in col_box:
+                w, h, cx, cy = col_box[i]
+            elif p.get("final_center") and i == len(order) - 1:
                 # finale: dead centre of the screen, a little bigger than the rest (never smaller)
                 g = p.get("final_scale", 1.0)
                 g = min(g, (W - 2 * m - 2 * bord) / w, (bot - m - 2 * bord) / h)
@@ -311,7 +339,7 @@ def main():
                 cx, cy = W / 2, H / 2
             fw, fh = w + 2 * bord, h + 2 * bord
             pre_areas.append(fw * fh)
-            t = tilts[i % len(tilts)] if not (p.get("final_center") and i == len(order) - 1) else 0
+            t = tilts[i % len(tilts)] if not (p.get("final_center") and i == len(order) - 1) and i not in col_box else 0
             if t:  # tilted: compose the bordered photo, rotate it whole, alpha-blend it centred on (cx, cy)
                 tile = Image.new("RGB", (fw, fh), tuple(int(v) for v in bcols[i % len(bcols)]))
                 tile.paste(Image.fromarray(np.clip(grade(np.asarray(im.resize((w, h), Image.LANCZOS)), cfg["grade"]), 0, 255).astype(np.uint8)), (bord, bord))
@@ -354,8 +382,15 @@ def main():
             cover.append(cov.mean())
         areas = pre_areas  # photo + border area before any tilt
         for i in range(1, len(areas)):
-            if i not in first and areas[i] < 0.97 * areas[i - 1]:
+            if i not in first and i not in col_box and areas[i] < 0.97 * areas[i - 1]:
                 errs.append(f"{order[i]} is smaller than the photo it covers")
+    if cfg["style"] == "pile":
+        for a in col_box:
+            for b in col_box:
+                if a < b and lay_of[a] == lay_of[b] and max(f for f in first if f <= a) == max(f for f in first if f <= b):
+                    xa, ya, wa, ha = boxes[a]; xb, yb, wb, hb = boxes[b]
+                    if xa < xb + wb and xb < xa + wa and ya < yb + hb and yb < ya + ha:
+                        errs.append(f"{order[a]} and {order[b]} overlap in a column")
     for k, (x, y, w, h) in zip(order, boxes):
         if x < 0 or y < 0 or x + w > W or y + h > H:
             errs.append(f"{k} runs off the screen")
@@ -454,7 +489,12 @@ def main():
            *[f"clip: {k} plays {clip_len[k] * spb:.2f} s ({clip_len[k]} {'beats' if ppb == 1 else 'steps'}) in full before the next photo lands" for k in clips],
            "variety: no two photos of the same kind back to back -> PASS"]
     if cfg["style"] == "pile":
-        rep.append("overlap: every photo lands at the same area as the one it covers, never smaller -> PASS")
+        rep.append("overlap: every photo lands at the same area as the one it covers, never smaller"
+                   + ("; photos in a column never overlap" if col_box else "") + " -> PASS")
+        if col_box:
+            rep.append("groups: " + ", ".join(f"{lay_of[a0]} of {a1 - a0}" for a0, a1 in zip(starts_ph, starts_ph[1:]))
+                       + "; columns are straight, centred, one photo width, filled " + " then ".join({"ttb": "top to bottom", "btt": "bottom to top"}[d] for d in ((p.get("column_fill") or ["ttb", "btt"]) * 9)[:col_n]))
+            rep.append("screen filled when each group is complete: " + ", ".join(f"{cover[a1 - 1]:.0%}" for a0, a1 in zip(starts_ph, starts_ph[1:])))
         rep.append(f"screen filled: {cover[3]:.0%} after 4 photos, {cover[-1]:.0%} at the end"
                    + (f" (photos stay above y={bot} so the background's stickers show)" if "bottom_px" in p else ""))
         if p.get("final_center"):

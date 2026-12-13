@@ -12,6 +12,7 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 - **Thin borders.** White or cream, a few pixels.
 - **Cream and off-white backgrounds** (`#F4ECDA`, `#F7F4EE`), and deep or dusty colours pulled from the board (`#570B28` burgundy, `#93ABBE` dusty blue, slate blue).
 - **Overlapping styles**: a centred tilted stack, or a scattered pile, with thin borders and a soft shadow. A cover is never smaller than what it covers. Asked for as "one continuous pile": photos keep landing on top of one another without the screen clearing, starting and ending on a photo in the centre.
+- **Stacks mixed with columns** (Christmas cats, 2026-12-13): liked the tilted centred stack as the main move, and asked to mix in a second move: three photos landing one at a time in a straight, centred column. Give the columns the square and wide photos so they are as wide as they can be.
 - **Neutral backgrounds**: oat `#E9E1D3`, warm taupe `#B9AE9F`, oatmeal and greige for centred stacks.
 - **Realistic polaroid frames** with a gentle film look and a blank bottom edge.
 - **The dusty blue page with white line doodles** and a stitched border, as a background for polaroid piles.

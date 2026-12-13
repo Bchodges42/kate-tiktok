@@ -1,0 +1,34 @@
+120 BPM steady, one photo per beat (0.500 s), 23 photos, 32 beats = 16.00 s, ends on a bar line; 5 phrases of 6/3/6/3/5 photos, each cutting straight to the next (no blank screen)
+hard cuts; beat sync: worst offset 0.00 frames -> PASS
+stillness: max held-frame diff 0.061 -> PASS
+photos: whole (no cropping), own shape (no stretching), none repeated -> PASS
+variety: no two photos of the same kind back to back -> PASS
+overlap: every photo lands at the same area as the one it covers, never smaller; photos in a column never overlap -> PASS
+groups: pile of 6, column of 3, pile of 6, column of 3, pile of 5; columns are straight, centred, one photo width, filled top to bottom then bottom to top
+screen filled when each group is complete: 56%, 58%, 58%, 53%, 75%
+screen filled: 56% after 4 photos, 75% at the end
+finale: xc-ginger-kitten-ornaments centred (box centre 540, 960 on a 1080 x 1920 screen)
+
+ 1.   0.00s  dressed   xc-kitten-santa-hat
+ 2.   0.50s  tree      xc-calico-between-baubles
+ 3.   1.00s  play      xc-tabby-glass-bauble
+ 4.   1.50s  tree      xc-grey-kitten-in-tree
+ 5.   2.00s  scene     xc-tabby-on-tree-top
+ 6.   2.50s  tree      xc-fluffy-kitten-meow
+ 7.   4.00s  lights    xc-white-cat-warm-lights
+ 8.   4.50s  dressed   xc-white-kitten-hat-scarf
+ 9.   5.00s  play      xc-tabby-reaching-paw
+10.   6.00s  snow      xc-ginger-cat-snow-scarf
+11.   6.50s  tree      xc-siamese-tinsel
+12.   7.00s  dressed   xc-reindeer-antler-cat
+13.   7.50s  tree      xc-grey-kitten-red-bow
+14.   8.00s  dressed   xc-fluffy-tabby-santa-hat
+15.   8.50s  tree      xc-tuxedo-pair-tree
+16.  10.00s  scene     xc-cat-window-tree
+17.  10.50s  dressed   xc-ginger-kitten-sweater
+18.  11.00s  lights    xc-kitten-rainbow-lights
+19.  12.00s  tree      xc-white-cat-snowflake-tree
+20.  12.50s  play      xc-ginger-paw-up-tree
+21.  13.00s  tree      xc-kitten-high-in-tree
+22.  13.50s  scene     xc-cat-on-tree-top
+23.  14.00s  tree      xc-ginger-kitten-ornaments

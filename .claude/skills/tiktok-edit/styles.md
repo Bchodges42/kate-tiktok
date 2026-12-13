@@ -11,6 +11,7 @@ Every tool takes `--config <file>` and writes the MP4, a `_silent.mp4`, a QA rep
 | One photo at a time, hard cuts | `steady.py`, `single`, no `dissolve_frames` | `config_peace_single.json` |
 | Overlapping, a centred tilted stack | `steady.py`, `"style": "pile"` with one spot and `tilt` | `config_coastal_winter_postcard_stack.json` |
 | Overlapping, a scattered pile | `steady.py`, `pile` with several spots | `config_coastal_winter_navy_scatter.json` |
+| Tilted stacks with centred columns of three between them | `steady.py`, `pile` with `phrases.layouts` (`"pile"` or `"column"` per group) and `steps` per group | `config_christmas_cats_burgundy_columns.json` |
 | Polaroids overlapping on a drawn page, soft fades | `scrapbook.py` with `drop_scale: 0`, `drop_ease: "smooth"`, `snow.count: 0`, no captions or title | `config_coastal_winter_blue_scrapbook.json` |
 | Photos building a spaced arrangement, timed to a song's hits | `gallery.py` with `groups`, each with `at` times | `config_hunger_games.json` |
 | The same on a steady beat, with named slots | `gallery.py` with `timeline` and `slots` | `config_cheetah_sunshine.json` |
