@@ -100,7 +100,7 @@ One light, consistent colour grade and one fixed grain layer across the whole ed
 
 Nothing goes to the user until every check below passes on the rendered video file.
 
-1. Gather photos from the user's folder, uploads or board (Pinterest board feed: `pinterest.com/<user>/<board>.rss`), saved with descriptive file names.
+1. Gather photos from the user's folder, uploads or board (Pinterest board feed: `pinterest.com/<user>/<board>.rss`), or from a `pinterest-scout` collection, saved with descriptive file names.
 2. Extract the audio from the reference recording; find where the song ends.
 3. Map the music: tempo, downbeats, hits, melody and vocal entries.
 4. Tag each photo (kind, shape, quality) and note the user's fixed points.
@@ -129,7 +129,8 @@ Each edit ships as a viewable video plus everything needed to remake it.
 
 ## Tools in this repo
 
-- **Start here:** the `tiktok-edit` skill (`.claude/skills/tiktok-edit/`) is the step-by-step method for a new edit from a Pinterest board, a song and directions. It holds the account's taste, the engagement defaults, the tool chooser, and scripts to fetch a board and map a song.
+- **Start here:** the `tiktok-edit` skill (`.claude/skills/tiktok-edit/`) is the step-by-step method for a new edit from a Pinterest board, a song and directions. It holds the account's taste, the engagement defaults, what has performed (`performance.md`, refreshed from Metricool), the tool chooser, and scripts to fetch a board and map a song.
+- **No board yet:** the `pinterest-scout` skill (`.claude/skills/pinterest-scout/`) finds public boards for a topic and either recommends them on the Board finds page (https://claude.ai/artifact/1myQPRKgSudv3CdegY99UZ) or curates a photo collection for an edit. Its `ledger.json` and `notes.md` remember which boards and searches worked.
 
 - `gallery.py --config <file>`: gallery-build edits. A config's `groups` list one slide each: `images`, a layout `tree` (`["h", ...]` side by side, `["v", ...]` stacked, numbers = photo index) or a `flow` (ltr/rtl/ttb/btt), optional `order`, `at` (hit times in seconds) and `clear_at`. `categories` enables the same-kind-touching check. Renders the MP4, silent copy, QA report and sequence sheet into `out/<name>/`.
 - `steady.py --config <file>`: steady-tempo edits with no song. Style `single` shows one photo at a time (hard cut, `dissolve_frames` blend, or `"transition": "wipe"`); style `pile` makes overlapping stacks and scattered collages.

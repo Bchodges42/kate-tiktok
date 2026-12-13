@@ -6,7 +6,7 @@ Why this matters: TikTok shows each video to a few hundred people first and wide
 
 | Choice | Default | Reason |
 | --- | --- | --- |
-| Length | 8 to 15 s. Up to 20 s only when the song's phrase needs it. | Watch share and replays both rise as length falls. The viral references this account studied ran 9.5 to 11 s. |
+| Length | 12 to 18 s. Shorter only when the song's phrase is. | On this account, videos of 10 s or less had the lowest median views and like rate, and 11 to 18 s the highest (`performance.md`, 88 videos to 2026-12-13). The general research favours shorter; this account's own numbers win. |
 | Photos | 12 to 28, curated to one tight world. Not the whole board. | Leaving weak or off-palette photos out matters more than using every pin. |
 | Time per photo | 0.2 to 0.6 s. | Slower reads as a slideshow; faster flickers. |
 | First frame | The most recognisable or striking photo for the niche, whole and well filled, at 0.00 s. | It is the only frame most scrollers see. |
@@ -17,10 +17,11 @@ Why this matters: TikTok shows each video to a few hundred people first and wide
 | Text | None rendered into the edit. | The account's taste. The hook line is typed in TikTok. |
 | Sound | The silent copy is posted with the sound added inside TikTok. | The video joins the sound's page, and baked-in songs can be muted. |
 
-When the user asks for a longer edit, make it, say once that a longer edit lowers the watched share, and include an 8 to 15 s cut of the same design.
+When the user asks for a longer edit (over 18 s), make it, say once that a longer edit can lower the watched share, and include a 12 to 18 s cut of the same design.
 
 ## Choosing what to make
 
+- **Start from the numbers.** `performance.md` says which kinds of topic have worked on this account. A specific film, character, artist, place or event has beaten a general vibe by a wide margin.
 - **Name the niche in searchable words.** "Haymitch Abernathy aesthetic" can be found; "pretty board 3" cannot.
 - **Time fandom edits to the fandom.** The best window is from a week before a release to two weeks after. Check the date before planning and say so if a moment is close.
 - **Offer a series.** "Each district as a mood board, part 1 of 12" gives viewers a reason to follow and to ask for the next one.

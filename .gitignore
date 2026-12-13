@@ -2,3 +2,5 @@
 audio/*
 !audio/.gitkeep
 __pycache__/
+# TikTok analytics that are not public stay out of git
+.claude/skills/tiktok-edit/performance/private.json

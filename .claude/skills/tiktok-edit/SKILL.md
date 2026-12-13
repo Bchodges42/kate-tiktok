@@ -16,6 +16,7 @@ The hard rules live in `CLAUDE.md` at the repo root and always apply. This skill
 - `taste.md`: what this account has liked and rejected. Follow it unless the user says otherwise for this edit.
 - `engagement.md`: length, hook, pacing and loop defaults, plus the post kit that ships with every edit.
 - `styles.md`: which tool and starting config fit which look, and how each tool lines up with a song.
+- `performance.md`: how the posted videos actually did, by topic and length. Refresh it from Metricool when it is more than a few days old (its first section says how), and let it guide length and, when you choose, the topic.
 
 Do not ask questions the defaults already answer. Ask only when a hard rule would have to be broken, when a named person must be recognised (never identify anyone from a face; use captions, file names or the user's word), or when the user must supply something only they have (a song file, a secret board).
 
@@ -28,7 +29,7 @@ Write down, before touching photos:
 | Niche and search phrase | What a fan would type: "haymitch abernathy aesthetic", "coastal winter aesthetic". Used for the hook, caption and file names. |
 | Vibe | One tight world: palette, era, mood. |
 | Style | The look they asked for, or pick from `styles.md`. |
-| Length | 8 to 15 s unless they ask for longer (see `engagement.md`). |
+| Length | 12 to 18 s unless they ask otherwise (see `engagement.md` and `performance.md`). |
 | Background, borders | Their hex or picture; otherwise a colour drawn from the board's own palette. Thin borders. |
 | Anchors | Who or what goes first, what stays, what to leave out, any pattern to keep. |
 | Versions | One main and one alternate that differs in one clear way, unless they ask for a set. |
@@ -39,13 +40,17 @@ Write down, before touching photos:
 python3 .claude/skills/tiktok-edit/scripts/fetch_board.py <link> --out <scratchpad>/board-<slug>
 ```
 
-It saves every pin whole at the largest size, a `board.json` and numbered contact sheets. The feed returns at most the newest 50 pins; if the board has more, say which are missing. A secret board returns nothing: ask the user to make it public or upload the photos.
+It saves every pin whole at the largest size, a `board.json` and numbered contact sheets. The feed returns at most the newest 50 pins; if the board has more, say which are missing. A secret board returns nothing: ask the user to make it public or upload the photos. Animated pins are also saved as `NN.gif`: the user expects those to play, so use them as clips, not stills.
+
+**No board yet?** When the user names a topic instead of a board, or says "find the photos yourself", run the `pinterest-scout` skill first. It finds public boards, scores them and either hands back links or builds a collection with provenance that this step then uses.
+
+**Board sections.** The feed covers the whole board and does not say which section a pin is in. When the user names a section, open the section's public page (`pinterest.com/<user>/<board>/<section-slug>/`) in the pre-installed headless browser, scroll it, collect the pin image hashes it shows, and keep only the fetched pins whose image URL carries one of those hashes. The page needs the host `s.pinimg.com` allowed. Never guess a section from what the photos look like.
 
 Then:
 
 1. **Look at every contact sheet yourself.** Do not plan from file names or descriptions.
 2. **Curate to one tight world.** Leave out off-palette photos, near-duplicates, soft sources (shorter side about 500 px or less), collages of other photos, screenshots with app chrome, and any photo that carries a creator's watermark or signature. Never crop a creator's mark out; skip the photo. A plain white print border or a site overlay may be cropped as a junk border, noted in the config.
-3. **Copy keepers into `images/`** with a short board prefix and a descriptive name (`cw-snowy-lighthouse.jpg`). Keep the photo whole; only downsize files above 2400 px on the long side.
+3. **Copy keepers into `images/`** with a short board prefix and a descriptive name (`cw-snowy-lighthouse.jpg`). The prefix must be new: check it against `images/` and every remote branch (`git fetch origin && git ls-tree -r --name-only origin/<branch> images/ | grep '^images/<prefix>-'`). Two sessions once saved different photos under the same `ny-` and `sh-` names, so their branches cannot be merged without renaming. Keep the photo whole; only downsize files above 2400 px on the long side.
 4. **Tag each keeper** in the config: `kind` (what it shows, so two of a kind never touch), shape, and anything the user's pattern needs.
 5. **Keep a `not_used` note** in the config: which photos were left out and why, in a few words each.
 
@@ -101,6 +106,8 @@ The shared viewing page is https://claude.ai/artifact/BMttNKuh7vvfpkbwuHYeKq. In
 
 Commit the configs, new photos and any tool changes, and push to the session's branch. Songs stay out of git (`audio/` is ignored). Do not open a pull request unless asked.
 
+Any lesson that applies to later edits goes into `taste.md`, `styles.md` or this file in the same commit. New sessions start from `main`, so a lesson left on a branch is lost to them: when the work is done, ask the user whether to merge the branch into `main`.
+
 ## 8. Report and post kit
 
 Report in plain words, shortest first:
@@ -109,5 +116,7 @@ Report in plain words, shortest first:
 - What each version is: style, length, pace, number of photos, first and last photo.
 - What the checks showed, including screen coverage and any soft source.
 - Tradeoffs and guesses: photos left out and why, anything a rule cost, any choice the user did not make.
+
+When the user later says an edit was posted, tag that video in `performance/posts.json` with its edit config (`perf.py tag`), so the numbers can be tied to styles as well as topics.
 
 Then give the post kit from `engagement.md`: three caption options, two text-hook options for TikTok's text tool, 3 to 5 hashtags, the sound or tempo to post with, and the cover frame.
