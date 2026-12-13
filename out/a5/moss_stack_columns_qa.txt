@@ -1,0 +1,43 @@
+150 BPM steady, one photo per beat (0.400 s), 32 photos, 44 beats = 17.60 s, ends on a bar line; 7 phrases of 6/3/6/3/6/3/5 photos, each cutting straight to the next (no blank screen)
+hard cuts; beat sync: worst offset 0.00 frames -> PASS
+stillness: max held-frame diff 0.079 -> PASS
+photos: whole (no cropping), own shape (no stretching), none repeated -> PASS
+variety: no two photos of the same kind back to back -> PASS
+overlap: every photo lands at the same area as the one it covers, never smaller; photos in a column never overlap -> PASS
+groups: pile of 6, column of 3, pile of 6, column of 3, pile of 6, column of 3, pile of 5; columns are straight, centred, one photo width, filled top to bottom then bottom to top then top to bottom
+screen filled when each group is complete: 65%, 78%, 61%, 72%, 57%, 67%, 67%
+screen filled: 64% after 4 photos, 67% at the end
+finale: a5-stained-glass-door centred (box centre 540, 960 on a 1080 x 1920 screen)
+
+ 1.   0.00s  flowers   a5-window-roses
+ 2.   0.40s  outfit    a5-fur-coats
+ 3.   0.80s  room      a5-bird-screen-bedroom
+ 4.   1.20s  shoes     a5-green-boots
+ 5.   1.60s  flowers   a5-agapanthus-bouquet
+ 6.   2.00s  outfit    a5-olive-scarf-top
+ 7.   3.20s  place     a5-wicklow-mountains
+ 8.   3.60s  decor     a5-gallery-wall
+ 9.   4.00s  outfit    a5-crochet-skirt
+10.   4.80s  lamp      a5-pink-leopard-lamp
+11.   5.20s  outfit    a5-pink-silk-walk
+12.   5.60s  room      a5-lingerie-armoire
+13.   6.00s  shoes     a5-striped-suede-boots
+14.   6.40s  cat       a5-black-cat-pink-sofa
+15.   6.80s  outfit    a5-purple-floral-dress
+16.   8.00s  flowers   a5-lilies-windowsill
+17.   8.40s  bags      a5-bags-on-door
+18.   8.80s  cat       a5-black-cat-on-bed
+19.   9.60s  place     a5-weeping-cherry
+20.  10.00s  outfit    a5-crochet-dress
+21.  10.40s  flowers   a5-peony-bouquet-room
+22.  10.80s  decor     a5-crochet-hangers
+23.  11.20s  shoes     a5-green-mules
+24.  11.60s  room      a5-autumn-veranda
+25.  12.80s  flowers   a5-lace-table-flowers
+26.  13.20s  room      a5-french-kitchen
+27.  13.60s  decor     a5-round-table-books
+28.  14.40s  outfit    a5-olive-belt
+29.  14.80s  lamp      a5-fringed-lamp
+30.  15.20s  room      a5-painted-screen-boots
+31.  15.60s  decor     a5-brass-door-handle
+32.  16.00s  room      a5-stained-glass-door

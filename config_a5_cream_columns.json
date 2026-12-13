@@ -1,0 +1,258 @@
+{
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "grade": {
+    "warmth": 0.02,
+    "lift": 6,
+    "saturation": 0.98,
+    "grain": 2.5,
+    "grain_seed": 7
+  },
+  "images_dir": "images",
+  "style": "pile",
+  "margin_px": 28,
+  "name": "a5",
+  "vibe": "a5 board: vintage rooms, big loose bouquets, crochet and suede, muted sage, plum, dusty pink and old wood; lived-in and romantic",
+  "_source": "Pinterest board kholthaus8/a5 (the user's own board, pin.it/1LywyK8Uq), fetched 2026-12-13 with fetch_board.py: the newest 50 of its 57 pins (the 7 oldest are not in the public feed). Numbers below are the fetch order (00 = newest). Whole and uncropped.",
+  "bpm": 150,
+  "phrases": {
+    "sizes": [
+      6,
+      3,
+      6,
+      3,
+      6,
+      3,
+      5
+    ],
+    "steps": [
+      8,
+      4,
+      8,
+      4,
+      8,
+      4,
+      8
+    ],
+    "layouts": [
+      "pile",
+      "column",
+      "pile",
+      "column",
+      "pile",
+      "column",
+      "pile"
+    ],
+    "clear_steps": 0
+  },
+  "_tempo_comment": "no song given: steady 150 BPM, one photo per beat (0.4 s), hard cuts, as on the other recent board edits. Tilted stacks of 6 (2 bars) alternate with straight centred columns of 3 (1 bar), the mix the user liked on the Christmas cats edit: 44 beats = 17.6 s, every group on a bar line, no blank screen. A finished stack holds 2 beats (3 for the last), a finished column 1 beat. Post the silent copy with any sound around 150 or 75 BPM.",
+  "_order": "Opens on the green window with roses and books (the board's newest pin, whole and striking). Each stack is a small scene: greens and flowers; then pinks and plums (lamp, silk, armoire, suede boots, cat on the pink sofa, purple dress); then garden and crochet; then old wood and brass. The columns take the 8 wide photos and the kitchen, so they are 750 to 880 px wide; the first and third fill top to bottom, the second bottom to top. No two of a kind touch, in a stack, in a column or across the loop. It ends on the stained-glass doorway, centred and bigger, which leads back to the window it opened on.",
+  "images": {
+    "a5-window-roses": {
+      "kind": "flowers",
+      "board_pin": "00"
+    },
+    "a5-fur-coats": {
+      "kind": "outfit",
+      "board_pin": "41"
+    },
+    "a5-bird-screen-bedroom": {
+      "kind": "room",
+      "board_pin": "06"
+    },
+    "a5-green-boots": {
+      "kind": "shoes",
+      "board_pin": "33"
+    },
+    "a5-agapanthus-bouquet": {
+      "kind": "flowers",
+      "board_pin": "12"
+    },
+    "a5-olive-scarf-top": {
+      "kind": "outfit",
+      "board_pin": "30"
+    },
+    "a5-wicklow-mountains": {
+      "kind": "place",
+      "board_pin": "03"
+    },
+    "a5-gallery-wall": {
+      "kind": "decor",
+      "board_pin": "25"
+    },
+    "a5-crochet-skirt": {
+      "kind": "outfit",
+      "board_pin": "10"
+    },
+    "a5-pink-leopard-lamp": {
+      "kind": "lamp",
+      "board_pin": "26"
+    },
+    "a5-pink-silk-walk": {
+      "kind": "outfit",
+      "board_pin": "31"
+    },
+    "a5-lingerie-armoire": {
+      "kind": "room",
+      "board_pin": "23"
+    },
+    "a5-striped-suede-boots": {
+      "kind": "shoes",
+      "board_pin": "39"
+    },
+    "a5-black-cat-pink-sofa": {
+      "kind": "cat",
+      "board_pin": "44"
+    },
+    "a5-purple-floral-dress": {
+      "kind": "outfit",
+      "board_pin": "46"
+    },
+    "a5-lilies-windowsill": {
+      "kind": "flowers",
+      "board_pin": "14"
+    },
+    "a5-bags-on-door": {
+      "kind": "bags",
+      "board_pin": "22"
+    },
+    "a5-black-cat-on-bed": {
+      "kind": "cat",
+      "board_pin": "28"
+    },
+    "a5-weeping-cherry": {
+      "kind": "place",
+      "board_pin": "35"
+    },
+    "a5-crochet-dress": {
+      "kind": "outfit",
+      "board_pin": "05"
+    },
+    "a5-peony-bouquet-room": {
+      "kind": "flowers",
+      "board_pin": "02"
+    },
+    "a5-crochet-hangers": {
+      "kind": "decor",
+      "board_pin": "15"
+    },
+    "a5-green-mules": {
+      "kind": "shoes",
+      "board_pin": "36"
+    },
+    "a5-autumn-veranda": {
+      "kind": "room",
+      "board_pin": "01"
+    },
+    "a5-lace-table-flowers": {
+      "kind": "flowers",
+      "board_pin": "11"
+    },
+    "a5-french-kitchen": {
+      "kind": "room",
+      "board_pin": "32"
+    },
+    "a5-round-table-books": {
+      "kind": "decor",
+      "board_pin": "17"
+    },
+    "a5-olive-belt": {
+      "kind": "outfit",
+      "board_pin": "29"
+    },
+    "a5-fringed-lamp": {
+      "kind": "lamp",
+      "board_pin": "49"
+    },
+    "a5-painted-screen-boots": {
+      "kind": "room",
+      "board_pin": "18"
+    },
+    "a5-brass-door-handle": {
+      "kind": "decor",
+      "board_pin": "27"
+    },
+    "a5-stained-glass-door": {
+      "kind": "room",
+      "board_pin": "40"
+    }
+  },
+  "order": [
+    "a5-window-roses",
+    "a5-fur-coats",
+    "a5-bird-screen-bedroom",
+    "a5-green-boots",
+    "a5-agapanthus-bouquet",
+    "a5-olive-scarf-top",
+    "a5-wicklow-mountains",
+    "a5-gallery-wall",
+    "a5-crochet-skirt",
+    "a5-pink-leopard-lamp",
+    "a5-pink-silk-walk",
+    "a5-lingerie-armoire",
+    "a5-striped-suede-boots",
+    "a5-black-cat-pink-sofa",
+    "a5-purple-floral-dress",
+    "a5-lilies-windowsill",
+    "a5-bags-on-door",
+    "a5-black-cat-on-bed",
+    "a5-weeping-cherry",
+    "a5-crochet-dress",
+    "a5-peony-bouquet-room",
+    "a5-crochet-hangers",
+    "a5-green-mules",
+    "a5-autumn-veranda",
+    "a5-lace-table-flowers",
+    "a5-french-kitchen",
+    "a5-round-table-books",
+    "a5-olive-belt",
+    "a5-fringed-lamp",
+    "a5-painted-screen-boots",
+    "a5-brass-door-handle",
+    "a5-stained-glass-door"
+  ],
+  "not_used": {
+    "drinks or bottles (left out on every board so far)": "04 desk with a pink mug and teapot, 07 living room with a teapot and cup, 08 cat on a windowsill beside a wine bottle, 13 wine bottles held, 19 bouquet with a wine bottle, 21 candles in wine bottles, 24 two wine bottles, 34 tray with a teacup, 38 wine glass, 43 peonies with a cup of tea, 45 ramen with an iced drink",
+    "too small to look sharp": "09 red lace dress (320 x 512), 42 pink ruffle top (473 x 601), 48 three cats (474 x 408), 37 Prada pumps (578 px wide, the softest of what was left)",
+    "app chrome": "16 brown shoulder bag (a screenshot with rounded corners and a menu button, and small)",
+    "racy": "20 plunging draped top",
+    "off the board's look": "47 night flash portrait with glitter make-up"
+  },
+  "version": "cream_stack_columns",
+  "background": "#F4ECDA",
+  "pile": {
+    "area_frac": 0.5,
+    "area_per_phrase": true,
+    "border_px": 6,
+    "border": "#FFFFFF",
+    "shadow": 0.3,
+    "spots": [
+      [
+        540,
+        960
+      ]
+    ],
+    "tilt": [
+      0,
+      -3,
+      2,
+      -2,
+      3,
+      -3,
+      2
+    ],
+    "final_center": true,
+    "final_scale": 1.2,
+    "wide_first": true,
+    "_look": "tilted centred stacks with straight centred columns of three between them, on soft cream with thin white borders, as on the Christmas cats cream version the user asked for",
+    "column_gap": 24,
+    "column_fill": [
+      "ttb",
+      "btt",
+      "ttb"
+    ]
+  }
+}
