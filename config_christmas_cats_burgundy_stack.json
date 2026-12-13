@@ -1,0 +1,187 @@
+{
+ "name": "christmas-cats",
+ "vibe": "christmas cats: real snapshots of cats and kittens in christmas trees, santa hats, fairy lights and snow; warm tree-light glow, deep greens and reds",
+ "_source": "pinterest-scout search 'christmas cats' (2026-12-13): 23 pins from three public boards of real photos, camuscatcigarette3/christmas-cats, cybergata/kitties-in-the-christmas-tree and sixnavybluecats/cats-n-christmas-trees. Every pin link is under images and in .claude/skills/pinterest-scout/finds/2026-12-13-christmas-cats.json. Whole and uncropped.",
+ "not_used": {
+  "AI-generated or illustrated boards": "jangobells1, wendynewman986, irishroselovell (glossy AI scenes), katwoman9999 and 1119alisha (vintage illustrated cards): the rules allow no AI images, and illustrations do not sit with photos",
+  "soft sources (shorter side 500 px or less)": "ginger glow in branches, white kitten climbing, santa hood cat, cat in string lights, fluffy ginger with gifts, tabby kitten sparkle, ginger kitten red baubles, grey cat at the silver tree, four kittens under the tree (34k saves, but 424 px wide), cat on bokeh lights",
+  "duplicate": "fluffy kitten meowing appears on two boards; one copy kept",
+  "watermarked or not a photo": "a cat in a tree signed by its photographer, a siamese tree pin with a handle on it, a painting and an illustration on the sixnavybluecats board",
+  "off topic": "two photos of people on the camuscatcigarette3 board"
+ },
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.98,
+  "grain": 2.5,
+  "grain_seed": 7
+ },
+ "images_dir": "images",
+ "images": {
+  "xc-kitten-santa-hat": {
+   "kind": "dressed",
+   "pin": "https://www.pinterest.com/pin/981362575108541754/"
+  },
+  "xc-calico-between-baubles": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/981362575108541744/"
+  },
+  "xc-tabby-glass-bauble": {
+   "kind": "play",
+   "pin": "https://www.pinterest.com/pin/981362575108541752/"
+  },
+  "xc-grey-kitten-in-tree": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/981362575108541731/"
+  },
+  "xc-white-kitten-hat-scarf": {
+   "kind": "dressed",
+   "pin": "https://www.pinterest.com/pin/981362575108541751/"
+  },
+  "xc-tabby-on-tree-top": {
+   "kind": "scene",
+   "pin": "https://www.pinterest.com/pin/981362575108541748/"
+  },
+  "xc-white-cat-warm-lights": {
+   "kind": "lights",
+   "pin": "https://www.pinterest.com/pin/981362575108322901/"
+  },
+  "xc-fluffy-kitten-meow": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/981362575108541727/"
+  },
+  "xc-reindeer-antler-cat": {
+   "kind": "dressed",
+   "pin": "https://www.pinterest.com/pin/981362575108322913/"
+  },
+  "xc-siamese-tinsel": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/466755948903468052/"
+  },
+  "xc-tabby-reaching-paw": {
+   "kind": "play",
+   "pin": "https://www.pinterest.com/pin/981362575108541747/"
+  },
+  "xc-cat-window-tree": {
+   "kind": "scene",
+   "pin": "https://www.pinterest.com/pin/981362575108322911/"
+  },
+  "xc-ginger-cat-snow-scarf": {
+   "kind": "snow",
+   "pin": "https://www.pinterest.com/pin/981362575108322918/"
+  },
+  "xc-grey-kitten-red-bow": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/466755948903472084/"
+  },
+  "xc-fluffy-tabby-santa-hat": {
+   "kind": "dressed",
+   "pin": "https://www.pinterest.com/pin/981362575108541740/"
+  },
+  "xc-tuxedo-pair-tree": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/466755948903468068/"
+  },
+  "xc-kitten-rainbow-lights": {
+   "kind": "lights",
+   "pin": "https://www.pinterest.com/pin/981362575108541738/"
+  },
+  "xc-white-cat-snowflake-tree": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/491173903095286922/"
+  },
+  "xc-ginger-paw-up-tree": {
+   "kind": "play",
+   "pin": "https://www.pinterest.com/pin/981362575108541722/"
+  },
+  "xc-kitten-high-in-tree": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/491173903095473192/"
+  },
+  "xc-ginger-kitten-sweater": {
+   "kind": "dressed",
+   "pin": "https://www.pinterest.com/pin/981362575108541728/"
+  },
+  "xc-cat-on-tree-top": {
+   "kind": "scene",
+   "pin": "https://www.pinterest.com/pin/491173903095303709/"
+  },
+  "xc-ginger-kitten-ornaments": {
+   "kind": "tree",
+   "pin": "https://www.pinterest.com/pin/981362575108322902/"
+  }
+ },
+ "bpm": 120,
+ "style": "pile",
+ "margin_px": 28,
+ "order": [
+  "xc-kitten-santa-hat",
+  "xc-calico-between-baubles",
+  "xc-tabby-glass-bauble",
+  "xc-grey-kitten-in-tree",
+  "xc-white-kitten-hat-scarf",
+  "xc-tabby-on-tree-top",
+  "xc-white-cat-warm-lights",
+  "xc-fluffy-kitten-meow",
+  "xc-reindeer-antler-cat",
+  "xc-siamese-tinsel",
+  "xc-tabby-reaching-paw",
+  "xc-cat-window-tree",
+  "xc-ginger-cat-snow-scarf",
+  "xc-grey-kitten-red-bow",
+  "xc-fluffy-tabby-santa-hat",
+  "xc-tuxedo-pair-tree",
+  "xc-kitten-rainbow-lights",
+  "xc-white-cat-snowflake-tree",
+  "xc-ginger-paw-up-tree",
+  "xc-kitten-high-in-tree",
+  "xc-ginger-kitten-sweater",
+  "xc-cat-on-tree-top",
+  "xc-ginger-kitten-ornaments"
+ ],
+ "phrases": {
+  "sizes": [
+   6,
+   6,
+   6,
+   5
+  ],
+  "steps": 8,
+  "clear_steps": 0
+ },
+ "_tempo_comment": "no song given: steady 120 BPM, one photo per beat (0.5 s), hard cuts. Four stacks of 6, 6, 6 and 5 photos, 2 bars each; a finished stack holds 2 beats (3 for the last) and the next starts on the bar line with no blank screen. 16.0 s, inside the 15 to 18 s range that has done best on this account. Post the silent copy with a 120 BPM Christmas sound such as Jingle Bell Rock (about 119 to 120 BPM).",
+ "_order": "Opens on the kitten in the santa hat (the clearest 'christmas cat' still, 1200 px). Kinds alternate so no two of a kind follow each other, including the loop: dressed, tree, play, lights, scene, snow. The one outdoor photo (ginger cat in a scarf in the snow) opens the third stack as a change of scene. Ends on the ginger kitten among ornaments, the largest file (1080 x 1920), centred, straight and bigger; it leads back to the santa-hat kitten.",
+ "version": "burgundy_centred_stack",
+ "background": "#570B28",
+ "pile": {
+  "area_frac": 0.5,
+  "area_per_phrase": true,
+  "border_px": 6,
+  "border": "#F7F4EE",
+  "shadow": 0.35,
+  "spots": [
+   [
+    540,
+    960
+   ]
+  ],
+  "tilt": [
+   0,
+   -3,
+   2,
+   -2,
+   3,
+   -3,
+   2
+  ],
+  "final_center": true,
+  "final_scale": 1.2,
+  "wide_first": true,
+  "_look": "a centred stack on deep burgundy, a colour taken from the baubles and santa hats: each photo lands dead centre on top of the last at the same size, tilted a few degrees, with a thin cream border and a soft shadow"
+ }
+}

@@ -13,6 +13,8 @@ What has worked and failed when scouting Pinterest. Add a dated line when someth
 - 2026-12-13 (après ski): text relevance scored nearly every board 1.0, so it does not separate good from bad; the overview sheet does. Boards named exactly after the topic were often party planning (food, menus, signs) or illustration and poster collections. The best edit source was a small personal board of real photos on one palette ("Apres-ski chic", cream and brown knits in snow).
 - 2026-12-13: Top pins from ideas pages are often 1080 × 1920 originals: good first-frame candidates.
 - 2026-12-13: Boards sometimes hold the same photo twice. `collect` flags it as a near-duplicate.
+- 2026-12-13: Holiday-animal topics ("christmas cats") are flooded with AI-generated images and painted vintage cards, and those boards are the biggest, with the most saves. The real-photo boards were smaller personal ones. Judge the overview sheet by eye before trusting the score.
+- 2026-12-13: Real pet photos on older boards are often small files: 10 of 34 cat picks were 500 px or less and had to go. Pick about 1.5 times what the edit needs.
 
 ## Topics
 
