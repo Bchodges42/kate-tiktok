@@ -43,7 +43,8 @@ last = "0"
 for j, i in enumerate(items):
     f.append(f"[{last}][c{j}]overlay={i['x']}:{i['y']}:shortest=0:eof_action=repeat[o{j}]"); last = f"o{j}"
 f.append(f"[{last}]eq=saturation={gr.get('saturation', 1)}:brightness={gr.get('lift', 0)/255:.4f},"
-         f"noise=alls={gr.get('grain', 0)}:allf=t,trim=duration={T},format=yuv420p[v]")
+         # one fixed grain layer (no "t" flag = same pattern every frame), seeded like the other tools
+         f"noise=alls={gr.get('grain', 0)}:all_seed={gr.get('grain_seed', 7)},trim=duration={T},format=yuv420p[v]")
 mp4 = os.path.join(out, c["version"] + ".mp4")
 subprocess.run(args + ["-filter_complex", ";".join(f), "-map", "[v]", "-c:v", "libx264", "-crf", "18",
                        "-preset", "medium", "-r", str(fps), "-movflags", "+faststart", mp4], check=True)

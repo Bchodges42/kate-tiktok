@@ -25,7 +25,8 @@ def main():
     ap.add_argument("--json")
     a = ap.parse_args()
 
-    y, sr = librosa.load(a.song, sr=22050, mono=True)
+    y_fine, sr_fine = librosa.load(a.song, sr=44100, mono=True)
+    y, sr = librosa.resample(y_fine, orig_sr=sr_fine, target_sr=22050), 22050
     hop = 512
     dur = len(y) / sr
     rms = librosa.feature.rms(y=y, hop_length=hop)[0]
@@ -56,6 +57,23 @@ def main():
     pk = [p for p in pk if t[min(p, len(t) - 1)] <= music_end]
     pk = sorted(pk, key=lambda p: -onset[p])[:24]
     hits = sorted((float(librosa.frames_to_time(p, sr=sr, hop_length=hop)), float(onset[p] / onset.max())) for p in pk)
+
+    # The tracker works on ~23 ms frames and lands beats and hits up to a frame late (measured on a
+    # 120 BPM click: +19 ms on average, tempo read as 117.5). Snap each one to the nearest onset found
+    # on a ~3 ms step, so cut times sit on the real attack. Tempo then comes from the snapped beats.
+    fine = librosa.onset.onset_detect(y=y_fine, sr=sr_fine, hop_length=128, units="time", backtrack=True)
+
+    def snap(x, win=0.06):
+        if not len(fine):
+            return float(x)
+        j = int(np.argmin(np.abs(fine - x)))
+        return float(fine[j]) if abs(fine[j] - x) <= win else float(x)
+
+    beats = np.array([snap(b) for b in beats])
+    downbeats = beats[phase::4]
+    hits = [(snap(h), v) for h, v in hits]
+    if len(beats) > 1:
+        tempo = 60.0 / float(np.median(np.diff(beats)))
 
     # Strongest windows: start on a bar line, last about --length, scored on loudness and activity.
     period = float(np.median(np.diff(beats))) if len(beats) > 1 else 60.0 / tempo
