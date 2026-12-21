@@ -1,0 +1,28 @@
+tempo 150.0 BPM, 20 beats-steps, 20 photos, 12.80 s
+beat sync: mean |offset| 0.00 frames, worst 0.00 -> PASS
+stillness: max held-frame diff 0.025 -> PASS
+layout: no photo overlaps or comes within 16px of another, none cropped, none repeated
+spacing: exactly 16px between every pair of neighbouring photos -> PASS
+variety: no two photos of the same kind next to each other -> PASS
+screen filled per group: 64%, 67%, 64%, 64%, 83%
+
+ 1.   0.00s  g1-pair-over-pair hr-girl-lying-on-grey-horse
+ 2.   0.40s  g1-pair-over-pair hr-white-horse-stable-door
+ 3.   0.80s  g1-pair-over-pair hr-bay-stall-door
+ 4.   1.20s  g1-pair-over-pair hr-saddle-green-pad
+ 5.   2.40s  g2-staggered-columns hr-horse-blanket-misty-lane
+ 6.   2.80s  g2-staggered-columns hr-child-white-horse
+ 7.   3.20s  g2-staggered-columns hr-western-saddle
+ 8.   3.60s  g2-staggered-columns hr-striped-shirt-riding
+ 9.   4.80s  g3-pair-over-pair hr-grazing-book
+10.   5.20s  g3-pair-over-pair hr-dappled-palomino-barn
+11.   5.60s  g3-pair-over-pair hr-bath-suds
+12.   6.00s  g3-pair-over-pair hr-hands-on-chestnut-face
+13.   7.20s  g4-staggered-columns hr-appaloosa-barn
+14.   7.60s  g4-staggered-columns hr-trail-ride-pov
+15.   8.00s  g4-staggered-columns hr-kiss-in-stall
+16.   8.40s  g4-staggered-columns hr-trophy-black-white
+17.   9.60s  g5-wide-stack-bottom-up hr-paint-horse-barn
+18.  10.00s  g5-wide-stack-bottom-up hr-hand-on-palomino
+19.  10.40s  g5-wide-stack-bottom-up hr-gallop-open-field
+20.  10.80s  g5-wide-stack-bottom-up hr-show-jumping-fence

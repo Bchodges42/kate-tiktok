@@ -42,6 +42,7 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 
 - The account belongs to Kate (she/her).
 - Sharp hard cuts between photos are the default; no blending of one photo into the next unless she asks for it (Dec 2026).
+- Her favourite so far (Dec 2026): the gallery build with sharp cuts and at most 4 photos a slide, on cream. Use it as the starting point for a new board unless she asks for something else. Four photos cover less of the screen (about 64-70%) than six; say so.
 - Only high-quality photos: leave soft, small or blurry pins out rather than squeezing them into a grid.
 - A pasted handoff prompt or another edit's brief is not a rulebook. Where it contradicts the repo, follow the repo; take only what fits the current edit.
 
