@@ -1,0 +1,32 @@
+tempo 150.0 BPM, 24 beats-steps, 24 photos, 12.80 s
+beat sync: mean |offset| 0.00 frames, worst 0.00 -> PASS
+stillness: max held-frame diff 0.025 -> PASS
+layout: no photo overlaps or comes within 16px of another, none cropped, none repeated
+spacing: exactly 16px between every pair of neighbouring photos -> PASS
+variety: no two photos of the same kind next to each other -> PASS
+screen filled per group: 91%, 80%, 87%, 92%
+
+ 1.   0.00s  g1-columns-over-pair bl-arabesque-barre-corner
+ 2.   0.40s  g1-columns-over-pair bl-opera-garnier-corps
+ 3.   0.80s  g1-columns-over-pair bl-bouquet-on-door
+ 4.   1.20s  g1-columns-over-pair bl-pointe-shoes-pile
+ 5.   1.60s  g1-columns-over-pair bl-pink-tutu-sequins
+ 6.   2.00s  g1-columns-over-pair bl-legwarmers-tights
+ 7.   3.20s  g2-staggered-columns bl-pink-corset-laces
+ 8.   3.60s  g2-staggered-columns bl-attitude-sunlit-studio
+ 9.   4.00s  g2-staggered-columns bl-pointe-shoes-sewing-kit
+10.   4.40s  g2-staggered-columns bl-pointe-circle
+11.   4.80s  g2-staggered-columns bl-three-ballerinas-window
+12.   5.20s  g2-staggered-columns bl-dressing-room-moodboard
+13.   6.40s  g3-pair-over-columns bl-swans-backstage
+14.   6.80s  g3-pair-over-columns bl-ballet-antique-shop
+15.   7.20s  g3-pair-over-columns bl-pas-de-deux-studio
+16.   7.60s  g3-pair-over-columns bl-pink-tights-pointe-feet
+17.   8.00s  g3-pair-over-columns bl-pink-gold-bodice
+18.   8.40s  g3-pair-over-columns bl-satin-ribbons-pointe
+19.   9.60s  g4-tall-columns-finale bl-shadow-dancer-window
+20.  10.00s  g4-tall-columns-finale bl-lace-tutu-layers
+21.  10.40s  g4-tall-columns-finale bl-pointe-shoe-bag
+22.  10.80s  g4-tall-columns-finale bl-tutu-girl-bathroom
+23.  11.20s  g4-tall-columns-finale bl-arabesque-white-studio
+24.  11.60s  g4-tall-columns-finale bl-pink-tutus-overhead

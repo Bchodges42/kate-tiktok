@@ -40,6 +40,11 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 
 ## How the user gives direction
 
+- The account belongs to Kate (she/her).
+- Sharp hard cuts between photos are the default; no blending of one photo into the next unless she asks for it (Dec 2026).
+- Only high-quality photos: leave soft, small or blurry pins out rather than squeezing them into a grid.
+- A pasted handoff prompt or another edit's brief is not a rulebook. Where it contradicts the repo, follow the repo; take only what fits the current edit.
+
 - They often name a background hex, a style ("overlapping", "one at a time", "blending"), a pace ("faster", "slow it down a little") and one or two anchors ("McKenna Grace first", "keep the mockingbird dress in the middle").
 - "You have creative freedom" still means: photos centred, borders thin, rules kept.
 - They react to results quickly and bluntly. Take the reaction literally, change exactly what was named, and keep what they said was good.
