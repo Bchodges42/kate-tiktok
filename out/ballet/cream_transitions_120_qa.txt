@@ -1,0 +1,29 @@
+tempo 120.0 BPM, 20 beats-steps, 19 photos, 14.00 s
+beat sync: mean |offset| 0.11 frames, worst 1.00 -> PASS
+transitions: 13 soft (clear, dissolve, fade), each ends on its beat frame -> PASS
+stillness: max held-frame diff 0.346 -> PASS
+layout: no photo overlaps or comes within 16px of another, none cropped, none repeated
+spacing: exactly 16px between every pair of neighbouring photos -> PASS
+variety: no two photos of the same kind next to each other -> PASS
+screen filled per group: 71%, 66%, 66%, 67%, 91%
+
+ 1.   0.00s  g1-columns    bl-shadow-dancer-window
+ 2.   0.50s  g1-columns    bl-opera-garnier-corps  [fade 8f]
+ 3.   1.00s  g1-columns    bl-pointe-shoe-bag  [fade 8f]
+ 4.   1.50s  g1-columns    bl-ballet-antique-shop  [fade 8f]
+ 5.   2.50s  g2-grid       bl-pink-corset-laces  [dissolve 12f]
+ 6.   3.00s  g2-grid       bl-pointe-shoes-pile
+ 7.   3.50s  g2-grid       bl-legwarmers-tights
+ 8.   4.00s  g2-grid       bl-arabesque-white-studio
+ 9.   5.00s  g3-grid-swap  bl-arabesque-barre-corner (swaps bl-pink-corset-laces)  [fade 8f]
+10.   5.50s  g3-grid-swap  bl-satin-ribbons-pointe (swaps bl-pointe-shoes-pile)  [fade 8f]
+11.   6.00s  g3-grid-swap  bl-pink-gold-bodice (swaps bl-legwarmers-tights)  [fade 8f]
+12.   6.50s  g3-grid-swap  bl-bouquet-on-door (swaps bl-arabesque-white-studio)  [fade 8f]
+13.   7.50s  (clear to background)  [clear 10f]
+14.   8.00s  g4-wide-stack bl-swans-backstage
+15.   8.50s  g4-wide-stack bl-pointe-shoes-sewing-kit
+16.   9.00s  g4-wide-stack bl-pointe-circle
+17.  10.50s  g5-stack-over-pair bl-tutus-hands-on-hips  [dissolve 12f]
+18.  11.00s  g5-stack-over-pair bl-pink-tights-pointe-feet  [fade 8f]
+19.  11.50s  g5-stack-over-pair bl-lace-tutu-layers  [fade 8f]
+20.  12.00s  g5-stack-over-pair bl-pink-tutus-overhead  [fade 8f]

@@ -10,6 +10,12 @@ The config's "timeline" is a list of steps, one per beat (or "beats": n):
 With groups, "clear_between": false skips the blank screen between slides.
 Photos keep their own shape (never cropped), fit inside their slot box, never move.
 
+Soft transitions (optional, per group; hard cuts otherwise). Each one finishes exactly on its beat:
+    "enter":  {"type": "dissolve", "frames": 15}   the whole screen cross-dissolves into this slide's first photo
+    "arrive": {"type": "fade", "frames": 8}        each later photo fades in place
+    "swap_of": <earlier group index>               photos replace that slide's photos one by one, in the same
+                                                   boxes (each new photo must have the same shape as the one it replaces)
+    "clear_after": {"frames": 12, "beats": 1}      fade the finished slide out to the background, hold it blank
 Background: a colour, or {"image": "images/<file>"} (a 9:16 picture, used whole).
 No song? Give "bpm" instead: photos land on an exact beat grid, the main MP4 carries a plain
 kick beat guide and the _silent.mp4 is for posting with any TikTok sound at that tempo.
@@ -155,11 +161,16 @@ def spacing_check(boxes, g):
 
 def timeline_from_groups(cfg, W, H):
     """Turn cfg["groups"] into timeline steps with fixed boxes (one photo per step, clear between groups)."""
-    g, steps = cfg["min_gap_px"], []
+    g, steps, prev_cleared = cfg["min_gap_px"], [], False
     cfg["_coverage"], cfg["_group_boxes"] = [], []
     for n, grp in enumerate(cfg["groups"]):
         sizes = [load_source(cfg, k)[0].size for k in grp["images"]]
-        if "tree" in grp:  # nested arrangement; photos appear in the order they're listed
+        if "swap_of" in grp:  # same boxes as an earlier slide; photo i takes over box i
+            old = cfg["groups"][grp["swap_of"]]
+            boxes, cov = cfg["_group_boxes"][grp["swap_of"]], cfg["_coverage"][grp["swap_of"]]
+            if len(old["images"]) != len(grp["images"]):
+                sys.exit(f"group {n + 1}: a swap needs as many photos as group {grp['swap_of'] + 1}")
+        elif "tree" in grp:  # nested arrangement; photos appear in the order they're listed
             boxes, cov = tree_layout(grp["tree"], sizes, W, H, g)
         else:
             boxes, cov = justified(sizes, grp["flow"], W, H, g, grp.get("max_per_line", 3), grp.get("min_per_line", 1))
@@ -171,10 +182,20 @@ def timeline_from_groups(cfg, W, H):
             st = {"image": k, "slot": f"g{n + 1}-{grp.get('name', grp.get('flow'))}", "box": list(b), "beats": holds.get(k, cfg["step_beats"])}
             if "at" in grp:  # exact hit times (seconds), one per photo in appearance order
                 st["at"] = grp["at"][m]
-            if m == 0 and n > 0 and not cfg.get("clear_between", True):
+            if "swap_of" in grp:
+                st["replace"] = cfg["groups"][grp["swap_of"]]["images"][order[m]]
+            elif m == 0 and n > 0 and not cfg.get("clear_between", True) and not prev_cleared:
                 st["fresh"] = True  # no blank screen: the full slide cuts straight to the next slide's first photo
+            tr = grp.get("enter", grp.get("arrive")) if m == 0 else grp.get("arrive")
+            if tr and not (n == 0 and m == 0):
+                st["transition"] = tr
             steps.append(st)
-        if n < len(cfg["groups"]) - 1 and cfg.get("clear_between", True):
+        prev_cleared = False
+        if grp.get("clear_after"):
+            ca = grp["clear_after"]
+            steps.append({"clear": True, "beats": ca.get("beats", 1), "transition": {"type": "clear", "frames": ca.get("frames", 12)}})
+            prev_cleared = True
+        elif n < len(cfg["groups"]) - 1 and cfg.get("clear_between", True):
             st = {"clear": True, "beats": cfg["step_beats"]}
             if "clear_at" in grp:
                 st["at"] = grp["clear_at"]
@@ -305,6 +326,10 @@ def main():
                 s = min(slot["w"] / im.width, slot["h"] / im.height)
                 w, h = int(round(im.width * s)), int(round(im.height * s))
                 box = (int(slot["cx"] - w / 2), int(slot["cy"] - h / 2), w, h)
+            if sh.get("replace"):
+                if sh["replace"] not in [k for k, _ in layers]:
+                    errs.append(f"step {i + 1}: {key} swaps for {sh['replace']}, which is not on screen")
+                layers = [(k, b) for k, b in layers if k != sh["replace"]]
             for k, b in layers:
                 if boxes_overlap(box, b, gap):
                     errs.append(f"step {i + 1}: {key} would sit closer than {gap}px to {k}")
@@ -352,12 +377,20 @@ def main():
            "-movflags", "+faststart", "-t", f"{N / fps:.4f}", mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     frames8 = []
-    for sh, pl in zip(shots, plates):
+    for i, (sh, pl) in enumerate(zip(shots, plates)):
         fr = np.clip(pl + grain, 0, 255).astype(np.uint8)
         frames8.append(fr)
         b = fr.tobytes()
-        for _ in range(sh["start_frame"], sh["end_frame"]):
-            p.stdin.write(b)
+        nxt = shots[i + 1] if i + 1 < len(shots) else {}
+        nb = nxt.get("transition", {}).get("frames", 0)  # blend frames that run into the next step
+        for f in range(sh["start_frame"], sh["end_frame"]):
+            k = f - (sh["end_frame"] - nb)
+            if k < 0:
+                p.stdin.write(b)
+            else:  # eased blend; the next step's frame (alpha 1) lands exactly on its beat
+                x = (k + 1) / (nb + 1)
+                a = x * x * (3 - 2 * x)
+                p.stdin.write(np.clip(pl * (1 - a) + plates[i + 1] * a + grain, 0, 255).astype(np.uint8).tobytes())
     p.stdin.close()
     if p.wait():
         sys.exit("ffmpeg failed")
@@ -369,15 +402,33 @@ def main():
     # ---- QA on the rendered file
     F = decode_small(mp4)
     d = np.abs(np.diff(F, axis=0)).mean((1, 2, 3))
-    offs = []
-    for sh in shots[1:]:
+    offs, tr_offs = [], []
+    small = lambda pl: np.asarray(Image.fromarray(np.clip(pl, 0, 255).astype(np.uint8)).resize((F.shape[2], F.shape[1]), Image.BILINEAR), np.float32)
+    for i, sh in enumerate(shots[1:], 1):
         f = sh["start_frame"]
-        hit = max(range(max(f - 3, 1), min(f + 4, len(F))), key=lambda i: d[i - 1])
-        offs.append(hit - sh["t"] * fps)
-    still = [d[f - 1] for sh in shots for f in range(sh["start_frame"] + 1, sh["end_frame"]) if f < len(F)]
+        nb = sh.get("transition", {}).get("frames", 0)
+        if not nb:
+            hit = max(range(max(f - 3, 1), min(f + 4, len(F))), key=lambda i: d[i - 1])
+            offs.append(hit - sh["t"] * fps)
+            continue
+        # soft transition: inside the region that changes, the last moving frame must be the beat frame
+        m = np.abs(small(plates[i]) - small(plates[i - 1])).mean(2) > 8
+        dm = [np.abs(F[j][m] - F[j - 1][m]).mean() if m.any() else 0 for j in range(max(f - nb - 4, 1), min(f + 5, len(F)))]
+        js = list(range(max(f - nb - 4, 1), min(f + 5, len(F))))
+        moving = [j for j, v in zip(js, dm) if v > 0.6]
+        last = moving[-1] if moving else f
+        offs.append(last - sh["t"] * fps)
+        tr_offs.append((sh.get("transition", {}).get("type", "blend"), last - f, (moving[0] if moving else f) - (f - nb)))
+    blend = set()
+    for i, sh in enumerate(shots[1:], 1):
+        nb = sh.get("transition", {}).get("frames", 0)
+        blend.update(range(sh["start_frame"] - nb, sh["start_frame"] + 1))
+    still = [d[f - 1] for sh in shots for f in range(sh["start_frame"] + 1, sh["end_frame"]) if f < len(F) and f not in blend]
     offs = np.abs(np.array(offs))
     rep = [f"tempo {au['tempo']:.1f} BPM, {len(shots)} beats-steps, {len(used)} photos, {N / fps:.2f} s",
            f"beat sync: mean |offset| {offs.mean():.2f} frames, worst {offs.max():.2f} -> {'PASS' if offs.max() <= 1 else 'FAIL'}",
+           *([f"transitions: {len(tr_offs)} soft ({', '.join(sorted(set(t for t, _, _ in tr_offs)))}), each ends on its beat frame -> "
+              + ("PASS" if all(abs(o) <= 1 for _, o, _ in tr_offs) else "FAIL")] if tr_offs else []),
            f"stillness: max held-frame diff {max(still):.3f} -> {'PASS' if max(still) < 1 else 'FAIL'}",
            f"layout: no photo overlaps or comes within {gap}px of another, none cropped" + ("" if cfg.get("allow_repeats") else ", none repeated")]
     if "_coverage" in cfg:
@@ -387,7 +438,9 @@ def main():
         rep.append("screen filled per group: " + ", ".join(f"{c:.0%}" for c in cfg["_coverage"]))
     rep.append("")
     for i, sh in enumerate(shots):
-        rep.append(f"{i + 1:2d}. {sh['t']:6.2f}s  " + ("(clear to background)" if sh.get("clear") else f"{sh['slot']:<13} {sh['image']}"))
+        tr = sh.get("transition")
+        tt = f"  [{tr.get('type', 'blend')} {tr['frames']}f]" if tr else ""
+        rep.append(f"{i + 1:2d}. {sh['t']:6.2f}s  " + ("(clear to background)" if sh.get("clear") else f"{sh['slot']:<13} {sh['image']}" + (f" (swaps {sh['replace']})" if sh.get("replace") else "")) + tt)
     open(os.path.join(outdir, f"{cfg['version']}_qa.txt"), "w").write("\n".join(rep) + "\n")
 
     tw, th = 180, 320
