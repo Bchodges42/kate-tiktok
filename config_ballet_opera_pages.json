@@ -1,0 +1,210 @@
+{
+ "_comment": "Page edit for pages.py. Ballet board (kholthaus8/ballet-aesthetic), Kate's brief: backstage at an old opera house (satin, tulle, ribbon, gilded mirrors, warm stage light); 1-4 photos a page, centred, symmetrical, equal gaps; hard cuts at 120 BPM; nothing under TikTok's buttons or caption.",
+ "name": "ballet-opera",
+ "version": "velvet_pages_120",
+ "bpm": 120,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "safe": [
+  120,
+  160,
+  840,
+  1360
+ ],
+ "_safe": "x 120-960, y 160-1520: clear of the top tabs, the right-hand button rail and the bottom caption; every page is centred in this box",
+ "background": {
+  "center": "#5E1B27",
+  "edge": "#22080E"
+ },
+ "_background": "deep velvet-curtain burgundy with a soft, still pool of warm stage light behind the photos",
+ "border": {
+  "px": 4,
+  "color": "#E6D3AC"
+ },
+ "_border": "thin champagne edge, like a gilt frame line",
+ "gap_px": 20,
+ "grade": {
+  "warmth": 0.03,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.2,
+  "grain_seed": 11
+ },
+ "images_dir": "images",
+ "images": {
+  "bl-opera-garnier-corps": {},
+  "bl-satin-ribbons-pointe": {},
+  "bl-swans-backstage": {},
+  "bl-pink-tutu-sequins": {},
+  "bl-shadow-dancer-window": {},
+  "bl-pink-tights-pointe-feet": {},
+  "bl-ballet-antique-shop": {},
+  "bl-tutus-hands-on-hips": {},
+  "bl-three-ballerinas-window": {},
+  "bl-pink-corset-laces": {},
+  "bl-bouquet-on-door": {},
+  "bl-barre-window-light": {},
+  "bl-pointe-shoes-sewing-kit": {},
+  "bl-romantic-tutus-barre": {},
+  "bl-pointe-shoe-bag": {},
+  "bl-lace-tutu-layers": {},
+  "bl-pink-gold-bodice": {},
+  "bl-pointe-shoes-pile": {},
+  "bl-tutu-girl-bathroom": {},
+  "bl-attitude-sunlit-studio": {},
+  "bl-dressing-room-moodboard": {}
+ },
+ "soft_sources": {
+  "bl-swans-backstage": 0.6,
+  "bl-pink-tights-pointe-feet": 0.6,
+  "bl-tutus-hands-on-hips": 0.6,
+  "bl-shadow-dancer-window": 0.65,
+  "bl-barre-window-light": 0.45,
+  "bl-opera-garnier-corps": 0.8
+ },
+ "_soft": "these sources look soft at full size, so each is only ever shown at or below the scale listed (QA checks it)",
+ "_timeline": "120 BPM, 0.5 s a beat, hard cuts. 0-1 s: the Opera Garnier corps alone (hook; kept inside the safe area because at full width the right-hand dancer's pointe shoes would sit under the like/comment buttons). 1-5 s: eight details, one a beat, alternating pink satin and tulle with darker backstage moments. 5-10 s: a 2-photo page (corset, bouquet), a 3-photo page (barre at the window, sewing kit, romantic tutus) and a 2x2 (shoe bag, lace tutu, bodice, pointe shoes), each building one photo a beat; the 2x2 holds a beat. 10-12 s: the bathroom tutu and the sunlit attitude cut in together and hold 2 s; 12-14 s: the gilded dressing-room mirror holds 2 s and loops back to the gilded opera foyer. 28 beats = 7 bars = 14.0 s.",
+ "pages": [
+  {
+   "layout": "single",
+   "images": [
+    "bl-opera-garnier-corps"
+   ],
+   "beat": 0,
+   "beats": 2
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-satin-ribbons-pointe"
+   ],
+   "beat": 2,
+   "beats": 1
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-swans-backstage"
+   ],
+   "beat": 3,
+   "beats": 1,
+   "max_w": 702
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-pink-tutu-sequins"
+   ],
+   "beat": 4,
+   "beats": 1
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-shadow-dancer-window"
+   ],
+   "beat": 5,
+   "beats": 1,
+   "max_w": 780
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-pink-tights-pointe-feet"
+   ],
+   "beat": 6,
+   "beats": 1
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-ballet-antique-shop"
+   ],
+   "beat": 7,
+   "beats": 1
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-tutus-hands-on-hips"
+   ],
+   "beat": 8,
+   "beats": 1
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-three-ballerinas-window"
+   ],
+   "beat": 9,
+   "beats": 1
+  },
+  {
+   "layout": "halves",
+   "images": [
+    "bl-pink-corset-laces",
+    "bl-bouquet-on-door"
+   ],
+   "beat": 10,
+   "beats": 2,
+   "build": true,
+   "stack": true
+  },
+  {
+   "layout": "rows3",
+   "images": [
+    "bl-barre-window-light",
+    "bl-pointe-shoes-sewing-kit",
+    "bl-romantic-tutus-barre"
+   ],
+   "beat": 12,
+   "beats": 3,
+   "build": true
+  },
+  {
+   "layout": "grid4",
+   "images": [
+    "bl-pointe-shoe-bag",
+    "bl-lace-tutu-layers",
+    "bl-pink-gold-bodice",
+    "bl-pointe-shoes-pile"
+   ],
+   "beat": 15,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "halves",
+   "images": [
+    "bl-tutu-girl-bathroom",
+    "bl-attitude-sunlit-studio"
+   ],
+   "beat": 20,
+   "beats": 4,
+   "stack": true
+  },
+  {
+   "layout": "single",
+   "images": [
+    "bl-dressing-room-moodboard"
+   ],
+   "beat": 24,
+   "beats": 4
+  }
+ ],
+ "not_used": {
+  "pin 00 Opera Garnier foyer": "@timdamas watermark",
+  "pin 05 studio dancer": "signature mark",
+  "pin 12 tutus on rack": "garancedore.com watermark",
+  "pin 19 bow with bouquet": "photographer's signature",
+  "pin 03 leg warmers": "a collage of three photos",
+  "pin 24 rehearsal": "motion blur",
+  "pin 42 pink tutus overhead": "motion blur",
+  "pin 13 tutus on stand": "soft at full size and too small",
+  "pins 01, 18, 21, 28, 29, 32, 36": "too small (under ~670 px) to show sharply",
+  "pins 06, 07, 09, 15, 22, 27, 35": "cool grey/white studio light; left out so the set keeps one warm satin-and-gold palette"
+ }
+}
