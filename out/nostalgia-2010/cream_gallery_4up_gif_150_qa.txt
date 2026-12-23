@@ -1,0 +1,28 @@
+tempo 150.0 BPM, 20 beats-steps, 20 photos, 12.80 s
+beat sync: mean |offset| 0.00 frames, worst 0.00 -> PASS
+stillness: max held-frame diff 0.024 -> PASS (outside the playing GIF: n10-strawberry-shortcake-picking)
+layout: no photo overlaps or comes within 16px of another, none cropped, none repeated
+spacing: exactly 16px between every pair of neighbouring photos -> PASS
+variety: no two photos of the same kind next to each other -> PASS
+screen filled per group: 53%, 87%, 57%, 54%, 69%
+
+ 1.   0.00s  g1-stack-top-down n10-strawberry-shortcake-picking
+ 2.   0.40s  g1-stack-top-down n10-chuck-e-cheese-cup
+ 3.   0.80s  g1-stack-top-down n10-blues-clues-living-room
+ 4.   1.20s  g1-stack-top-down n10-twinkle-toes-sneakers
+ 5.   4.00s  g2-sandwich-bottom-up n10-disney-channel-holidays
+ 6.   4.40s  g2-sandwich-bottom-up n10-gogurt-tubes
+ 7.   4.80s  g2-sandwich-bottom-up n10-ipod-touch-games
+ 8.   5.20s  g2-sandwich-bottom-up n10-disney-dvd-logo
+ 9.   6.00s  g3-staggered-zigzag n10-easy-bake-oven
+10.   6.40s  g3-staggered-zigzag n10-hug-juice-ice
+11.   6.80s  g3-staggered-zigzag n10-hair-clips
+12.   7.20s  g3-staggered-zigzag n10-guinness-world-records
+13.   8.00s  g4-stack-bottom-up n10-toys-r-us
+14.   8.40s  g4-stack-bottom-up n10-zhu-zhu-pets
+15.   8.80s  g4-stack-bottom-up n10-danimals-smoothie
+16.   9.20s  g4-stack-bottom-up n10-barbie-jeep
+17.  10.00s  g5-columns-finale n10-burger-stack-game
+18.  10.40s  g5-columns-finale n10-tween-tee-display
+19.  10.80s  g5-columns-finale n10-dork-diaries-stack
+20.  11.20s  g5-columns-finale n10-strawberry-shortcake-dvd

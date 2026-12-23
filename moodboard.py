@@ -92,7 +92,7 @@ def hex_rgb(h):
 def load_source(cfg, key):
     meta = cfg["images"].get(key, {})
     path = None
-    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+    for ext in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
         p = os.path.join(ROOT, cfg["images_dir"], key + ext)
         if os.path.exists(p):
             path = p

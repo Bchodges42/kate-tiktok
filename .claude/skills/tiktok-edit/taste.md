@@ -51,3 +51,4 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 - They react to results quickly and bluntly. Take the reaction literally, change exactly what was named, and keep what they said was good.
 - When they ask for a swap, replace the photo with one from the same board.
 - They have asked for longer edits several times. Make what they ask, tell them once what length costs in watch time, and include a short cut of the same edit alongside it.
+- GIFs on a board should play, not freeze. `fetch_board.py` saves stills only; look in the board feed's `embed` for `type: gif`, download the original `.gif` into `images/` and gallery.py plays it.

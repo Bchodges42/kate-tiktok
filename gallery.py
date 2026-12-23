@@ -16,6 +16,9 @@ Soft transitions (optional, per group; hard cuts otherwise). Each one finishes e
     "swap_of": <earlier group index>               photos replace that slide's photos one by one, in the same
                                                    boxes (each new photo must have the same shape as the one it replaces)
     "clear_after": {"frames": 12, "beats": 1}      fade the finished slide out to the background, hold it blank
+Animated GIFs: a source saved as images/<key>.gif plays in its box from the beat it lands until its
+slide ends (looping if the slide outlasts it). Its box never moves or resizes; only the GIF's own frames
+change, and the stillness check skips that box.
 Background: a colour, or {"image": "images/<file>"} (a 9:16 picture, used whole).
 No song? Give "bpm" instead: photos land on an exact beat grid, the main MP4 carries a plain
 kick beat guide and the _silent.mp4 is for posting with any TikTok sound at that tempo.
@@ -266,6 +269,19 @@ def main():
     for sh in shots:
         if not sh.get("clear") and sh["image"] not in srcs:
             srcs[sh["image"]] = load_source(cfg, sh["image"])[0]
+    anim = {}  # animated GIF sources: key -> (frames, cumulative end times in ms)
+    for key in srcs:
+        gp = os.path.join(ROOT, cfg["images_dir"], key + ".gif")
+        if os.path.exists(gp) and getattr(Image.open(gp), "n_frames", 1) > 1:
+            g = Image.open(gp)
+            frs, ends, t = [], [], 0
+            for n in range(g.n_frames):
+                g.seek(n)
+                frs.append(g.convert("RGB"))
+                t += g.info.get("duration", 100) or 100
+                ends.append(t)
+            anim[key] = (frs, np.array(ends))
+    land = {}
     grown = {}
     if cfg.get("auto_grow"):
         margin = cfg["auto_grow"].get("margin_px", gap)
@@ -336,6 +352,8 @@ def main():
             if box[0] < 0 or box[1] < 0 or box[0] + w > W or box[1] + h > H:
                 errs.append(f"step {i + 1}: {key} runs off the canvas")
             layers = layers + [(key, box)]
+            land.setdefault(key, sh["start_frame"])
+        sh["_anim"] = [(k, b) for k, b in layers if k in anim]
         canvas = bg.copy()
         for key, (x, y, w, h) in layers:
             canvas[y:y + h, x:x + w] = grade(np.asarray(srcs[key].resize((w, h), Image.LANCZOS)), cfg["grade"])
@@ -376,6 +394,15 @@ def main():
            "-crf", "18", "-preset", "veryfast", "-r", str(fps), "-c:a", "aac", "-b:a", "192k",
            "-movflags", "+faststart", "-t", f"{N / fps:.4f}", mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    gif_cache = {}
+
+    def gif_frame(key, box, f):
+        frs, ends = anim[key]
+        ms = ((f - land[key]) * 1000.0 / fps) % ends[-1]
+        n = int(np.searchsorted(ends, ms, side="right"))
+        if (key, n) not in gif_cache:
+            gif_cache[key, n] = grade(np.asarray(frs[n].resize((box[2], box[3]), Image.LANCZOS)), cfg["grade"])
+        return gif_cache[key, n]
     frames8 = []
     for i, (sh, pl) in enumerate(zip(shots, plates)):
         fr = np.clip(pl + grain, 0, 255).astype(np.uint8)
@@ -385,7 +412,12 @@ def main():
         nb = nxt.get("transition", {}).get("frames", 0)  # blend frames that run into the next step
         for f in range(sh["start_frame"], sh["end_frame"]):
             k = f - (sh["end_frame"] - nb)
-            if k < 0:
+            if k < 0 and sh["_anim"]:
+                c = pl.copy()
+                for key, (x, y, w, h) in sh["_anim"]:
+                    c[y:y + h, x:x + w] = gif_frame(key, (x, y, w, h), f)
+                p.stdin.write(np.clip(c + grain, 0, 255).astype(np.uint8).tobytes())
+            elif k < 0:
                 p.stdin.write(b)
             else:  # eased blend; the next step's frame (alpha 1) lands exactly on its beat
                 x = (k + 1) / (nb + 1)
@@ -402,6 +434,19 @@ def main():
     # ---- QA on the rendered file
     F = decode_small(mp4)
     d = np.abs(np.diff(F, axis=0)).mean((1, 2, 3))
+    if anim:  # measure cuts and stillness outside any playing GIF's box
+        sx, sy = F.shape[2] / W, F.shape[1] / H
+        fmask = {}
+        for sh in shots:
+            if sh.get("_anim"):
+                m = np.ones(F.shape[1:3], bool)
+                for _, (x, y, w, h) in sh["_anim"]:
+                    m[max(int(y * sy) - 2, 0):int((y + h) * sy) + 3, max(int(x * sx) - 2, 0):int((x + w) * sx) + 3] = False
+                for f in range(sh["start_frame"], sh["end_frame"] + 1):
+                    fmask[f] = fmask[f] & m if f in fmask else m
+        for f, m in fmask.items():
+            if 1 <= f < len(F):
+                d[f - 1] = np.abs(F[f][m] - F[f - 1][m]).mean()
     offs, tr_offs = [], []
     small = lambda pl: np.asarray(Image.fromarray(np.clip(pl, 0, 255).astype(np.uint8)).resize((F.shape[2], F.shape[1]), Image.BILINEAR), np.float32)
     for i, sh in enumerate(shots[1:], 1):
@@ -429,7 +474,7 @@ def main():
            f"beat sync: mean |offset| {offs.mean():.2f} frames, worst {offs.max():.2f} -> {'PASS' if offs.max() <= 1 else 'FAIL'}",
            *([f"transitions: {len(tr_offs)} soft ({', '.join(sorted(set(t for t, _, _ in tr_offs)))}), each ends on its beat frame -> "
               + ("PASS" if all(abs(o) <= 1 for _, o, _ in tr_offs) else "FAIL")] if tr_offs else []),
-           f"stillness: max held-frame diff {max(still):.3f} -> {'PASS' if max(still) < 1 else 'FAIL'}",
+           f"stillness: max held-frame diff {max(still):.3f} -> {'PASS' if max(still) < 1 else 'FAIL'}" + (f" (outside the playing GIF{'s' if len(anim) > 1 else ''}: {', '.join(anim)})" if anim else ""),
            f"layout: no photo overlaps or comes within {gap}px of another, none cropped" + ("" if cfg.get("allow_repeats") else ", none repeated")]
     if "_coverage" in cfg:
         rep.append(f"spacing: exactly {gap}px between every pair of neighbouring photos -> PASS")
