@@ -9,6 +9,8 @@ Layouts (every photo whole, never stretched, never shown larger than its own pix
     "rows3"   three photos in equal stacked rows, each row centred
     "grid4"   four photos in an even 2x2 grid (the four must share one shape)
     "grid"    an even grid of "cols" x "rows" photos of one shape (e.g. 3 x 1, a row of three)
+    "tree"    any nested arrangement, as in gallery.py: ["v", 0, ["h", 1, 2]] = a wide photo over a pair;
+              the block grows until it reaches the edges of "safe" (an optional "order" sets who lands first)
 Every layout is centred in "safe" [x, y, w, h], the part of the screen clear of TikTok's buttons and caption.
 Rows share one height and columns one width, gaps are all "gap_px", and each photo gets a thin border.
 
@@ -25,6 +27,8 @@ import sys
 import numpy as np
 from PIL import Image, ImageDraw
 
+from backgrounds import designed
+from gallery import spacing_check, tree_layout
 from moodboard import ROOT, decode_small, font, grade, hex_rgb, load_source
 
 
@@ -35,7 +39,7 @@ def layout(page, srcs, cfg):
     ims = [srcs[k] for k in page["images"]]
     asp = [im.width / im.height for im in ims]
     kind, n = page["layout"], len(ims)
-    need = {"single": 1, "halves": 2, "rows3": 3, "grid4": 4}.get(kind) or page["cols"] * page["rows"]
+    need = {"single": 1, "halves": 2, "rows3": 3, "grid4": 4, "tree": n}.get(kind) or page["cols"] * page["rows"]
     if n != need:
         sys.exit(f"page at beat {page['beat']}: layout {kind} takes {need} photos, got {n}")
     boxes = []
@@ -57,6 +61,13 @@ def layout(page, srcs, cfg):
         for i, a in enumerate(asp):
             h = w / a
             boxes.append((left + i * (w + 2 * b + g), sy + (sh - h) / 2, w, h))
+    elif kind == "tree":
+        G = g + 2 * b  # photo to photo: the gap plus both borders
+        bx, _ = tree_layout(page["tree"], [im.size for im in ims], sw - 2 * b + 2 * G, sh - 2 * b + 2 * G, G)
+        bad = spacing_check(bx, G)
+        if bad:
+            sys.exit(f"page at beat {page['beat']}: uneven spacing {bad}")
+        return [(sx + b - G + x, sy + b - G + y, w, h) for x, y, w, h in bx]
     elif kind == "grid":
         C, R = page["cols"], page["rows"]
         if max(asp) / min(asp) > 1.01:
@@ -83,6 +94,8 @@ def background(cfg, W, H):
     bgc = cfg["background"]
     if isinstance(bgc, str):
         return np.full((H, W, 3), hex_rgb(bgc), np.float32)
+    if "stops" in bgc:
+        return designed(bgc, W, H)
     # a soft pool of warm stage light behind the safe area, darker toward the edges (static)
     c0, c1 = np.array(hex_rgb(bgc["center"]), np.float32), np.array(hex_rgb(bgc["edge"]), np.float32)
     sx, sy, sw, sh = cfg["safe"]
@@ -136,8 +149,8 @@ def main():
         cov = sum(w * h for _, _, w, h in boxes) / (W * H)
         rep_pages.append(f"page {n + 1} ({p['layout']}, {len(keys)} photo{'s' if len(keys) > 1 else ''}) beats {p['beat']}-{p['beat'] + p['beats']}: "
                          f"centre offset ({off_x:+.0f}, {off_y:+.0f}) px, largest shown at {max(scales):.0%} of its own pixels, "
-                         f"{cov:.0%} of the screen")
-        order = list(range(len(keys)))
+                         f"{cov:.0%} of the screen, margins {x0:.0f} px sides / {y0:.0f} px top")
+        order = p.get("order", list(range(len(keys))))
         if p.get("build"):
             for m in order:
                 steps.append(dict(page=n, layers=[(keys[j], boxes[j]) for j in order[:m + 1]], beat=p["beat"] + m))

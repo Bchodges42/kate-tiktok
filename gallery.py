@@ -7,6 +7,7 @@ spaced apart (never overlapping), then the canvas clears and the next pattern st
 The config's "timeline" is a list of steps, one per beat (or "beats": n):
     {"image": "<key>", "slot": "<slot name>"}   add a photo to the canvas
     {"clear": true}                              back to the plain background
+"margin_px": [sides, top_bottom] keeps that much background around tree layouts (default: the gap).
 With groups, "clear_between": false skips the blank screen between slides.
 Photos keep their own shape (never cropped), fit inside their slot box, never move.
 
@@ -32,6 +33,7 @@ import sys
 import numpy as np
 from PIL import Image, ImageDraw
 
+from backgrounds import designed
 from moodboard import ROOT, analyze_audio, beat_time, decode_small, font, grade, hex_rgb, load_source
 
 
@@ -174,7 +176,10 @@ def timeline_from_groups(cfg, W, H):
             if len(old["images"]) != len(grp["images"]):
                 sys.exit(f"group {n + 1}: a swap needs as many photos as group {grp['swap_of'] + 1}")
         elif "tree" in grp:  # nested arrangement; photos appear in the order they're listed
-            boxes, cov = tree_layout(grp["tree"], sizes, W, H, g)
+            mx, my = cfg.get("margin_px", [g, g])  # smallest space left at the sides / top and bottom
+            w2, h2 = W - 2 * (mx - g), H - 2 * (my - g)
+            boxes, cov = tree_layout(grp["tree"], sizes, w2, h2, g)
+            boxes, cov = [(x + mx - g, y + my - g, w, h) for x, y, w, h in boxes], cov * w2 * h2 / (W * H)
         else:
             boxes, cov = justified(sizes, grp["flow"], W, H, g, grp.get("max_per_line", 3), grp.get("min_per_line", 1))
         cfg["_coverage"].append(cov)
@@ -218,7 +223,9 @@ def main():
     os.makedirs(outdir, exist_ok=True)
     slots = cfg.get("slots", {})
     bg = np.empty((H, W, 3), np.float32)
-    if isinstance(cfg["background"], dict):
+    if isinstance(cfg["background"], dict) and "stops" in cfg["background"]:
+        bg[:] = designed(cfg["background"], W, H)
+    elif isinstance(cfg["background"], dict):
         bim = Image.open(os.path.join(ROOT, cfg["background"]["image"])).convert("RGB")
         if abs(bim.width / bim.height - W / H) > 0.01:
             sys.exit(f"background image is {bim.width}x{bim.height}, not {W}:{H}; it would have to be cropped")

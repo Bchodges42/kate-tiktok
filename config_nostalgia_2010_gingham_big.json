@@ -1,0 +1,264 @@
+{
+ "_comment": "2010 board, bigger remake: slim margins, pink gingham, the Strawberry Shortcake GIF plays for the first 4 s.",
+ "name": "nostalgia-2010",
+ "version": "gingham_gallery_big_gif_150",
+ "vibe": "2010 childhood: Strawberry Shortcake, Club Penguin-era screens, Go-Gurt and Danimals, Polly Pocket-pink toys, Toys R Us",
+ "bpm": 150,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "background": {
+  "stops": [
+   [
+    0,
+    "#FFF1F4"
+   ],
+   [
+    1,
+    "#FFE6EC"
+   ]
+  ],
+  "gingham": {
+   "color": "#F9A9C0",
+   "cell": 90,
+   "strength": 0.55
+  }
+ },
+ "_background": "soft strawberry-pink gingham, to match the Strawberry Shortcake GIF",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 10
+ },
+ "images_dir": "images",
+ "min_gap_px": 16,
+ "step_beats": 1,
+ "clear_between": false,
+ "_tempo_comment": "steady 150 BPM, one photo per beat (0.4 s), hard cuts. Slide 1: the Strawberry Shortcake GIF is on screen and playing at 0.00 s, three photos join on beats 1-3 and the slide holds to beat 10, so the GIF plays for 4.0 s. Slides 2-4: four photos land and hold one more beat (5 beats each). Finale: four photos, the Strawberry Shortcake DVD lands last on beat 28 and holds 4 beats, looping back to the Strawberry Shortcake GIF. 32 beats = 8 bars = 12.8 s. No song: main MP4 has a kick beat guide; _silent.mp4 for any ~150 BPM (or 75) sound.",
+ "_layout_comment": "Same 20 photos, regrouped by a search so each slide nearly spans the screen width with at least 60 px left at the sides, nothing enlarged past its own pixels, no two of a kind touching.",
+ "_order": "hook: the Strawberry Shortcake GIF, moving, at 0.00 s. Loop: ends on the Strawberry Shortcake DVD, which leads straight back into the GIF.",
+ "images": {
+  "n10-strawberry-shortcake-picking": {
+   "animated": true
+  },
+  "n10-blues-clues-living-room": {},
+  "n10-chuck-e-cheese-cup": {},
+  "n10-twinkle-toes-sneakers": {},
+  "n10-gogurt-tubes": {},
+  "n10-disney-dvd-logo": {},
+  "n10-disney-channel-holidays": {},
+  "n10-ipod-touch-games": {},
+  "n10-easy-bake-oven": {},
+  "n10-hug-juice-ice": {},
+  "n10-guinness-world-records": {},
+  "n10-hair-clips": {},
+  "n10-barbie-jeep": {},
+  "n10-zhu-zhu-pets": {},
+  "n10-danimals-smoothie": {},
+  "n10-toys-r-us": {},
+  "n10-strawberry-shortcake-dvd": {},
+  "n10-dork-diaries-stack": {},
+  "n10-burger-stack-game": {},
+  "n10-tween-tee-display": {}
+ },
+ "groups": [
+  {
+   "name": "pair-over-wides",
+   "images": [
+    "n10-strawberry-shortcake-picking",
+    "n10-disney-dvd-logo",
+    "n10-guinness-world-records",
+    "n10-zhu-zhu-pets"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     2
+    ],
+    3,
+    1
+   ],
+   "order": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "holds": {
+    "n10-disney-dvd-logo": 7
+   }
+  },
+  {
+   "name": "wide-over-hero",
+   "images": [
+    "n10-disney-channel-holidays",
+    "n10-ipod-touch-games",
+    "n10-dork-diaries-stack",
+    "n10-tween-tee-display"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     3,
+     [
+      "v",
+      1,
+      2
+     ]
+    ]
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-dork-diaries-stack": 2
+   }
+  },
+  {
+   "name": "sandwich-bottom-up",
+   "images": [
+    "n10-blues-clues-living-room",
+    "n10-gogurt-tubes",
+    "n10-barbie-jeep",
+    "n10-toys-r-us"
+   ],
+   "tree": [
+    "v",
+    2,
+    [
+     "h",
+     0,
+     1
+    ],
+    3
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "holds": {
+    "n10-barbie-jeep": 2
+   }
+  },
+  {
+   "name": "wides-over-pair",
+   "images": [
+    "n10-twinkle-toes-sneakers",
+    "n10-easy-bake-oven",
+    "n10-hair-clips",
+    "n10-danimals-smoothie"
+   ],
+   "tree": [
+    "v",
+    0,
+    3,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-hair-clips": 2
+   }
+  },
+  {
+   "name": "hero-finale",
+   "images": [
+    "n10-chuck-e-cheese-cup",
+    "n10-hug-juice-ice",
+    "n10-strawberry-shortcake-dvd",
+    "n10-burger-stack-game"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     3,
+     [
+      "v",
+      2,
+      1
+     ]
+    ]
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-strawberry-shortcake-dvd": 4
+   }
+  }
+ ],
+ "categories": {
+  "cartoon": [
+   "n10-strawberry-shortcake-picking",
+   "n10-blues-clues-living-room"
+  ],
+  "toy": [
+   "n10-barbie-jeep",
+   "n10-zhu-zhu-pets",
+   "n10-easy-bake-oven"
+  ],
+  "snack": [
+   "n10-danimals-smoothie",
+   "n10-hug-juice-ice",
+   "n10-gogurt-tubes",
+   "n10-chuck-e-cheese-cup"
+  ],
+  "media": [
+   "n10-strawberry-shortcake-dvd",
+   "n10-dork-diaries-stack",
+   "n10-guinness-world-records",
+   "n10-disney-dvd-logo",
+   "n10-disney-channel-holidays"
+  ],
+  "games": [
+   "n10-ipod-touch-games",
+   "n10-burger-stack-game"
+  ],
+  "fashion": [
+   "n10-twinkle-toes-sneakers",
+   "n10-hair-clips",
+   "n10-tween-tee-display"
+  ],
+  "place": [
+   "n10-toys-r-us"
+  ]
+ },
+ "not_used": {
+  "pins 00, 01, 04, 09, 15, 19, 23, 24, 25, 28, 36, 37, 42, 46, 47, 48": "small, soft sources (under ~560 px); 15 and 24 also carry TikTok/creator watermarks",
+  "pin 33 hopscotch": "dull and soft",
+  "pin 43 kids in a circle": "a blurry video still",
+  "pin 29 Silly Putty egg": "soft",
+  "the rest (Polly Pocket, Flarp, Nintendo DS games, capsule balls, SpongeBob popsicle, Snackeez, Target ICEE, Box Tops, water balloons, Club Penguin)": "sharp, but with 4 photos a slide they didn't fit a set that kept every slide big without enlarging anything",
+  "64 of the board's 114 pins": "Pinterest's public feed only gives the newest 50"
+ },
+ "margin_px": [
+  60,
+  130
+ ]
+}

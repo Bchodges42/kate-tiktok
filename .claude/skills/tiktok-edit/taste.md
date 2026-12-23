@@ -52,3 +52,5 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 - When they ask for a swap, replace the photo with one from the same board.
 - They have asked for longer edits several times. Make what they ask, tell them once what length costs in watch time, and include a short cut of the same edit alongside it.
 - GIFs on a board should play, not freeze. `fetch_board.py` saves stills only; look in the board feed's `embed` for `type: gif`, download the original `.gif` into `images/` and gallery.py plays it.
+- Size: Kate found ~300 px photos too small and does not want the whole screen filled. Blocks nearly as wide as the screen, about 60 px left at the sides.
+- Backgrounds should be pretty but simple: light pink for ballet; she turned down a blue-to-pink ombré.

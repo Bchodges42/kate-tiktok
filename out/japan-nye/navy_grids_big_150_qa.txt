@@ -1,0 +1,39 @@
+24 cuts, 24 photos, 150 BPM, 12.80 s, 1080x1920 @ 30 fps
+beat sync: worst cut 0.00 frames off its beat -> PASS
+hard cuts only: max change between held frames 0.011 -> PASS
+photos per page: 3, 4, 3, 4, 3, 4, 3 -> PASS (never more than 4)
+every page centred in the safe area (within 1 px), rows/columns equal, gaps equal, no crop, no stretch, no upscale, no repeats -> PASS
+soft sources kept small enough to look sharp -> PASS
+
+page 1 (tree, 3 photos) beats 0-4: centre offset (+0, +0) px, largest shown at 76% of its own pixels, 57% of the screen, margins 60 px sides / 317 px top
+page 2 (tree, 4 photos) beats 4-9: centre offset (+0, +0) px, largest shown at 52% of its own pixels, 56% of the screen, margins 60 px sides / 325 px top
+page 3 (tree, 3 photos) beats 9-13: centre offset (+0, +0) px, largest shown at 63% of its own pixels, 57% of the screen, margins 60 px sides / 317 px top
+page 4 (tree, 4 photos) beats 13-18: centre offset (+0, +0) px, largest shown at 63% of its own pixels, 56% of the screen, margins 60 px sides / 325 px top
+page 5 (tree, 3 photos) beats 18-22: centre offset (+0, +0) px, largest shown at 61% of its own pixels, 61% of the screen, margins 60 px sides / 277 px top
+page 6 (tree, 4 photos) beats 22-27: centre offset (+0, +0) px, largest shown at 63% of its own pixels, 56% of the screen, margins 60 px sides / 325 px top
+page 7 (tree, 3 photos) beats 27-32: centre offset (+0, +0) px, largest shown at 80% of its own pixels, 44% of the screen, margins 60 px sides / 461 px top
+
+ 1.   0.00s  page 1  jp-lantern-festival-dance
+ 2.   0.40s  page 1  jp-lantern-festival-dance, jp-shibuya-sign-night
+ 3.   0.80s  page 1  jp-lantern-festival-dance, jp-shibuya-sign-night, jp-shinjuku-neon-street
+ 4.   1.60s  page 2  jp-snowy-shinjuku-street
+ 5.   2.00s  page 2  jp-snowy-shinjuku-street, jp-sake-tasting-flight
+ 6.   2.40s  page 2  jp-snowy-shinjuku-street, jp-sake-tasting-flight, jp-hot-pot-grill
+ 7.   2.80s  page 2  jp-snowy-shinjuku-street, jp-sake-tasting-flight, jp-hot-pot-grill, jp-fuji-over-konbini
+ 8.   3.60s  page 3  jp-nara-deer-stone-lanterns
+ 9.   4.00s  page 3  jp-nara-deer-stone-lanterns, jp-tea-ceremony-pour
+10.   4.40s  page 3  jp-nara-deer-stone-lanterns, jp-tea-ceremony-pour, jp-kyoto-teahouse
+11.   5.20s  page 4  jp-lantern-alley
+12.   5.60s  page 4  jp-lantern-alley, jp-bento-grid
+13.   6.00s  page 4  jp-lantern-alley, jp-bento-grid, jp-konbini-drinks
+14.   6.40s  page 4  jp-lantern-alley, jp-bento-grid, jp-konbini-drinks, jp-omiyage-masks-wall
+15.   7.20s  page 5  jp-sushi-platter
+16.   7.60s  page 5  jp-sushi-platter, jp-ramen-cat-hat
+17.   8.00s  page 5  jp-sushi-platter, jp-ramen-cat-hat, jp-snow-monkeys-onsen
+18.   8.80s  page 6  jp-tokyo-stamp-journal
+19.   9.20s  page 6  jp-tokyo-stamp-journal, jp-koi-pond
+20.   9.60s  page 6  jp-tokyo-stamp-journal, jp-koi-pond, jp-new-year-osechi-spread
+21.  10.00s  page 6  jp-tokyo-stamp-journal, jp-koi-pond, jp-new-year-osechi-spread, jp-rainy-shinjuku-crossing
+22.  10.80s  page 7  jp-shinjuku-crossing-night
+23.  11.20s  page 7  jp-shinjuku-crossing-night, jp-candied-fruit-stall
+24.  11.60s  page 7  jp-shinjuku-crossing-night, jp-candied-fruit-stall, jp-kimono-fireworks

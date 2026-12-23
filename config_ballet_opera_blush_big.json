@@ -1,0 +1,240 @@
+{
+ "_comment": "Opera-backstage ballet edit, bigger remake: slim margins, light pink background (Kate).",
+ "name": "ballet-opera",
+ "version": "blush_pages_big_120",
+ "bpm": 120,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "safe": [
+  60,
+  130,
+  960,
+  1660
+ ],
+ "_safe": "Kate: bigger photos and slimmer margins, but not the whole screen: 60 px at the sides, block centred on the screen",
+ "background": {
+  "stops": [
+   [
+    0,
+    "#F9DDE0"
+   ],
+   [
+    1,
+    "#F3C6CD"
+   ]
+  ],
+  "glow": {
+   "color": "#FFF3F0",
+   "strength": 0.75
+  }
+ },
+ "border": {
+  "px": 4,
+  "color": "#FFFDFB"
+ },
+ "gap_px": 20,
+ "grade": {
+  "warmth": 0.03,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.2,
+  "grain_seed": 11
+ },
+ "images_dir": "images",
+ "images": {
+  "bl-opera-garnier-corps": {},
+  "bl-satin-ribbons-pointe": {},
+  "bl-tutus-hands-on-hips": {},
+  "bl-pink-tights-pointe-feet": {},
+  "bl-shadow-dancer-window": {},
+  "bl-ballet-antique-shop": {},
+  "bl-three-ballerinas-window": {},
+  "bl-pink-corset-laces": {},
+  "bl-pink-tutu-sequins": {},
+  "bl-barre-window-light": {},
+  "bl-pointe-shoes-sewing-kit": {},
+  "bl-dressing-room-moodboard": {},
+  "bl-bouquet-on-door": {},
+  "bl-swans-backstage": {},
+  "bl-pointe-shoe-bag": {},
+  "bl-lace-tutu-layers": {},
+  "bl-pink-gold-bodice": {},
+  "bl-pointe-shoes-pile": {},
+  "bl-tutu-girl-bathroom": {},
+  "bl-attitude-sunlit-studio": {},
+  "bl-arabesque-barre-corner": {}
+ },
+ "soft_sources": {},
+ "_timeline": "120 BPM, hard cuts, 28 beats = 14.0 s. Hook 0-1 s, details a beat each 1-5 s, 2/3/4-photo builds 5-10 s, slow pair and closing single 10-14 s.",
+ "pages": [
+  {
+   "layout": "tree",
+   "images": [
+    "bl-opera-garnier-corps"
+   ],
+   "tree": 0,
+   "beat": 0,
+   "beats": 2
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-satin-ribbons-pointe"
+   ],
+   "tree": 0,
+   "beat": 2,
+   "beats": 1
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-tutus-hands-on-hips",
+    "bl-pink-tights-pointe-feet"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beat": 3,
+   "beats": 2,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-shadow-dancer-window"
+   ],
+   "tree": 0,
+   "beat": 5,
+   "beats": 1
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-ballet-antique-shop",
+    "bl-three-ballerinas-window",
+    "bl-pink-corset-laces"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beat": 6,
+   "beats": 3,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-pink-tutu-sequins"
+   ],
+   "tree": 0,
+   "beat": 9,
+   "beats": 1
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-barre-window-light",
+    "bl-pointe-shoes-sewing-kit"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beat": 10,
+   "beats": 2,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-dressing-room-moodboard",
+    "bl-bouquet-on-door",
+    "bl-swans-backstage"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    2
+   ],
+   "beat": 12,
+   "beats": 3,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-pointe-shoe-bag",
+    "bl-lace-tutu-layers",
+    "bl-pink-gold-bodice",
+    "bl-pointe-shoes-pile"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 15,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-tutu-girl-bathroom",
+    "bl-attitude-sunlit-studio"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beat": 20,
+   "beats": 4
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "bl-arabesque-barre-corner"
+   ],
+   "tree": 0,
+   "beat": 24,
+   "beats": 4
+  }
+ ],
+ "not_used": {
+  "pin 00 Opera Garnier foyer": "@timdamas watermark",
+  "pin 05 studio dancer": "signature mark",
+  "pin 12 tutus on rack": "garancedore.com watermark",
+  "pin 19 bow with bouquet": "photographer's signature",
+  "pin 03 leg warmers": "a collage of three photos",
+  "pin 24 rehearsal": "motion blur",
+  "pin 42 pink tutus overhead": "motion blur",
+  "pin 13 tutus on stand": "soft at full size and too small",
+  "pins 01, 18, 21, 28, 29, 32, 36": "too small (under ~670 px) to show sharply",
+  "pins 06, 07, 09, 15, 22, 27, 35": "cool grey/white studio light; left out so the set keeps one warm satin-and-gold palette"
+ }
+}
