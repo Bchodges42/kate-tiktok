@@ -1,0 +1,145 @@
+{
+ "_comment": "Page edit for pages.py. Kate's Japan NYE board (kholthaus8/japan-nye). Kate: photos smaller, in the centre, in grid formats (not filling the screen); the pink Tokyo text-over-the-city photos go first (not reachable yet: they are among the board's 18 pins Pinterest hides from signed-out visitors).",
+ "name": "japan-nye",
+ "version": "midnight_grids_150",
+ "bpm": 150,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "safe": [
+  150,
+  410,
+  780,
+  1100
+ ],
+ "_safe": "a smaller box centred on the screen (x 150-930, y 410-1510): every grid sits in the middle with wide margins, clear of TikTok's buttons and caption",
+ "background": {
+  "center": "#2B2442",
+  "edge": "#0D0B17"
+ },
+ "_background": "midnight navy with a faint violet glow behind the grid, like a city sky on New Year's Eve",
+ "border": {
+  "px": 3,
+  "color": "#F4EBDD"
+ },
+ "gap_px": 18,
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 12
+ },
+ "images_dir": "images",
+ "images": {
+  "jp-shibuya-sign-night": {},
+  "jp-shinjuku-neon-street": {},
+  "jp-snowy-shinjuku-street": {},
+  "jp-sake-tasting-flight": {},
+  "jp-hot-pot-grill": {},
+  "jp-fuji-over-konbini": {},
+  "jp-nara-deer-stone-lanterns": {},
+  "jp-tea-ceremony-pour": {},
+  "jp-snow-monkeys-onsen": {},
+  "jp-lantern-alley": {},
+  "jp-bento-grid": {},
+  "jp-konbini-drinks": {},
+  "jp-omiyage-masks-wall": {},
+  "jp-ramen-cat-hat": {},
+  "jp-candied-fruit-stall": {},
+  "jp-tokyo-stamp-journal": {},
+  "jp-koi-pond": {},
+  "jp-new-year-osechi-spread": {},
+  "jp-rainy-shinjuku-crossing": {},
+  "jp-kimono-fireworks": {}
+ },
+ "soft_sources": {},
+ "_timeline": "150 BPM, 0.4 s a beat, hard cuts, one photo a beat. Shibuya sign + Shinjuku neon pair (opener until the pink Tokyo photos arrive), a 2x2 (snowy Shinjuku, sake, hot pot, Fuji over a konbini), a row of three (Nara deer, tea ceremony, snow monkeys), a 2x2 (lantern alley, bento, konbini drinks, omiyage masks), a pair (ramen in a cat hat, candied fruit), a 2x2 (Tokyo stamp journal, koi, New Year osechi spread, rainy Shinjuku), then the kimono-and-fireworks photo alone for the midnight finale, which loops back to the neon. 32 beats = 12.8 s.",
+ "pages": [
+  {
+   "layout": "halves",
+   "images": [
+    "jp-shibuya-sign-night",
+    "jp-shinjuku-neon-street"
+   ],
+   "beat": 0,
+   "beats": 4,
+   "build": true,
+   "max_w": 300
+  },
+  {
+   "layout": "grid4",
+   "images": [
+    "jp-snowy-shinjuku-street",
+    "jp-sake-tasting-flight",
+    "jp-hot-pot-grill",
+    "jp-fuji-over-konbini"
+   ],
+   "beat": 4,
+   "beats": 5,
+   "build": true,
+   "max_w": 300
+  },
+  {
+   "layout": "grid",
+   "images": [
+    "jp-nara-deer-stone-lanterns",
+    "jp-tea-ceremony-pour",
+    "jp-snow-monkeys-onsen"
+   ],
+   "beat": 9,
+   "beats": 4,
+   "cols": 3,
+   "rows": 1,
+   "build": true
+  },
+  {
+   "layout": "grid4",
+   "images": [
+    "jp-lantern-alley",
+    "jp-bento-grid",
+    "jp-konbini-drinks",
+    "jp-omiyage-masks-wall"
+   ],
+   "beat": 13,
+   "beats": 5,
+   "build": true,
+   "max_w": 300
+  },
+  {
+   "layout": "halves",
+   "images": [
+    "jp-ramen-cat-hat",
+    "jp-candied-fruit-stall"
+   ],
+   "beat": 18,
+   "beats": 4,
+   "build": true,
+   "max_w": 300
+  },
+  {
+   "layout": "grid4",
+   "images": [
+    "jp-tokyo-stamp-journal",
+    "jp-koi-pond",
+    "jp-new-year-osechi-spread",
+    "jp-rainy-shinjuku-crossing"
+   ],
+   "beat": 22,
+   "beats": 5,
+   "build": true,
+   "max_w": 300
+  },
+  {
+   "layout": "single",
+   "images": [
+    "jp-kimono-fireworks"
+   ],
+   "beat": 27,
+   "beats": 5,
+   "max_w": 380
+  }
+ ]
+}

@@ -5,9 +5,10 @@
 
 Layouts (every photo whole, never stretched, never shown larger than its own pixels):
     "single"  one photo, centred, as big as the safe area allows (or "max_w" px wide)
-    "halves"  two photos: equal stacked rows ("stack": true, for wide photos) or equal side-by-side columns
+    "halves"  two photos (optional "max_w" per photo, also for grids): equal stacked rows ("stack": true, for wide photos) or equal side-by-side columns
     "rows3"   three photos in equal stacked rows, each row centred
     "grid4"   four photos in an even 2x2 grid (the four must share one shape)
+    "grid"    an even grid of "cols" x "rows" photos of one shape (e.g. 3 x 1, a row of three)
 Every layout is centred in "safe" [x, y, w, h], the part of the screen clear of TikTok's buttons and caption.
 Rows share one height and columns one width, gaps are all "gap_px", and each photo gets a thin border.
 
@@ -34,7 +35,7 @@ def layout(page, srcs, cfg):
     ims = [srcs[k] for k in page["images"]]
     asp = [im.width / im.height for im in ims]
     kind, n = page["layout"], len(ims)
-    need = {"single": 1, "halves": 2, "rows3": 3, "grid4": 4}[kind]
+    need = {"single": 1, "halves": 2, "rows3": 3, "grid4": 4}.get(kind) or page["cols"] * page["rows"]
     if n != need:
         sys.exit(f"page at beat {page['beat']}: layout {kind} takes {need} photos, got {n}")
     boxes = []
@@ -51,16 +52,26 @@ def layout(page, srcs, cfg):
             boxes.append((sx + (sw - w) / 2, top + i * (h + 2 * b + g), w, h))
     elif kind == "halves":
         # equal column widths, both centred on one horizontal axis
-        w = min((sw - g - 4 * b) / 2, min((sh - 2 * b) * a for a in asp), min(im.width for im in ims))
+        w = min((sw - g - 4 * b) / 2, min((sh - 2 * b) * a for a in asp), min(im.width for im in ims), page.get("max_w", 10 ** 6))
         left = sx + (sw - (2 * (w + 2 * b) + g)) / 2 + b
         for i, a in enumerate(asp):
             h = w / a
             boxes.append((left + i * (w + 2 * b + g), sy + (sh - h) / 2, w, h))
+    elif kind == "grid":
+        C, R = page["cols"], page["rows"]
+        if max(asp) / min(asp) > 1.01:
+            sys.exit(f"page at beat {page['beat']}: a grid needs photos of one shape, got {[round(a, 3) for a in asp]}")
+        a = sum(asp) / n
+        w = min((sw - (C - 1) * g - 2 * C * b) / C, ((sh - (R - 1) * g - 2 * R * b) / R) * a, min(im.width for im in ims), page.get("max_w", 10 ** 6))
+        h = w / a
+        left = sx + (sw - (C * (w + 2 * b) + (C - 1) * g)) / 2 + b
+        top = sy + (sh - (R * (h + 2 * b) + (R - 1) * g)) / 2 + b
+        boxes = [(left + c * (w + 2 * b + g), top + r * (h + 2 * b + g), w, h) for r in range(R) for c in range(C)]
     elif kind == "grid4":
         if max(asp) / min(asp) > 1.01:
             sys.exit(f"page at beat {page['beat']}: a 2x2 grid needs four photos of one shape, got {[round(a, 3) for a in asp]}")
         a = sum(asp) / 4
-        w = min((sw - g - 4 * b) / 2, ((sh - g - 4 * b) / 2) * a, min(im.width for im in ims))
+        w = min((sw - g - 4 * b) / 2, ((sh - g - 4 * b) / 2) * a, min(im.width for im in ims), page.get("max_w", 10 ** 6))
         h = w / a
         left = sx + (sw - (2 * (w + 2 * b) + g)) / 2 + b
         top = sy + (sh - (2 * (h + 2 * b) + g)) / 2 + b
