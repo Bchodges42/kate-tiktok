@@ -54,3 +54,4 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 - GIFs on a board should play, not freeze. `fetch_board.py` saves stills only; look in the board feed's `embed` for `type: gif`, download the original `.gif` into `images/` and gallery.py plays it.
 - Size: Kate found ~300 px photos too small and does not want the whole screen filled. Blocks nearly as wide as the screen, about 60 px left at the sides.
 - Backgrounds should be pretty but simple: light pink for ballet; she turned down a blue-to-pink ombré.
+- Length: at least 18 seconds. Fill it with more photos from the board, not just longer holds.

@@ -1,0 +1,373 @@
+{
+ "_comment": "2010 board, long version (Kate: at least 18 s).",
+ "name": "nostalgia-2010",
+ "version": "gingham_gallery_long_gif_150",
+ "vibe": "2010 childhood: Strawberry Shortcake, Club Penguin-era screens, Go-Gurt and Danimals, Polly Pocket-pink toys, Toys R Us",
+ "bpm": 150,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "background": {
+  "stops": [
+   [
+    0,
+    "#FFF1F4"
+   ],
+   [
+    1,
+    "#FFE6EC"
+   ]
+  ],
+  "gingham": {
+   "color": "#F9A9C0",
+   "cell": 90,
+   "strength": 0.55
+  }
+ },
+ "_background": "soft strawberry-pink gingham, to match the Strawberry Shortcake GIF",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 10
+ },
+ "images_dir": "images",
+ "min_gap_px": 16,
+ "step_beats": 1,
+ "clear_between": false,
+ "_tempo_comment": "150 BPM, one photo a beat, hard cuts; GIF plays 0-4 s; 48 beats = 19.2 s.",
+ "_layout_comment": "30 photos, 3-4 a slide, nothing enlarged past its own pixels, no two of a kind touching.",
+ "_order": "hook: the Strawberry Shortcake GIF, moving, at 0.00 s. Loop: ends on the Strawberry Shortcake DVD, which leads straight back into the GIF.",
+ "images": {
+  "n10-strawberry-shortcake-picking": {
+   "animated": true
+  },
+  "n10-blues-clues-living-room": {},
+  "n10-chuck-e-cheese-cup": {},
+  "n10-twinkle-toes-sneakers": {},
+  "n10-gogurt-tubes": {},
+  "n10-disney-dvd-logo": {},
+  "n10-disney-channel-holidays": {},
+  "n10-ipod-touch-games": {},
+  "n10-easy-bake-oven": {},
+  "n10-hug-juice-ice": {},
+  "n10-guinness-world-records": {},
+  "n10-hair-clips": {},
+  "n10-barbie-jeep": {},
+  "n10-zhu-zhu-pets": {},
+  "n10-danimals-smoothie": {},
+  "n10-toys-r-us": {},
+  "n10-strawberry-shortcake-dvd": {},
+  "n10-dork-diaries-stack": {},
+  "n10-burger-stack-game": {},
+  "n10-tween-tee-display": {},
+  "n10-club-penguin-puffles": {
+   "crop": [
+    12,
+    8,
+    722,
+    545
+   ],
+   "_crop": "black print border only"
+  },
+  "n10-polly-pocket-mermaid": {},
+  "n10-target-icee-popcorn": {},
+  "n10-strawberry-shortcake-dvd-stack": {},
+  "n10-nintendo-ds-games": {},
+  "n10-flarp-noise-putty": {},
+  "n10-spongebob-popsicle": {},
+  "n10-toy-capsule-balls": {
+   "crop": [
+    10,
+    10,
+    1160,
+    1159
+   ],
+   "_crop": "black print border only"
+  },
+  "n10-water-balloons": {},
+  "n10-snackeez-cups": {}
+ },
+ "groups": [
+  {
+   "name": "pair-over-wides",
+   "images": [
+    "n10-strawberry-shortcake-picking",
+    "n10-disney-dvd-logo",
+    "n10-guinness-world-records",
+    "n10-zhu-zhu-pets"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     2
+    ],
+    3,
+    1
+   ],
+   "order": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "holds": {
+    "n10-disney-dvd-logo": 7
+   }
+  },
+  {
+   "name": "wide-over-hero",
+   "images": [
+    "n10-disney-channel-holidays",
+    "n10-ipod-touch-games",
+    "n10-dork-diaries-stack",
+    "n10-tween-tee-display"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     3,
+     [
+      "v",
+      1,
+      2
+     ]
+    ]
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-dork-diaries-stack": 2
+   }
+  },
+  {
+   "name": "hero-over-pair",
+   "images": [
+    "n10-strawberry-shortcake-dvd-stack",
+    "n10-nintendo-ds-games",
+    "n10-flarp-noise-putty"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-flarp-noise-putty": 3
+   }
+  },
+  {
+   "name": "sandwich-bottom-up",
+   "images": [
+    "n10-blues-clues-living-room",
+    "n10-gogurt-tubes",
+    "n10-barbie-jeep",
+    "n10-toys-r-us"
+   ],
+   "tree": [
+    "v",
+    2,
+    [
+     "h",
+     0,
+     1
+    ],
+    3
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "holds": {
+    "n10-barbie-jeep": 2
+   }
+  },
+  {
+   "name": "pair-over-pair",
+   "images": [
+    "n10-spongebob-popsicle",
+    "n10-toy-capsule-balls",
+    "n10-water-balloons",
+    "n10-snackeez-cups"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "holds": {
+    "n10-water-balloons": 3
+   }
+  },
+  {
+   "name": "wides-over-pair",
+   "images": [
+    "n10-twinkle-toes-sneakers",
+    "n10-easy-bake-oven",
+    "n10-hair-clips",
+    "n10-danimals-smoothie"
+   ],
+   "tree": [
+    "v",
+    0,
+    3,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-hair-clips": 2
+   }
+  },
+  {
+   "name": "pair-over-wide",
+   "images": [
+    "n10-club-penguin-puffles",
+    "n10-polly-pocket-mermaid",
+    "n10-target-icee-popcorn"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    2
+   ],
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "holds": {
+    "n10-club-penguin-puffles": 3
+   }
+  },
+  {
+   "name": "hero-finale",
+   "images": [
+    "n10-chuck-e-cheese-cup",
+    "n10-hug-juice-ice",
+    "n10-strawberry-shortcake-dvd",
+    "n10-burger-stack-game"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     3,
+     [
+      "v",
+      2,
+      1
+     ]
+    ]
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "holds": {
+    "n10-strawberry-shortcake-dvd": 4
+   }
+  }
+ ],
+ "categories": {
+  "cartoon": [
+   "n10-strawberry-shortcake-picking",
+   "n10-club-penguin-puffles",
+   "n10-blues-clues-living-room"
+  ],
+  "toy": [
+   "n10-barbie-jeep",
+   "n10-polly-pocket-mermaid",
+   "n10-zhu-zhu-pets",
+   "n10-easy-bake-oven",
+   "n10-flarp-noise-putty",
+   "n10-toy-capsule-balls"
+  ],
+  "snack": [
+   "n10-danimals-smoothie",
+   "n10-hug-juice-ice",
+   "n10-target-icee-popcorn",
+   "n10-gogurt-tubes",
+   "n10-chuck-e-cheese-cup",
+   "n10-spongebob-popsicle",
+   "n10-snackeez-cups"
+  ],
+  "media": [
+   "n10-strawberry-shortcake-dvd-stack",
+   "n10-strawberry-shortcake-dvd",
+   "n10-dork-diaries-stack",
+   "n10-guinness-world-records",
+   "n10-disney-dvd-logo",
+   "n10-disney-channel-holidays"
+  ],
+  "games": [
+   "n10-nintendo-ds-games",
+   "n10-ipod-touch-games",
+   "n10-burger-stack-game"
+  ],
+  "fashion": [
+   "n10-twinkle-toes-sneakers",
+   "n10-hair-clips",
+   "n10-tween-tee-display"
+  ],
+  "place": [
+   "n10-toys-r-us",
+   "n10-water-balloons"
+  ]
+ },
+ "margin_px": [
+  60,
+  130
+ ]
+}
