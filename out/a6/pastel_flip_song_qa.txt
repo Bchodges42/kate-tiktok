@@ -1,0 +1,19 @@
+29 photos, 14 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.039 -> PASS
+photos: none cropped, stretched, enlarged, overlapping or repeated; gaps equal -> PASS
+
+slide 1:  0.00s  1 photo(s), 31% of the screen, side margin 74px: a6-sailboat-sunset
+slide 2:  0.97s  1 photo(s), 52% of the screen, side margin 74px: a6-window-sill-taxi
+slide 3:  1.93s  6 photo(s), 43% of the screen, side margin 74px: a6-socks-and-shoes, a6-pouring-wine, a6-matcha-green-tiles, a6-jumping-on-sofa, a6-couple-at-painting, a6-red-coffee-cup
+slide 4:  4.27s  1 photo(s), 56% of the screen, side margin 74px: a6-reading-orange-wall
+slide 5:  5.20s  4 photo(s), 48% of the screen, side margin 74px: a6-rug-loafers-music, a6-sweater-stack, a6-record-digging, a6-espresso-on-book
+slide 6:  7.10s  1 photo(s), 21% of the screen, side margin 172px: a6-sunlight-on-floor
+slide 7:  7.57s  3 photo(s), 52% of the screen, side margin 172px: a6-dolphins, a6-arm-around-friend, a6-beach-surfers
+slide 8:  9.40s  1 photo(s), 56% of the screen, side margin 74px: a6-shared-headphones
+slide 9:  9.77s  4 photo(s), 52% of the screen, side margin 74px: a6-coffee-magazines-stool, a6-convertible-hills, a6-journal-photobooth, a6-wine-table-heels
+slide 10: 11.30s  3 photo(s), 45% of the screen, side margin 74px: a6-lounging-convertible, a6-sleeping-dappled-light, a6-arms-on-knees
+slide 11: 12.30s  1 photo(s), 28% of the screen, side margin 74px: a6-flowers-crossing-bw
+slide 12: 12.80s  1 photo(s), 36% of the screen, side margin 144px: a6-scarf-white-wine
+slide 13: 13.30s  1 photo(s), 39% of the screen, side margin 202px: a6-sea-from-car
+slide 14: 13.80s  1 photo(s), 56% of the screen, side margin 74px: a6-wonderful-world-shop

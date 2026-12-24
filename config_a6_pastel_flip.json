@@ -1,0 +1,290 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's a6 board (kholthaus8/a6), same format and song as the beach edit.",
+ "name": "a6",
+ "version": "pastel_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#C5DDEE",
+  "#FAE7B0",
+  "#F8D0BC",
+  "#CFDDB8"
+ ],
+ "_colors": "pastels from the board: sky blue, butter, peach, matcha sage",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "a6-sailboat-sunset": {},
+  "a6-window-sill-taxi": {},
+  "a6-socks-and-shoes": {},
+  "a6-pouring-wine": {},
+  "a6-matcha-green-tiles": {},
+  "a6-jumping-on-sofa": {},
+  "a6-couple-at-painting": {},
+  "a6-red-coffee-cup": {},
+  "a6-reading-orange-wall": {},
+  "a6-rug-loafers-music": {},
+  "a6-sweater-stack": {},
+  "a6-record-digging": {},
+  "a6-espresso-on-book": {},
+  "a6-shared-headphones": {},
+  "a6-dolphins": {},
+  "a6-arm-around-friend": {},
+  "a6-beach-surfers": {},
+  "a6-sunlight-on-floor": {},
+  "a6-coffee-magazines-stool": {},
+  "a6-convertible-hills": {},
+  "a6-journal-photobooth": {},
+  "a6-wine-table-heels": {},
+  "a6-lounging-convertible": {},
+  "a6-sleeping-dappled-light": {},
+  "a6-arms-on-knees": {},
+  "a6-flowers-crossing-bw": {
+   "crop": [
+    14,
+    19,
+    1052,
+    709
+   ],
+   "_crop": "white paper border of the scanned print"
+  },
+  "a6-scarf-white-wine": {},
+  "a6-sea-from-car": {},
+  "a6-wonderful-world-shop": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "a6-sailboat-sunset"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "a6-window-sill-taxi"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "a6-socks-and-shoes",
+    "a6-pouring-wine",
+    "a6-matcha-green-tiles",
+    "a6-jumping-on-sofa",
+    "a6-couple-at-painting",
+    "a6-red-coffee-cup"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 5
+  },
+  {
+   "images": [
+    "a6-reading-orange-wall"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "a6-rug-loafers-music",
+    "a6-sweater-stack",
+    "a6-record-digging",
+    "a6-espresso-on-book"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "a6-sunlight-on-floor"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 735
+  },
+  {
+   "images": [
+    "a6-dolphins",
+    "a6-arm-around-friend",
+    "a6-beach-surfers"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 4,
+   "max_w": 735,
+   "step": 2
+  },
+  {
+   "images": [
+    "a6-shared-headphones"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a6-coffee-magazines-stool",
+    "a6-convertible-hills",
+    "a6-journal-photobooth",
+    "a6-wine-table-heels"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "a6-lounging-convertible",
+    "a6-sleeping-dappled-light",
+    "a6-arms-on-knees"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "a6-flowers-crossing-bw"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "a6-scarf-white-wine"
+   ],
+   "tree": 0,
+   "beats": 2,
+   "max_w": 792
+  },
+  {
+   "images": [
+    "a6-sea-from-car"
+   ],
+   "tree": 0,
+   "beats": 2,
+   "max_w": 675
+  },
+  {
+   "images": [
+    "a6-wonderful-world-shop"
+   ],
+   "tree": 0,
+   "beats": 6
+  }
+ ]
+}
