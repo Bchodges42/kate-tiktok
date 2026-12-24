@@ -1,0 +1,422 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's funk board (kholthaus8/funk): 3 moving clips play in their boxes. Same format and song as the beach edit.",
+ "name": "funk",
+ "version": "pastel_flip_long_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_song_long.wav",
+ "colors": [
+  "#F9C0D8",
+  "#BFE3F5",
+  "#FBE998",
+  "#D0E8AE"
+ ],
+ "_colors": "brighter pastels for a loud board: bubblegum, sky, lemon, lime",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  377,
+  391,
+  404,
+  415,
+  426,
+  438,
+  449,
+  461,
+  472,
+  483,
+  491,
+  498,
+  506,
+  515,
+  526,
+  537,
+  545,
+  552,
+  560,
+  567,
+  575,
+  582,
+  590,
+  597,
+  605,
+  612,
+  620,
+  627
+ ],
+ "end_frame": 635,
+ "_timing": "song lengthened with extend_song.py --joins 29:18,31:25 from config_idk_pastel_flip.json; beats follow it",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "funk-underwater-pink": {},
+  "funk-sponge-dance-clip": {},
+  "funk-pink-bed-books": {},
+  "funk-colour-chandelier": {},
+  "funk-pink-room-selfie": {},
+  "funk-yellow-bag-inside": {},
+  "funk-velvet-chair-room": {},
+  "funk-candles-in-bottles": {},
+  "funk-curlers-kiss": {},
+  "funk-beet-squares": {},
+  "funk-green-trainers": {},
+  "funk-mountain-pool-collage": {},
+  "funk-striped-pillows": {},
+  "funk-dalmatian-pink-boots": {},
+  "funk-green-tee-dancer": {},
+  "funk-five-bright-wigs": {},
+  "funk-giraffe-rainbow-clip": {},
+  "funk-twister-tights": {},
+  "funk-shoe-shelf": {},
+  "funk-backstage-crochet": {},
+  "funk-circle-top-runway": {},
+  "funk-busy-desk": {},
+  "funk-colour-block-house": {},
+  "funk-gingham-dresser": {},
+  "funk-striped-top-tiles": {},
+  "funk-yellow-tee-floor": {},
+  "funk-velvet-corner": {},
+  "funk-tile-table-magazines": {},
+  "funk-big-eyes-collage": {},
+  "funk-yellow-dancers-clip": {},
+  "funk-patterned-tights-row": {},
+  "funk-patchwork-diamond-top": {},
+  "funk-rainbow-vegetables": {},
+  "funk-gem-heels-confetti": {},
+  "funk-rings-lace-tights": {},
+  "funk-painted-elephant": {},
+  "funk-be-happy": {},
+  "funk-striped-skirt-runway": {},
+  "funk-tights-on-wall": {},
+  "funk-petal-dress-runway": {},
+  "funk-orange-tile-tray": {},
+  "funk-rainbow-bead-dress": {},
+  "funk-beach-friends": {},
+  "funk-charm-necklaces": {},
+  "funk-pink-mane-pony": {},
+  "funk-funkify-your-life": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "funk-underwater-pink"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "funk-sponge-dance-clip"
+   ],
+   "tree": 0,
+   "beats": 3,
+   "max_w": 860
+  },
+  {
+   "images": [
+    "funk-pink-bed-books",
+    "funk-colour-chandelier",
+    "funk-pink-room-selfie",
+    "funk-yellow-bag-inside",
+    "funk-velvet-chair-room",
+    "funk-candles-in-bottles"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 5
+  },
+  {
+   "images": [
+    "funk-curlers-kiss"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "funk-beet-squares",
+    "funk-green-trainers",
+    "funk-mountain-pool-collage",
+    "funk-striped-pillows"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "funk-dalmatian-pink-boots",
+    "funk-green-tee-dancer"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 2,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "funk-five-bright-wigs"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "funk-giraffe-rainbow-clip",
+    "funk-twister-tights"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 5,
+   "max_w": 800
+  },
+  {
+   "images": [
+    "funk-shoe-shelf",
+    "funk-backstage-crochet"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "funk-circle-top-runway",
+    "funk-busy-desk",
+    "funk-colour-block-house"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "funk-gingham-dresser",
+    "funk-striped-top-tiles",
+    "funk-yellow-tee-floor",
+    "funk-velvet-corner",
+    "funk-tile-table-magazines",
+    "funk-big-eyes-collage"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 5
+  },
+  {
+   "images": [
+    "funk-yellow-dancers-clip"
+   ],
+   "tree": 0,
+   "beats": 4,
+   "max_w": 860
+  },
+  {
+   "images": [
+    "funk-patterned-tights-row"
+   ],
+   "tree": 0,
+   "beats": 2,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "funk-patchwork-diamond-top",
+    "funk-rainbow-vegetables",
+    "funk-gem-heels-confetti"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "funk-rings-lace-tights"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "funk-painted-elephant",
+    "funk-be-happy",
+    "funk-striped-skirt-runway"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     1
+    ],
+    2
+   ],
+   "beats": 3,
+   "max_w": 850
+  },
+  {
+   "images": [
+    "funk-tights-on-wall"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "funk-petal-dress-runway",
+    "funk-orange-tile-tray"
+   ],
+   "tree": [
+    "h",
+    0,
+    1
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "funk-rainbow-bead-dress",
+    "funk-beach-friends",
+    "funk-charm-necklaces"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "funk-pink-mane-pony",
+    "funk-funkify-your-life"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 4,
+   "max_w": 602
+  }
+ ],
+ "not_used": {
+  "pin 16": "sound icon stuck on the photo",
+  "pins 39, 45": "small and soft",
+  "pin 1": "no room; three other runway looks used",
+  "1 of 51 pins": "not shown by Pinterest's public feed"
+ },
+ "clip_scale": 2
+}
