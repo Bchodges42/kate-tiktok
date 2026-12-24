@@ -1,0 +1,32 @@
+45 photos, 16 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.076 -> PASS
+photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS
+clips: 10 playing in the finished video -> PASS
+  core-field-hug-clip: on screen 1.33s, peak movement 3.3
+  core-running-horses-clip: on screen 0.87s, peak movement 8.1
+  core-tree-road-drive-clip: on screen 1.30s, peak movement 17.8
+  core-watercolour-clip: on screen 0.90s, peak movement 2.1
+  core-subway-doors-clip: on screen 0.87s, peak movement 26.7
+  core-hammock-clip: on screen 1.03s, peak movement 4.2
+  core-waterfall-clip: on screen 0.67s, peak movement 5.2
+  core-eiffel-train-clip: on screen 0.83s, peak movement 40.2
+  core-drawn-flowers-clip: on screen 0.70s, peak movement 3.2
+  core-waves-birds-clip: on screen 0.87s, peak movement 1.2
+
+slide 1:  0.00s  1 photo(s), 27% of the screen, side margin 74px: core-field-hug-clip
+slide 2:  1.43s  6 photo(s), 44% of the screen, side margin 74px: core-roses-in-bottles, core-seaside-wind-chimes, core-coffee-journal, core-pink-bird-cloud, core-clear-water-ripples, core-smoke-swirls
+slide 3:  3.33s  1 photo(s), 18% of the screen, side margin 140px: core-running-horses-clip
+slide 4:  4.27s  3 photo(s), 42% of the screen, side margin 180px: core-tree-road-drive-clip, core-turntable, core-watercolour-clip
+slide 5:  5.70s  2 photo(s), 50% of the screen, side margin 173px: core-sleeping-cream-cat, core-marble-wings
+slide 6:  6.17s  4 photo(s), 26% of the screen, side margin 74px: core-sunlit-curtains, core-cherry-blossom-village, core-tree-chair-by-water, core-milk-in-tea
+slide 7:  7.57s  1 photo(s), 20% of the screen, side margin 106px: core-subway-doors-clip
+slide 8:  8.50s  2 photo(s), 37% of the screen, side margin 173px: core-figs-on-linen, core-staircase-sunbeam
+slide 9:  8.97s  3 photo(s), 43% of the screen, side margin 180px: core-hammock-clip, core-piano-tea-book, core-waterfall-clip
+slide 10: 10.13s  2 photo(s), 54% of the screen, side margin 166px: core-painted-doors, core-ruffle-pillows
+slide 11: 10.53s  3 photo(s), 47% of the screen, side margin 74px: core-marble-hands, core-eiffel-train-clip, core-drawn-flowers-clip
+slide 12: 11.67s  6 photo(s), 39% of the screen, side margin 74px: core-starling-cloud, core-wooden-steps, core-cats-lace-curtain, core-worn-parquet, core-striped-linen, core-museum-girl
+slide 13: 12.80s  6 photo(s), 43% of the screen, side margin 74px: core-two-horses, core-blossom-courtyard, core-feet-in-water-bw, core-pouring-tea, core-chalk-horses, core-white-dining-room
+slide 14: 13.80s  2 photo(s), 27% of the screen, side margin 181px: core-green-mountain, core-pears-in-paper
+slide 15: 14.03s  2 photo(s), 33% of the screen, side margin 173px: core-five-swifts, core-white-staircase
+slide 16: 14.30s  1 photo(s), 20% of the screen, side margin 106px: core-waves-birds-clip

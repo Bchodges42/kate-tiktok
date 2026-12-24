@@ -8,7 +8,9 @@ Config: "colors" (cycled, one per beat), "beat_frames" (video frame of every bea
 edit speeds up with the song), "end_frame", "song", and "slides": {"images", "tree", "beats"}. Trees are
 gallery.py's (["v", ["h", 0, 1], 2]); a single photo is tree 0. Photos land on successive half beats, or one
 per beat with "step": 2, "max_w" caps a slide's width, and the finished slide holds for the rest of its beats.
-Nothing is cropped, stretched or enlarged. Renders the MP4, a silent copy, a QA report and a sequence sheet.
+An animated source saved as images/<key>.gif (next to its still) plays in its box from the moment it lands, looping
+until the slide ends. Still photos are never enlarged; clips may be, up to "clip_scale" times (default 1).
+Nothing is cropped or stretched. Renders the MP4, a silent copy, a QA report and a sequence sheet.
 """
 import argparse
 import json
@@ -35,6 +37,16 @@ def main():
     half = [f for a, b in zip(F, ends) for f in (a, int((a + b) / 2 + 0.5))]  # every half beat, as a frame
     srcs = {k: load_source(cfg, k)[0] for s in cfg["slides"] for k in s["images"]}
     used = [k for s in cfg["slides"] for k in s["images"]]
+    clips = {}  # key -> (frames, end time of each in ms)
+    for k in srcs:
+        gp = os.path.join(ROOT, cfg["images_dir"], k + ".gif")
+        if os.path.exists(gp):
+            g, frs, t = Image.open(gp), [], []
+            for n in range(g.n_frames):
+                g.seek(n)
+                frs.append(g.convert("RGB"))
+                t.append((t[-1] if t else 0) + (g.info.get("duration", 100) or 100))
+            clips[k], srcs[k] = (frs, np.array(t)), frs[0]
     errs, events, rep_s, beat = [], [], [], 0
     if len(set(used)) != len(used):
         errs.append("a photo is used twice")
@@ -44,7 +56,7 @@ def main():
         mw = min(sw, s.get("max_w", sw))  # "max_w" narrows a slide whose photos are small
         bx = layout(page, srcs, {**cfg, "safe": [sx + (sw - mw) // 2, sy, mw, sh]})
         for k, (x, y, w, h) in zip(s["images"], bx):
-            if w > srcs[k].width:
+            if w > srcs[k].width * (cfg.get("clip_scale", 1) if k in clips else 1) + 0.5:
                 errs.append(f"slide {n + 1}: {k} enlarged to {w}px from {srcs[k].width}px")
             if abs(w / h - srcs[k].width / srcs[k].height) > 0.012:
                 errs.append(f"slide {n + 1}: {k} changes shape")
@@ -73,20 +85,39 @@ def main():
                           "-pix_fmt", "yuv420p", "-crf", "16", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
                           "-t", f"{N / fps:.4f}", base + ".mp4"], stdin=subprocess.PIPE)
     ev, bt, on, frame, thumbs, plan = {e["f"]: e for e in events}, {f: i for i, f in enumerate(F)}, [], None, [], []
+    done, small, shown = {}, None, {}
+
+    def picture(key, w, h, f0, f):
+        """The photo at its size, or the clip's frame for this moment."""
+        if key not in clips:
+            n, im = 0, srcs[key]
+        else:
+            frs, t = clips[key]
+            n = int(np.searchsorted(t, ((f - f0) * 1000 / fps) % t[-1], side="right"))
+            im = frs[n]
+        if (key, n) not in done:
+            done[key, n] = grade(np.asarray(im.resize((w, h), Image.LANCZOS)), cfg["grade"])
+        return n, done[key, n]
+
+    last = None
     for f in range(N):
-        if f in ev or f in bt:
-            if f in ev:
-                e = ev[f]
-                x, y, w, h = e["box"]
-                on = ([] if e["fresh"] else on) + [(e["box"], grade(np.asarray(srcs[e["key"]].resize((w, h), Image.LANCZOS)), cfg["grade"]))]
-            color = cols[max(i for g, i in bt.items() if g <= f) % len(cols)]
+        change = f in ev or f in bt
+        if f in ev:
+            e = ev[f]
+            on = ([] if e["fresh"] else on) + [(e["key"], e["box"], f)]
+        pics = [(k, bx, *picture(k, bx[2], bx[3], f0, f)) for k, bx, f0 in on]
+        state = [(k, n) for k, _, n, _ in pics]
+        if change or state != last:
             c = np.empty((H, W, 3), np.float32)
-            c[:] = color
-            for (x, y, w, h), im in on:
+            c[:] = cols[max(i for g, i in bt.items() if g <= f) % len(cols)]
+            for _, (x, y, w, h), _, im in pics:
                 c[y:y + h, x:x + w] = im
             frame = np.clip(c + grain, 0, 255).astype(np.uint8)
-            plan.append((f, np.asarray(Image.fromarray(frame).resize((W // 4, H // 4), Image.BOX), np.int16)))
+            small = np.asarray(Image.fromarray(frame).resize((W // 4, H // 4), Image.BOX))
+        if change:
             thumbs.append((f, Image.fromarray(frame).resize((135, 240))))
+        last = state
+        plan.append((change, small, [(k, bx) for k, bx, _ in on if k in clips]))
         p.stdin.write(frame.tobytes())
     p.stdin.close()
     if p.wait():
@@ -97,18 +128,29 @@ def main():
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", base + ".mp4", "-vf", f"scale={W // 4}:{H // 4}:flags=area", "-f", "rawvideo",
                           "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
     V = np.frombuffer(raw, np.uint8).reshape(-1, H // 4, W // 4, 3).astype(np.int16)
-    at, bad, still = 0, [], 0.0
+    bad, still, seen = [], 0.0, {}
     for f in range(min(N, len(V))):
-        while at + 1 < len(plan) and plan[at + 1][0] <= f:
-            at += 1
-        if np.abs(V[f] - plan[at][1]).mean() > 4:
+        change, want, playing = plan[f]
+        if np.abs(V[f] - want).mean() > 4:
             bad.append(f)
-        if f and f != plan[at][0]:
-            still = max(still, float(np.abs(V[f] - V[f - 1]).mean()))
+        if f and not change:
+            d = np.abs(V[f] - V[f - 1]).mean(axis=2)
+            for k, (x, y, w, h) in playing:
+                box = np.s_[max(0, y // 4 - 2):(y + h) // 4 + 3, max(0, x // 4 - 2):(x + w) // 4 + 3]
+                m = seen.setdefault(k, [0, 0.0])
+                m[0] += 1
+                m[1] = max(m[1], float(d[box].mean()))
+                d[box] = 0
+            still = max(still, float(d.mean()))
+    frozen = [k for k in clips if k not in seen or seen[k][1] < 0.5]
     rep = [f"{len(used)} photos, {len(cfg['slides'])} slides, {len(F)} colour flips, {N / fps:.2f} s ({len(V)} frames)",
            f"timing: every frame shows the planned picture, each change on its exact frame -> {'PASS' if not bad and len(V) == N else f'FAIL {bad[:8]}'}",
            f"stillness: max held-frame change {still:.3f} -> {'PASS' if still < 1 else 'FAIL'}",
-           "photos: none cropped, stretched, enlarged, overlapping or repeated; gaps equal -> PASS", ""] + rep_s
+           "photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS"]
+    if clips:
+        rep.append(f"clips: {len(clips)} playing in the finished video -> {'PASS' if not frozen else f'FAIL, not moving: {frozen}'}")
+        rep += [f"  {k}: on screen {seen[k][0] / fps:.2f}s, peak movement {seen[k][1]:.1f}" for k in clips if k in seen]
+    rep += [""] + rep_s
     open(base + "_qa.txt", "w").write("\n".join(rep) + "\n")
     print("\n".join(rep))
     C = 14
