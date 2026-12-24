@@ -1,0 +1,25 @@
+48 photos, 20 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.155 -> PASS
+photos: none cropped, stretched, enlarged, overlapping or repeated; gaps equal -> PASS
+
+slide 1:  0.00s  1 photo(s), 42% of the screen, side margin 74px: aut-yellow-top-rainy-street
+slide 2:  0.97s  1 photo(s), 30% of the screen, side margin 74px: aut-white-cat-shoes
+slide 3:  1.43s  6 photo(s), 61% of the screen, side margin 125px: aut-pink-sequin-skirt, aut-martini-on-piano, aut-fridge-door-heels, aut-tweed-cap-beer, aut-lace-table-lunch, aut-market-fur-rail
+slide 4:  3.33s  1 photo(s), 46% of the screen, side margin 74px: aut-paris-cafe-fur
+slide 5:  3.80s  4 photo(s), 48% of the screen, side margin 74px: aut-jazz-club-door, aut-fur-coats-night, aut-fur-coats-kerb, aut-bag-pile
+slide 6:  5.20s  1 photo(s), 26% of the screen, side margin 166px: aut-pointed-toe-friends
+slide 7:  5.70s  1 photo(s), 31% of the screen, side margin 74px: aut-pink-tights-staircase
+slide 8:  6.17s  6 photo(s), 45% of the screen, side margin 74px: aut-boots-on-kerb, aut-wine-bottles-lap, aut-book-sunglasses, aut-three-coats-bench, aut-kerbside-drinks, aut-polka-belt
+slide 9:  8.03s  1 photo(s), 29% of the screen, side margin 166px: aut-green-door-blossom
+slide 10:  8.50s  3 photo(s), 44% of the screen, side margin 166px: aut-martini-toast, aut-pink-bag-open, aut-martini-sip
+slide 11:  9.40s  3 photo(s), 54% of the screen, side margin 74px: aut-skirt-on-rug, aut-messy-vanity, aut-bathtub-of-wine
+slide 12: 10.53s  1 photo(s), 48% of the screen, side margin 74px: aut-fur-coat-rack
+slide 13: 10.90s  6 photo(s), 63% of the screen, side margin 112px: aut-striped-tights-heels, aut-antique-shop-street, aut-suitcase-shoes-floor, aut-striped-dress-bench, aut-boots-cafe-table, aut-gold-fringe-dress
+slide 14: 12.30s  4 photo(s), 39% of the screen, side margin 74px: aut-wine-glasses-sink, aut-street-friends-bottle, aut-headscarves-in-car, aut-kitchen-sill-wine
+slide 15: 12.80s  3 photo(s), 67% of the screen, side margin 74px: aut-coffee-fur-friends, aut-white-dress-poster, aut-slingback-row
+slide 16: 13.30s  1 photo(s), 36% of the screen, side margin 74px: aut-boots-zebra-sofa
+slide 17: 13.53s  2 photo(s), 57% of the screen, side margin 176px: aut-clothes-on-bed, aut-zebra-sleeve-table
+slide 18: 13.80s  1 photo(s), 51% of the screen, side margin 74px: aut-courtyard-table-friends
+slide 19: 14.03s  1 photo(s), 48% of the screen, side margin 74px: aut-fur-lace-tights-rings
+slide 20: 14.30s  1 photo(s), 31% of the screen, side margin 74px: aut-train-gonna-be-ok
