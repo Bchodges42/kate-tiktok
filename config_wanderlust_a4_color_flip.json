@@ -1,0 +1,375 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's a4 board (kholthaus8/a4), in the format of the video she attached: background colour flips every beat, photos land in grids, singles in between.",
+ "name": "wanderlust-a4",
+ "version": "color_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#8E2433",
+  "#E2A633",
+  "#4C78AE",
+  "#66743A"
+ ],
+ "_colors": "taken from the board: burgundy flats, marigold rugs, denim, olive",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "wl-train-window-fjord": {},
+  "wl-mount-fuji-lake": {},
+  "wl-paris-rooftops-dusk": {},
+  "wl-wine-bottles-armful": {},
+  "wl-cards-and-wine": {},
+  "wl-fire-escape": {},
+  "wl-sudoku-clementine": {},
+  "wl-red-shoe-door": {},
+  "wl-klimt-mural-corner": {},
+  "wl-phone-striped-trousers": {},
+  "wl-love-locks": {},
+  "wl-lamplit-art-corner": {},
+  "wl-white-shorts-steps": {},
+  "wl-reading-by-sea": {},
+  "wl-bougainvillea-rug-shop": {},
+  "wl-rooftop-wine": {},
+  "wl-dog-on-rug": {},
+  "wl-arch-cafe-game": {},
+  "wl-photobooth-feet": {},
+  "wl-bedside-books-cups": {},
+  "wl-stained-glass-window": {},
+  "wl-misty-temple-view": {},
+  "wl-disco-ball": {},
+  "wl-late-night-hug": {},
+  "wl-starling-murmuration": {},
+  "wl-antique-fans": {},
+  "wl-cafe-bench-drinks": {},
+  "wl-film-camera-rolls": {},
+  "wl-window-room-records": {},
+  "wl-cat-and-wine": {},
+  "wl-airport-sunset": {},
+  "wl-postcard-rack": {},
+  "wl-sunlit-rug": {},
+  "wl-cooking-with-wine": {},
+  "wl-sunlit-staircase": {},
+  "wl-brownstone-street": {},
+  "wl-heels-on-parquet": {},
+  "wl-vanity-mirror-bags": {},
+  "wl-zebra-coat-chair": {},
+  "wl-ballet-flats-rug": {},
+  "wl-red-flats-red-bag": {},
+  "wl-park-backbend-wine": {},
+  "wl-denim-jacket-subway": {},
+  "wl-pink-mountain-proposal": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "wl-train-window-fjord"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "wl-mount-fuji-lake"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-paris-rooftops-dusk",
+    "wl-wine-bottles-armful",
+    "wl-cards-and-wine",
+    "wl-fire-escape",
+    "wl-sudoku-clementine",
+    "wl-red-shoe-door"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "wl-klimt-mural-corner"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-phone-striped-trousers",
+    "wl-love-locks",
+    "wl-lamplit-art-corner",
+    "wl-white-shorts-steps"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "wl-reading-by-sea"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-bougainvillea-rug-shop"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-rooftop-wine",
+    "wl-dog-on-rug",
+    "wl-arch-cafe-game",
+    "wl-photobooth-feet",
+    "wl-bedside-books-cups",
+    "wl-stained-glass-window"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "wl-misty-temple-view"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-disco-ball",
+    "wl-late-night-hug",
+    "wl-starling-murmuration"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 2,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "wl-antique-fans",
+    "wl-cafe-bench-drinks",
+    "wl-film-camera-rolls"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "wl-window-room-records"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-cat-and-wine",
+    "wl-airport-sunset",
+    "wl-postcard-rack",
+    "wl-sunlit-rug",
+    "wl-cooking-with-wine",
+    "wl-sunlit-staircase"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "wl-brownstone-street"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "wl-heels-on-parquet",
+    "wl-vanity-mirror-bags",
+    "wl-zebra-coat-chair"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "wl-ballet-flats-rug"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-red-flats-red-bag"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-park-backbend-wine"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 736
+  },
+  {
+   "images": [
+    "wl-denim-jacket-subway"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "wl-pink-mountain-proposal"
+   ],
+   "tree": 0,
+   "beats": 4
+  }
+ ]
+}

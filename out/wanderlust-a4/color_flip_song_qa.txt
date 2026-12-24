@@ -1,0 +1,25 @@
+44 photos, 20 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.041 -> PASS
+photos: none cropped, stretched, enlarged, overlapping or repeated; gaps equal -> PASS
+
+slide 1:  0.00s  1 photo(s), 34% of the screen, side margin 74px: wl-train-window-fjord
+slide 2:  0.97s  1 photo(s), 31% of the screen, side margin 74px: wl-mount-fuji-lake
+slide 3:  1.43s  6 photo(s), 44% of the screen, side margin 74px: wl-paris-rooftops-dusk, wl-wine-bottles-armful, wl-cards-and-wine, wl-fire-escape, wl-sudoku-clementine, wl-red-shoe-door
+slide 4:  3.33s  1 photo(s), 56% of the screen, side margin 74px: wl-klimt-mural-corner
+slide 5:  3.80s  4 photo(s), 52% of the screen, side margin 74px: wl-phone-striped-trousers, wl-love-locks, wl-lamplit-art-corner, wl-white-shorts-steps
+slide 6:  5.20s  1 photo(s), 28% of the screen, side margin 74px: wl-reading-by-sea
+slide 7:  5.70s  1 photo(s), 31% of the screen, side margin 74px: wl-bougainvillea-rug-shop
+slide 8:  6.17s  6 photo(s), 44% of the screen, side margin 74px: wl-rooftop-wine, wl-dog-on-rug, wl-arch-cafe-game, wl-photobooth-feet, wl-bedside-books-cups, wl-stained-glass-window
+slide 9:  8.03s  1 photo(s), 34% of the screen, side margin 74px: wl-misty-temple-view
+slide 10:  8.50s  3 photo(s), 52% of the screen, side margin 173px: wl-disco-ball, wl-late-night-hug, wl-starling-murmuration
+slide 11:  9.40s  3 photo(s), 56% of the screen, side margin 74px: wl-antique-fans, wl-cafe-bench-drinks, wl-film-camera-rolls
+slide 12: 10.53s  1 photo(s), 52% of the screen, side margin 74px: wl-window-room-records
+slide 13: 10.90s  6 photo(s), 44% of the screen, side margin 74px: wl-cat-and-wine, wl-airport-sunset, wl-postcard-rack, wl-sunlit-rug, wl-cooking-with-wine, wl-sunlit-staircase
+slide 14: 12.30s  1 photo(s), 39% of the screen, side margin 74px: wl-brownstone-street
+slide 15: 12.80s  3 photo(s), 45% of the screen, side margin 74px: wl-heels-on-parquet, wl-vanity-mirror-bags, wl-zebra-coat-chair
+slide 16: 13.30s  1 photo(s), 32% of the screen, side margin 74px: wl-ballet-flats-rug
+slide 17: 13.53s  1 photo(s), 27% of the screen, side margin 74px: wl-red-flats-red-bag
+slide 18: 13.80s  1 photo(s), 26% of the screen, side margin 172px: wl-park-backbend-wine
+slide 19: 14.03s  1 photo(s), 31% of the screen, side margin 74px: wl-denim-jacket-subway
+slide 20: 14.30s  1 photo(s), 48% of the screen, side margin 74px: wl-pink-mountain-proposal
