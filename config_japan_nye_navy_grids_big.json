@@ -1,0 +1,217 @@
+{
+ "_comment": "Japan NYE board, bigger remake: slim margins, plain deep navy background (Kate asked for something simple). The pink Tokyo photos Kate wants first are still hidden by Pinterest.",
+ "name": "japan-nye",
+ "version": "navy_grids_big_150",
+ "bpm": 150,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "safe": [
+  60,
+  130,
+  960,
+  1660
+ ],
+ "_safe": "Kate: bigger photos and slimmer margins, but not the whole screen: 60 px at the sides, block centred on the screen",
+ "background": "#141A3C",
+ "border": {
+  "px": 3,
+  "color": "#F4EBDD"
+ },
+ "gap_px": 18,
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 12
+ },
+ "images_dir": "images",
+ "images": {
+  "jp-lantern-festival-dance": {},
+  "jp-shibuya-sign-night": {},
+  "jp-shinjuku-neon-street": {},
+  "jp-snowy-shinjuku-street": {},
+  "jp-sake-tasting-flight": {},
+  "jp-hot-pot-grill": {},
+  "jp-fuji-over-konbini": {},
+  "jp-nara-deer-stone-lanterns": {},
+  "jp-tea-ceremony-pour": {},
+  "jp-kyoto-teahouse": {},
+  "jp-lantern-alley": {},
+  "jp-bento-grid": {},
+  "jp-konbini-drinks": {},
+  "jp-omiyage-masks-wall": {},
+  "jp-sushi-platter": {},
+  "jp-ramen-cat-hat": {},
+  "jp-snow-monkeys-onsen": {},
+  "jp-tokyo-stamp-journal": {},
+  "jp-koi-pond": {},
+  "jp-new-year-osechi-spread": {},
+  "jp-rainy-shinjuku-crossing": {},
+  "jp-shinjuku-crossing-night": {},
+  "jp-candied-fruit-stall": {},
+  "jp-kimono-fireworks": {}
+ },
+ "soft_sources": {},
+ "_timeline": "150 BPM, one photo a beat, hard cuts, 32 beats = 12.8 s. The kimonos under fireworks land last and loop to the lantern festival.",
+ "pages": [
+  {
+   "layout": "tree",
+   "images": [
+    "jp-lantern-festival-dance",
+    "jp-shibuya-sign-night",
+    "jp-shinjuku-neon-street"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beat": 0,
+   "beats": 4,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-snowy-shinjuku-street",
+    "jp-sake-tasting-flight",
+    "jp-hot-pot-grill",
+    "jp-fuji-over-konbini"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 4,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-nara-deer-stone-lanterns",
+    "jp-tea-ceremony-pour",
+    "jp-kyoto-teahouse"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    2
+   ],
+   "beat": 9,
+   "beats": 4,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-lantern-alley",
+    "jp-bento-grid",
+    "jp-konbini-drinks",
+    "jp-omiyage-masks-wall"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 13,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-sushi-platter",
+    "jp-ramen-cat-hat",
+    "jp-snow-monkeys-onsen"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beat": 18,
+   "beats": 4,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-tokyo-stamp-journal",
+    "jp-koi-pond",
+    "jp-new-year-osechi-spread",
+    "jp-rainy-shinjuku-crossing"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 22,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-shinjuku-crossing-night",
+    "jp-candied-fruit-stall",
+    "jp-kimono-fireworks"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     1
+    ],
+    2
+   ],
+   "beat": 27,
+   "beats": 5,
+   "build": true
+  }
+ ]
+}

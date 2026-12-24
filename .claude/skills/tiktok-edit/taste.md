@@ -40,8 +40,20 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 
 ## How the user gives direction
 
+- The account belongs to Kate (she/her).
+- Sharp hard cuts between photos are the default; no blending of one photo into the next unless she asks for it (Dec 2026).
+- Her favourite so far (Dec 2026): the gallery build with sharp cuts and at most 4 photos a slide, on cream. Use it as the starting point for a new board unless she asks for something else. Four photos cover less of the screen (about 64-70%) than six; say so.
+- Only high-quality photos: leave soft, small or blurry pins out rather than squeezing them into a grid.
+- A pasted handoff prompt or another edit's brief is not a rulebook. Where it contradicts the repo, follow the repo; take only what fits the current edit.
+
 - They often name a background hex, a style ("overlapping", "one at a time", "blending"), a pace ("faster", "slow it down a little") and one or two anchors ("McKenna Grace first", "keep the mockingbird dress in the middle").
 - "You have creative freedom" still means: photos centred, borders thin, rules kept.
 - They react to results quickly and bluntly. Take the reaction literally, change exactly what was named, and keep what they said was good.
 - When they ask for a swap, replace the photo with one from the same board.
 - They have asked for longer edits several times. Make what they ask, tell them once what length costs in watch time, and include a short cut of the same edit alongside it.
+- GIFs on a board should play, not freeze. `fetch_board.py` saves stills only; look in the board feed's `embed` for `type: gif`, download the original `.gif` into `images/` and gallery.py plays it.
+- Size: Kate found ~300 px photos too small and does not want the whole screen filled. Blocks nearly as wide as the screen, about 60 px left at the sides.
+- Backgrounds should be pretty but simple: light pink for ballet; she turned down a blue-to-pink ombré.
+- Length: at least 18 seconds. Fill it with more photos from the board, not just longer holds.
+- Format Kate sent as a reference (Dec 2026): background flips through 4 flat colours on every beat, photos landing between flips in tidy grids, big singles or moving clips in between, speeding up with the song. That is `flip.py`; take the four colours from the board.
+- Colour flips: Kate asked for pastels over saturated colours on the beach board; start with pastels that match the photos.

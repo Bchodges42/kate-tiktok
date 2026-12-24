@@ -1,0 +1,329 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's idk board (kholthaus8/idk): 3 moving clips play in their boxes. Same format and song as the beach edit.",
+ "name": "idk",
+ "version": "pastel_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#DAD0EC",
+  "#C5E4D8",
+  "#FBE6A6",
+  "#C8DDF1"
+ ],
+ "_colors": "pastels from the board: wisteria lilac, mint, note-paper butter, sky",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "idk-girl-car-window": {},
+  "idk-surfer-clip": {},
+  "idk-puffins": {},
+  "idk-lace-table-chairs": {},
+  "idk-baby-turtles": {},
+  "idk-oak-hill": {},
+  "idk-hugging-big-tree": {},
+  "idk-cat-and-hand": {
+   "crop": [
+    0,
+    0,
+    696,
+    541
+   ],
+   "_crop": "red scan line on the right edge"
+  },
+  "idk-ridge-hiker": {},
+  "idk-freckles-and-lily": {},
+  "idk-love-everywhere": {},
+  "idk-lone-sheep": {},
+  "idk-buddha-and-cat": {},
+  "idk-lighthouse-wave": {},
+  "idk-monk-and-marmots": {},
+  "idk-little-kinder-note": {},
+  "idk-stream-meditation-clip": {},
+  "idk-white-wisteria": {},
+  "idk-buddha-eyes": {},
+  "idk-horses-hugging": {},
+  "idk-sleeping-in-clover": {},
+  "idk-wave-lines": {},
+  "idk-turquoise-wave": {},
+  "idk-windswept-tree": {},
+  "idk-sunlit-valley": {},
+  "idk-whales": {},
+  "idk-river-stones-clip": {},
+  "idk-dolphins-in-wave": {},
+  "idk-lace-on-branch": {},
+  "idk-rainbow-waterfall-backbend": {},
+  "idk-blue-satin-flat": {},
+  "idk-misty-green-ridge": {},
+  "idk-copy-my-soul": {},
+  "idk-mountain-to-go": {},
+  "idk-choose-peace": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "idk-girl-car-window"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "idk-surfer-clip"
+   ],
+   "tree": 0,
+   "beats": 3,
+   "max_w": 860
+  },
+  {
+   "images": [
+    "idk-puffins",
+    "idk-lace-table-chairs",
+    "idk-baby-turtles",
+    "idk-oak-hill",
+    "idk-hugging-big-tree",
+    "idk-cat-and-hand"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "idk-ridge-hiker"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "idk-freckles-and-lily",
+    "idk-love-everywhere",
+    "idk-lone-sheep",
+    "idk-buddha-and-cat"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "idk-lighthouse-wave"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "idk-monk-and-marmots",
+    "idk-little-kinder-note"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 2,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "idk-stream-meditation-clip",
+    "idk-white-wisteria",
+    "idk-buddha-eyes"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 3,
+   "max_w": 680
+  },
+  {
+   "images": [
+    "idk-horses-hugging"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "idk-sleeping-in-clover",
+    "idk-wave-lines",
+    "idk-turquoise-wave",
+    "idk-windswept-tree",
+    "idk-sunlit-valley",
+    "idk-whales"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "idk-river-stones-clip",
+    "idk-dolphins-in-wave",
+    "idk-lace-on-branch"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "idk-rainbow-waterfall-backbend"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "idk-blue-satin-flat"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 916
+  },
+  {
+   "images": [
+    "idk-misty-green-ridge"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "idk-copy-my-soul"
+   ],
+   "tree": 0,
+   "beats": 4
+  },
+  {
+   "images": [
+    "idk-mountain-to-go"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "idk-choose-peace"
+   ],
+   "tree": 0,
+   "beats": 4
+  }
+ ],
+ "clip_scale": 2
+}

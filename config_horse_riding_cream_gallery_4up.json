@@ -1,0 +1,291 @@
+{
+ "_comment": "Gallery-build edit for gallery.py. Horse riding board (kholthaus8/horse-riding-aesthetic). Kate: like the first ballet version (sharp hard cuts), at most 4 photos a slide.",
+ "name": "horse-riding",
+ "version": "cream_gallery_4up_150",
+ "vibe": "horse girl / equestrian: barns, fields, show jumping, tack, soft golden light",
+ "bpm": 150,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "background": "#F3ECDD",
+ "_background": "cream, as in the ballet edit Kate liked; sits well with the board's browns, greens and white horses",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.98,
+  "grain": 2.0,
+  "grain_seed": 7
+ },
+ "images_dir": "images",
+ "min_gap_px": 16,
+ "step_beats": 1,
+ "clear_between": false,
+ "_tempo_comment": "steady 150 BPM, one photo per beat (0.4 s), hard cuts, no blending. Slides 1-4: 4 photos land, the finished slide holds 2 more beats, next slide cuts straight in (6 beats each). Finale: 4 photos, the show jump lands on beat 27 and holds 5 beats. 32 beats = 8 bars = 12.8 s. No song: main MP4 has a kick beat guide; _silent.mp4 for any ~150 BPM (or 75) sound.",
+ "_layout_comment": "at most 4 photos a slide. Photo sets and layouts chosen by a search over all 37 keepers for the biggest photos with 16 px gaps, no same-kind photos touching, and a horse-and-person bond photo on every slide after the first. Four photos can't fill a 9:16 screen as fully as six: 64-67% on the 2x2-style slides, 83% on the wide-stack finale. Shapes alternate: pair over pair, staggered columns, pair over pair, staggered columns, then wide photos stacked bottom to top.",
+ "_order": "hook: girl lying on the grey horse in the field at 0.00 s. Showstopper: the show jump over the fence lands last at the top of the finale; it loops back to the field.",
+ "categories": {
+  "lifestyle": [
+   "hr-girl-lying-on-grey-horse",
+   "hr-grazing-book"
+  ],
+  "portrait": [
+   "hr-white-horse-stable-door",
+   "hr-horse-blanket-misty-lane",
+   "hr-paint-horse-barn",
+   "hr-dappled-palomino-barn",
+   "hr-appaloosa-barn",
+   "hr-bay-stall-door"
+  ],
+  "detail": [
+   "hr-bath-suds"
+  ],
+  "jumping": [
+   "hr-show-jumping-fence"
+  ],
+  "bond": [
+   "hr-kiss-in-stall",
+   "hr-hands-on-chestnut-face",
+   "hr-child-white-horse",
+   "hr-hand-on-palomino"
+  ],
+  "place": [
+   "hr-trail-ride-pov"
+  ],
+  "tack": [
+   "hr-saddle-green-pad",
+   "hr-western-saddle"
+  ],
+  "riding": [
+   "hr-striped-shirt-riding",
+   "hr-gallop-open-field"
+  ],
+  "rider": [
+   "hr-trophy-black-white"
+  ]
+ },
+ "images": {
+  "hr-girl-lying-on-grey-horse": {
+   "kind": "lifestyle"
+  },
+  "hr-grazing-book": {
+   "kind": "lifestyle"
+  },
+  "hr-white-horse-stable-door": {
+   "kind": "portrait"
+  },
+  "hr-horse-blanket-misty-lane": {
+   "kind": "portrait"
+  },
+  "hr-paint-horse-barn": {
+   "kind": "portrait"
+  },
+  "hr-dappled-palomino-barn": {
+   "kind": "portrait"
+  },
+  "hr-appaloosa-barn": {
+   "kind": "portrait"
+  },
+  "hr-bay-stall-door": {
+   "kind": "portrait"
+  },
+  "hr-bath-suds": {
+   "kind": "detail"
+  },
+  "hr-show-jumping-fence": {
+   "kind": "jumping"
+  },
+  "hr-kiss-in-stall": {
+   "kind": "bond"
+  },
+  "hr-hands-on-chestnut-face": {
+   "kind": "bond"
+  },
+  "hr-child-white-horse": {
+   "kind": "bond"
+  },
+  "hr-hand-on-palomino": {
+   "kind": "bond"
+  },
+  "hr-trail-ride-pov": {
+   "kind": "place"
+  },
+  "hr-saddle-green-pad": {
+   "kind": "tack"
+  },
+  "hr-western-saddle": {
+   "kind": "tack"
+  },
+  "hr-striped-shirt-riding": {
+   "kind": "riding"
+  },
+  "hr-gallop-open-field": {
+   "kind": "riding"
+  },
+  "hr-trophy-black-white": {
+   "kind": "rider"
+  }
+ },
+ "groups": [
+  {
+   "name": "pair-over-pair",
+   "images": [
+    "hr-girl-lying-on-grey-horse",
+    "hr-white-horse-stable-door",
+    "hr-bay-stall-door",
+    "hr-saddle-green-pad"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "holds": {
+    "hr-saddle-green-pad": 3
+   }
+  },
+  {
+   "name": "staggered-columns",
+   "images": [
+    "hr-horse-blanket-misty-lane",
+    "hr-child-white-horse",
+    "hr-western-saddle",
+    "hr-striped-shirt-riding"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     2
+    ],
+    [
+     "v",
+     1,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "holds": {
+    "hr-striped-shirt-riding": 3
+   }
+  },
+  {
+   "name": "pair-over-pair",
+   "images": [
+    "hr-grazing-book",
+    "hr-dappled-palomino-barn",
+    "hr-bath-suds",
+    "hr-hands-on-chestnut-face"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "holds": {
+    "hr-hands-on-chestnut-face": 3
+   }
+  },
+  {
+   "name": "staggered-columns",
+   "images": [
+    "hr-appaloosa-barn",
+    "hr-kiss-in-stall",
+    "hr-trail-ride-pov",
+    "hr-trophy-black-white"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     1
+    ],
+    [
+     "v",
+     2,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "holds": {
+    "hr-trophy-black-white": 3
+   }
+  },
+  {
+   "name": "wide-stack-bottom-up",
+   "images": [
+    "hr-paint-horse-barn",
+    "hr-show-jumping-fence",
+    "hr-hand-on-palomino",
+    "hr-gallop-open-field"
+   ],
+   "tree": [
+    "v",
+    1,
+    3,
+    [
+     "h",
+     0,
+     2
+    ]
+   ],
+   "order": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "holds": {
+    "hr-show-jumping-fence": 5
+   }
+  }
+ ],
+ "not_used": {
+  "pin 22 ears on a fairway": "creator watermark",
+  "pins 10, 14, 15, 23, 37, 42, 43": "small, soft sources (under ~500 px)",
+  "pin 02 jump by the house": "564 px, soft at slide size",
+  "pin 46 grey horse at stall": "washed-out colour, soft",
+  "the rest": "with 4 photos a slide these didn't fit a set that kept photos big: blonde-hugging-horse, eye-to-eye-black-horse, kiss-grey-over-gate, face-to-white-horse, kiss-black-horse, braided-mane-flowers, flower-bridle-ears, chestnut-saddled-arena, two-riders-mist, show-jumper-gallop, jump-close-up, sunset-herd-field, horses-fence-sunrise, white-dress-white-horse, rider-lying-on-horse, pond-grazing, breeches-show"
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's autumn board (kholthaus8/autumn), same format and song as the beach edit.",
+ "name": "autumn",
+ "version": "pastel_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#F7CDAE",
+  "#F8EBC8",
+  "#CDD6B4",
+  "#E3C3CB"
+ ],
+ "_colors": "autumn pastels: apricot, cream, sage, dusty mauve",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "aut-yellow-top-rainy-street": {},
+  "aut-white-cat-shoes": {},
+  "aut-pink-sequin-skirt": {},
+  "aut-martini-on-piano": {},
+  "aut-fridge-door-heels": {},
+  "aut-tweed-cap-beer": {},
+  "aut-lace-table-lunch": {},
+  "aut-market-fur-rail": {},
+  "aut-paris-cafe-fur": {},
+  "aut-jazz-club-door": {},
+  "aut-fur-coats-night": {},
+  "aut-fur-coats-kerb": {},
+  "aut-bag-pile": {},
+  "aut-pointed-toe-friends": {},
+  "aut-pink-tights-staircase": {},
+  "aut-boots-on-kerb": {},
+  "aut-wine-bottles-lap": {},
+  "aut-book-sunglasses": {},
+  "aut-three-coats-bench": {},
+  "aut-kerbside-drinks": {},
+  "aut-polka-belt": {},
+  "aut-green-door-blossom": {},
+  "aut-martini-toast": {},
+  "aut-pink-bag-open": {},
+  "aut-martini-sip": {},
+  "aut-skirt-on-rug": {},
+  "aut-messy-vanity": {},
+  "aut-bathtub-of-wine": {},
+  "aut-fur-coat-rack": {},
+  "aut-striped-tights-heels": {},
+  "aut-antique-shop-street": {},
+  "aut-suitcase-shoes-floor": {},
+  "aut-striped-dress-bench": {},
+  "aut-boots-cafe-table": {},
+  "aut-gold-fringe-dress": {},
+  "aut-wine-glasses-sink": {},
+  "aut-street-friends-bottle": {},
+  "aut-headscarves-in-car": {},
+  "aut-kitchen-sill-wine": {},
+  "aut-coffee-fur-friends": {},
+  "aut-white-dress-poster": {},
+  "aut-slingback-row": {},
+  "aut-boots-zebra-sofa": {},
+  "aut-clothes-on-bed": {},
+  "aut-zebra-sleeve-table": {},
+  "aut-courtyard-table-friends": {},
+  "aut-fur-lace-tights-rings": {},
+  "aut-train-gonna-be-ok": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "aut-yellow-top-rainy-street"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "aut-white-cat-shoes"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-pink-sequin-skirt",
+    "aut-martini-on-piano",
+    "aut-fridge-door-heels",
+    "aut-tweed-cap-beer",
+    "aut-lace-table-lunch",
+    "aut-market-fur-rail"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "aut-paris-cafe-fur"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-jazz-club-door",
+    "aut-fur-coats-night",
+    "aut-fur-coats-kerb",
+    "aut-bag-pile"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "aut-pointed-toe-friends"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 748
+  },
+  {
+   "images": [
+    "aut-pink-tights-staircase"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-boots-on-kerb",
+    "aut-wine-bottles-lap",
+    "aut-book-sunglasses",
+    "aut-three-coats-bench",
+    "aut-kerbside-drinks",
+    "aut-polka-belt"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "aut-green-door-blossom"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 748
+  },
+  {
+   "images": [
+    "aut-martini-toast",
+    "aut-pink-bag-open",
+    "aut-martini-sip"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 2,
+   "max_w": 748
+  },
+  {
+   "images": [
+    "aut-skirt-on-rug",
+    "aut-messy-vanity",
+    "aut-bathtub-of-wine"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "aut-fur-coat-rack"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-striped-tights-heels",
+    "aut-antique-shop-street",
+    "aut-suitcase-shoes-floor",
+    "aut-striped-dress-bench",
+    "aut-boots-cafe-table",
+    "aut-gold-fringe-dress"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "aut-wine-glasses-sink",
+    "aut-street-friends-bottle",
+    "aut-headscarves-in-car",
+    "aut-kitchen-sill-wine"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "aut-coffee-fur-friends",
+    "aut-white-dress-poster",
+    "aut-slingback-row"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "aut-boots-zebra-sofa"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-clothes-on-bed",
+    "aut-zebra-sleeve-table"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-courtyard-table-friends"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-fur-lace-tights-rings"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "aut-train-gonna-be-ok"
+   ],
+   "tree": 0,
+   "beats": 4
+  }
+ ],
+ "not_used": {
+  "pin 35": "white border lines at the edges",
+  "pin 40": "small, with a text watermark, and near-twin of the gold fringe dress",
+  "8 of 58 pins": "not shown by Pinterest's public feed"
+ }
+}

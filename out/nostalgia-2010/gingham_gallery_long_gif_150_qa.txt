@@ -1,0 +1,38 @@
+tempo 150.0 BPM, 30 beats-steps, 30 photos, 19.20 s
+beat sync: mean |offset| 0.00 frames, worst 0.00 -> PASS
+stillness: max held-frame diff 0.028 -> PASS (outside the playing GIF: n10-strawberry-shortcake-picking)
+layout: no photo overlaps or comes within 16px of another, none cropped, none repeated
+spacing: exactly 16px between every pair of neighbouring photos -> PASS
+variety: no two photos of the same kind next to each other -> PASS
+screen filled per group: 73%, 62%, 63%, 66%, 42%, 63%, 52%, 69%
+
+ 1.   0.00s  g1-pair-over-wides n10-strawberry-shortcake-picking
+ 2.   0.40s  g1-pair-over-wides n10-guinness-world-records
+ 3.   0.80s  g1-pair-over-wides n10-zhu-zhu-pets
+ 4.   1.20s  g1-pair-over-wides n10-disney-dvd-logo
+ 5.   4.00s  g2-wide-over-hero n10-disney-channel-holidays
+ 6.   4.40s  g2-wide-over-hero n10-tween-tee-display
+ 7.   4.80s  g2-wide-over-hero n10-ipod-touch-games
+ 8.   5.20s  g2-wide-over-hero n10-dork-diaries-stack
+ 9.   6.00s  g3-hero-over-pair n10-strawberry-shortcake-dvd-stack
+10.   6.40s  g3-hero-over-pair n10-nintendo-ds-games
+11.   6.80s  g3-hero-over-pair n10-flarp-noise-putty
+12.   8.00s  g4-sandwich-bottom-up n10-toys-r-us
+13.   8.40s  g4-sandwich-bottom-up n10-gogurt-tubes
+14.   8.80s  g4-sandwich-bottom-up n10-blues-clues-living-room
+15.   9.20s  g4-sandwich-bottom-up n10-barbie-jeep
+16.  10.00s  g5-pair-over-pair n10-spongebob-popsicle
+17.  10.40s  g5-pair-over-pair n10-toy-capsule-balls
+18.  10.80s  g5-pair-over-pair n10-snackeez-cups
+19.  11.20s  g5-pair-over-pair n10-water-balloons
+20.  12.40s  g6-wides-over-pair n10-twinkle-toes-sneakers
+21.  12.80s  g6-wides-over-pair n10-danimals-smoothie
+22.  13.20s  g6-wides-over-pair n10-easy-bake-oven
+23.  13.60s  g6-wides-over-pair n10-hair-clips
+24.  14.40s  g7-pair-over-wide n10-target-icee-popcorn
+25.  14.80s  g7-pair-over-wide n10-polly-pocket-mermaid
+26.  15.20s  g7-pair-over-wide n10-club-penguin-puffles
+27.  16.40s  g8-hero-finale n10-chuck-e-cheese-cup
+28.  16.80s  g8-hero-finale n10-burger-stack-game
+29.  17.20s  g8-hero-finale n10-hug-juice-ice
+30.  17.60s  g8-hero-finale n10-strawberry-shortcake-dvd

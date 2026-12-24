@@ -1,0 +1,387 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's a5 board (kholthaus8/a5), same format and song as the beach edit.",
+ "name": "a5",
+ "version": "pastel_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#F6CDD3",
+  "#CBDDBE",
+  "#DCCEEB",
+  "#FAE8B4"
+ ],
+ "_colors": "pastels from the board: peony blush, sage, lilac, candlelight butter",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "a5-roses-in-green-window": {},
+  "a5-cat-orchid-window": {},
+  "a5-agapanthus-bouquet": {},
+  "a5-carved-wardrobe": {},
+  "a5-pink-silk-street": {},
+  "a5-brass-door-handle": {},
+  "a5-bird-prints-bed": {},
+  "a5-crochet-dress": {},
+  "a5-black-cat-pink-sofa": {},
+  "a5-striped-suede-boots": {},
+  "a5-peony-tea-tray": {},
+  "a5-armful-of-bottles": {},
+  "a5-pink-ruffle-blouse": {},
+  "a5-cosy-veranda": {},
+  "a5-gold-flats-blue-rug": {},
+  "a5-lace-tablecloth-journal": {},
+  "a5-plant-window-seat": {},
+  "a5-bags-on-door": {},
+  "a5-magazine-table": {},
+  "a5-green-wall-desk": {},
+  "a5-swan-gallery-wall": {},
+  "a5-green-range-kitchen": {},
+  "a5-heather-hills": {},
+  "a5-black-cat-jeans": {},
+  "a5-lace-skirt": {},
+  "a5-bouquet-bag-picnic-table": {},
+  "a5-wine-green-jumper": {},
+  "a5-pink-lamp": {},
+  "a5-olive-belt": {},
+  "a5-lilac-peony-vase": {},
+  "a5-painted-screen-boots": {},
+  "a5-olive-chiffon-top": {},
+  "a5-candles-in-bottles": {},
+  "a5-stained-glass-sunlight": {},
+  "a5-plum-fur-coats": {},
+  "a5-green-mules": {},
+  "a5-weeping-cherry": {},
+  "a5-ramen-steam": {},
+  "a5-kitchen-bouquet": {},
+  "a5-dog-coloured-glass-doors": {},
+  "a5-crochet-hangers": {},
+  "a5-buckle-heels": {},
+  "a5-studded-green-boot": {},
+  "a5-lilies-window-candle": {},
+  "a5-wine-lace-top": {},
+  "a5-stained-glass-front-door": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "a5-roses-in-green-window"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "a5-cat-orchid-window"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a5-agapanthus-bouquet",
+    "a5-carved-wardrobe",
+    "a5-pink-silk-street",
+    "a5-brass-door-handle",
+    "a5-bird-prints-bed",
+    "a5-crochet-dress"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "a5-black-cat-pink-sofa"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a5-striped-suede-boots",
+    "a5-peony-tea-tray",
+    "a5-stained-glass-sunlight",
+    "a5-armful-of-bottles"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "a5-cosy-veranda"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a5-gold-flats-blue-rug"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a5-lace-tablecloth-journal",
+    "a5-plant-window-seat",
+    "a5-bags-on-door",
+    "a5-magazine-table",
+    "a5-green-wall-desk",
+    "a5-swan-gallery-wall"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "a5-green-range-kitchen"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a5-black-cat-jeans",
+    "a5-heather-hills",
+    "a5-lace-skirt"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 2,
+   "max_w": 758
+  },
+  {
+   "images": [
+    "a5-bouquet-bag-picnic-table",
+    "a5-wine-green-jumper",
+    "a5-pink-lamp"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "a5-olive-belt"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "a5-olive-chiffon-top",
+    "a5-lilac-peony-vase",
+    "a5-candles-in-bottles",
+    "a5-plum-fur-coats",
+    "a5-pink-ruffle-blouse",
+    "a5-painted-screen-boots"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "a5-green-mules",
+    "a5-weeping-cherry",
+    "a5-ramen-steam",
+    "a5-kitchen-bouquet"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "a5-dog-coloured-glass-doors",
+    "a5-crochet-hangers",
+    "a5-buckle-heels"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "a5-studded-green-boot",
+    "a5-lilies-window-candle",
+    "a5-wine-lace-top"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "a5-stained-glass-front-door"
+   ],
+   "tree": 0,
+   "beats": 4
+  }
+ ],
+ "not_used": {
+  "pin 13": "320 px, too soft",
+  "pin 20": "phone screenshot frame",
+  "pin 6": "app icon on the photo",
+  "pin 24": "very tall, didn't fit a grid",
+  "11 of 61 pins": "not shown by Pinterest's public feed"
+ }
+}

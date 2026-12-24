@@ -1,0 +1,42 @@
+20 cuts, 21 photos, 120 BPM, 14.00 s, 1080x1920 @ 30 fps
+beat sync: worst cut 0.00 frames off its beat -> PASS
+hard cuts only: max change between held frames 0.019 -> PASS
+photos per page: 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 4, 2, 1 -> PASS (never more than 4)
+every page centred in the safe area (within 1 px), rows/columns equal, gaps equal, no crop, no stretch, no upscale, no repeats -> PASS
+soft sources kept small enough to look sharp -> PASS
+
+page 1 (single, 1 photo) beats 0-2: centre offset (+0, +0) px, largest shown at 69% of its own pixels, 41% of the screen
+page 2 (single, 1 photo) beats 2-3: centre offset (+0, -0) px, largest shown at 46% of its own pixels, 44% of the screen
+page 3 (single, 1 photo) beats 3-4: centre offset (+0, -0) px, largest shown at 60% of its own pixels, 23% of the screen
+page 4 (single, 1 photo) beats 4-5: centre offset (+0, +0) px, largest shown at 87% of its own pixels, 33% of the screen
+page 5 (single, 1 photo) beats 5-6: centre offset (+0, +0) px, largest shown at 65% of its own pixels, 39% of the screen
+page 6 (single, 1 photo) beats 6-7: centre offset (+0, +0) px, largest shown at 51% of its own pixels, 22% of the screen
+page 7 (single, 1 photo) beats 7-8: centre offset (+0, +0) px, largest shown at 100% of its own pixels, 42% of the screen
+page 8 (single, 1 photo) beats 8-9: centre offset (+0, -0) px, largest shown at 52% of its own pixels, 17% of the screen
+page 9 (single, 1 photo) beats 9-10: centre offset (+0, +0) px, largest shown at 100% of its own pixels, 26% of the screen
+page 10 (halves, 2 photos) beats 10-12: centre offset (+0, +0) px, largest shown at 72% of its own pixels, 34% of the screen
+page 11 (rows3, 3 photos) beats 12-15: centre offset (-0, +0) px, largest shown at 82% of its own pixels, 36% of the screen
+page 12 (grid4, 4 photos) beats 15-20: centre offset (+0, +0) px, largest shown at 55% of its own pixels, 42% of the screen
+page 13 (halves, 2 photos) beats 20-24: centre offset (+0, +0) px, largest shown at 77% of its own pixels, 52% of the screen
+page 14 (single, 1 photo) beats 24-28: centre offset (-0, -0) px, largest shown at 100% of its own pixels, 39% of the screen
+
+ 1.   0.00s  page 1  bl-opera-garnier-corps
+ 2.   1.00s  page 2  bl-satin-ribbons-pointe
+ 3.   1.50s  page 3  bl-swans-backstage
+ 4.   2.00s  page 4  bl-pink-tutu-sequins
+ 5.   2.50s  page 5  bl-shadow-dancer-window
+ 6.   3.00s  page 6  bl-pink-tights-pointe-feet
+ 7.   3.50s  page 7  bl-ballet-antique-shop
+ 8.   4.00s  page 8  bl-tutus-hands-on-hips
+ 9.   4.50s  page 9  bl-three-ballerinas-window
+10.   5.00s  page 10  bl-pink-corset-laces
+11.   5.50s  page 10  bl-pink-corset-laces, bl-bouquet-on-door
+12.   6.00s  page 11  bl-barre-window-light
+13.   6.50s  page 11  bl-barre-window-light, bl-pointe-shoes-sewing-kit
+14.   7.00s  page 11  bl-barre-window-light, bl-pointe-shoes-sewing-kit, bl-romantic-tutus-barre
+15.   7.50s  page 12  bl-pointe-shoe-bag
+16.   8.00s  page 12  bl-pointe-shoe-bag, bl-lace-tutu-layers
+17.   8.50s  page 12  bl-pointe-shoe-bag, bl-lace-tutu-layers, bl-pink-gold-bodice
+18.   9.00s  page 12  bl-pointe-shoe-bag, bl-lace-tutu-layers, bl-pink-gold-bodice, bl-pointe-shoes-pile
+19.  10.00s  page 13  bl-tutu-girl-bathroom, bl-attitude-sunlit-studio
+20.  12.00s  page 14  bl-dressing-room-moodboard

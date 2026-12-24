@@ -1,0 +1,23 @@
+42 photos, 18 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.130 -> PASS
+photos: none cropped, stretched, enlarged, overlapping or repeated; gaps equal -> PASS
+
+slide 1:  0.00s  1 photo(s), 31% of the screen, side margin 74px: bch-double-rainbow-sea
+slide 2:  0.97s  1 photo(s), 31% of the screen, side margin 74px: bch-porthole-island
+slide 3:  1.43s  6 photo(s), 44% of the screen, side margin 74px: bch-fruit-in-mosaic-sink, bch-yellow-house-by-sea, bch-swimmers-dark-sea, bch-bed-by-leaded-windows, bch-cassia-blossoms, bch-book-staircase
+slide 4:  3.33s  1 photo(s), 51% of the screen, side margin 74px: bch-courtyard-tree-sky
+slide 5:  3.80s  4 photo(s), 50% of the screen, side margin 74px: bch-fridge-postcards, bch-silk-covered-skylight, bch-flowers-in-drain, bch-green-tile-shelves
+slide 6:  5.20s  1 photo(s), 31% of the screen, side margin 74px: bch-rock-pool-red-sandals
+slide 7:  5.70s  1 photo(s), 32% of the screen, side margin 74px: bch-mural-library-room
+slide 8:  6.17s  6 photo(s), 44% of the screen, side margin 74px: bch-yellow-house-dahlias, bch-misty-hall-lamp, bch-sun-glitter-sea, bch-picture-wall, bch-green-window-living-room, bch-lace-curtain-sea-view
+slide 9:  8.03s  1 photo(s), 27% of the screen, side margin 74px: bch-yellow-kitchen-window
+slide 10:  8.50s  3 photo(s), 50% of the screen, side margin 180px: bch-raspberry-bowl, bch-porch-rocking-chair-sea, bch-ping-pong-dining-table
+slide 11:  9.40s  3 photo(s), 57% of the screen, side margin 74px: bch-fabric-tent, bch-fridge-book-shelf, bch-piano-skylight
+slide 12: 10.53s  1 photo(s), 26% of the screen, side margin 165px: bch-pink-thatched-cottage
+slide 13: 10.90s  4 photo(s), 33% of the screen, side margin 74px: bch-garden-painter, bch-teal-iron-balcony, bch-feet-in-the-sea, bch-copper-bath-garden-doors
+slide 14: 12.03s  1 photo(s), 19% of the screen, side margin 173px: bch-coloured-glass-panes
+slide 15: 12.30s  1 photo(s), 28% of the screen, side margin 74px: bch-green-check-kitchen
+slide 16: 12.80s  3 photo(s), 33% of the screen, side margin 173px: bch-gilt-mirror-bathroom, bch-two-mugs-bench, bch-two-wine-bottles
+slide 17: 13.53s  3 photo(s), 25% of the screen, side margin 100px: bch-arched-green-window, bch-silver-fish-shoal, bch-cats-on-beach
+slide 18: 14.30s  1 photo(s), 31% of the screen, side margin 74px: bch-cabin-pink-sunset

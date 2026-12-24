@@ -1,0 +1,297 @@
+{
+ "_comment": "Gallery-build edit for gallery.py, the opposite of cream_gallery_150: Kate asked for the other transition styles and at most 4 photos a slide.",
+ "name": "ballet",
+ "version": "cream_transitions_120",
+ "vibe": "ballet aesthetic: blush pinks, cream tulle, pointe shoes, studios and stages",
+ "bpm": 120,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "background": "#F3ECDD",
+ "_background": "cream, the house default; matches the board's tulle and satin",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 6,
+  "saturation": 0.98,
+  "grain": 2.0,
+  "grain_seed": 7
+ },
+ "images_dir": "images",
+ "min_gap_px": 16,
+ "step_beats": 1,
+ "clear_between": false,
+ "_tempo_comment": "steady 120 BPM, one photo per beat (0.5 s), slower than 150 so blends don't strobe. Beats: slide 1 lands 0-3, grid 5-8, swaps 10-13, clear 15, wide stack 16-18, finale 21-24 with the pink tutus on beat 24 (bar 7 downbeat), hold to 28 = 7 bars = 14.0 s. No song: main MP4 has a kick beat guide; _silent.mp4 for any ~120 BPM (or 60) TikTok sound.",
+ "_layout_comment": "at most 4 photos a slide. Photo sets and layouts picked by a search for the biggest photos: two staggered columns (71%), a 2x2 of matching 3:4 and 4:5 shapes so the swaps fit exactly (66%), three wide photos stacked (67%), two wide over a pair (91%). Four photos can't fill a 9:16 screen as fully as six.",
+ "_order": "hook: the shadow dancer at 0.00 s, then the Opera Garnier corps. Finale: the pink tutus from above lands last on the bar line and leads back to the shadow dancer for the loop.",
+ "categories": {
+  "dancer": [
+   "bl-arabesque-barre-corner",
+   "bl-attitude-sunlit-studio",
+   "bl-pas-de-deux-studio",
+   "bl-arabesque-white-studio",
+   "bl-shadow-dancer-window",
+   "bl-white-leotard-barre"
+  ],
+  "corps": [
+   "bl-opera-garnier-corps",
+   "bl-three-ballerinas-window",
+   "bl-swans-backstage",
+   "bl-tutus-hands-on-hips",
+   "bl-pink-tutus-overhead",
+   "bl-tutus-hands-on-hips"
+  ],
+  "shoes": [
+   "bl-pointe-shoes-pile",
+   "bl-pointe-shoes-sewing-kit",
+   "bl-satin-ribbons-pointe",
+   "bl-pointe-shoe-bag"
+  ],
+  "legs": [
+   "bl-legwarmers-tights",
+   "bl-pointe-circle",
+   "bl-pink-tights-pointe-feet"
+  ],
+  "costume": [
+   "bl-pink-tutu-sequins",
+   "bl-pink-corset-laces",
+   "bl-pink-gold-bodice",
+   "bl-lace-tutu-layers"
+  ],
+  "place": [
+   "bl-bouquet-on-door",
+   "bl-dressing-room-moodboard",
+   "bl-ballet-antique-shop",
+   "bl-tutu-girl-bathroom"
+  ]
+ },
+ "images": {
+  "bl-arabesque-barre-corner": {
+   "kind": "dancer"
+  },
+  "bl-arabesque-white-studio": {
+   "kind": "dancer"
+  },
+  "bl-shadow-dancer-window": {
+   "kind": "dancer"
+  },
+  "bl-opera-garnier-corps": {
+   "kind": "corps"
+  },
+  "bl-swans-backstage": {
+   "kind": "corps"
+  },
+  "bl-tutus-hands-on-hips": {
+   "kind": "corps"
+  },
+  "bl-pink-tutus-overhead": {
+   "kind": "corps"
+  },
+  "bl-pointe-shoes-pile": {
+   "kind": "shoes"
+  },
+  "bl-pointe-shoes-sewing-kit": {
+   "kind": "shoes"
+  },
+  "bl-satin-ribbons-pointe": {
+   "kind": "shoes"
+  },
+  "bl-pointe-shoe-bag": {
+   "kind": "shoes"
+  },
+  "bl-legwarmers-tights": {
+   "kind": "legs"
+  },
+  "bl-pointe-circle": {
+   "kind": "legs"
+  },
+  "bl-pink-tights-pointe-feet": {
+   "kind": "legs"
+  },
+  "bl-pink-corset-laces": {
+   "kind": "costume"
+  },
+  "bl-pink-gold-bodice": {
+   "kind": "costume"
+  },
+  "bl-lace-tutu-layers": {
+   "kind": "costume"
+  },
+  "bl-bouquet-on-door": {
+   "kind": "place"
+  },
+  "bl-ballet-antique-shop": {
+   "kind": "place"
+  }
+ },
+ "groups": [
+  {
+   "name": "columns",
+   "images": [
+    "bl-shadow-dancer-window",
+    "bl-opera-garnier-corps",
+    "bl-pointe-shoe-bag",
+    "bl-ballet-antique-shop"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     2
+    ],
+    [
+     "v",
+     1,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "arrive": {
+    "type": "fade",
+    "frames": 8
+   },
+   "holds": {
+    "bl-ballet-antique-shop": 2
+   }
+  },
+  {
+   "name": "grid",
+   "images": [
+    "bl-pink-corset-laces",
+    "bl-pointe-shoes-pile",
+    "bl-legwarmers-tights",
+    "bl-arabesque-white-studio"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "enter": {
+    "type": "dissolve",
+    "frames": 12
+   },
+   "holds": {
+    "bl-arabesque-white-studio": 2
+   }
+  },
+  {
+   "name": "grid-swap",
+   "images": [
+    "bl-arabesque-barre-corner",
+    "bl-satin-ribbons-pointe",
+    "bl-pink-gold-bodice",
+    "bl-bouquet-on-door"
+   ],
+   "swap_of": 1,
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "arrive": {
+    "type": "fade",
+    "frames": 8
+   },
+   "holds": {
+    "bl-bouquet-on-door": 2
+   },
+   "clear_after": {
+    "frames": 10,
+    "beats": 1
+   }
+  },
+  {
+   "name": "wide-stack",
+   "images": [
+    "bl-swans-backstage",
+    "bl-pointe-shoes-sewing-kit",
+    "bl-pointe-circle"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "order": [
+    0,
+    1,
+    2
+   ],
+   "holds": {
+    "bl-pointe-circle": 3
+   }
+  },
+  {
+   "name": "stack-over-pair",
+   "images": [
+    "bl-pink-tutus-overhead",
+    "bl-tutus-hands-on-hips",
+    "bl-pink-tights-pointe-feet",
+    "bl-lace-tutu-layers"
+   ],
+   "tree": [
+    "v",
+    1,
+    2,
+    [
+     "h",
+     0,
+     3
+    ]
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "enter": {
+    "type": "dissolve",
+    "frames": 12
+   },
+   "arrive": {
+    "type": "fade",
+    "frames": 8
+   },
+   "holds": {
+    "bl-pink-tutus-overhead": 4
+   }
+  }
+ ],
+ "not_used": {
+  "pin 00 leg warmers": "a collage of several photos",
+  "pin 02 studio dancer": "signature mark on the floor",
+  "pin 09 tutus on rack": "garancedore.com watermark",
+  "pin 16 bow with bouquet": "photographer's signature across the stage",
+  "pins 15, 18, 25, 26, 30, 33": "small, soft sources (under ~500 px)",
+  "pin 21 rehearsal blur": "motion-blurred; kept to the sharpest photos",
+  "pins 10, 13": "shortest side ~530 px, soft at slide size",
+  "pin 06 dance pants": "busy flat lay; 24 photos fill the four slides",
+  "this version": "three-ballerinas-window, pas-de-deux, attitude-sunlit-studio, pink-tutu-sequins, dressing-room, tutu-girl-bathroom and white-leotard-barre sit out so 19 photos fit 14 s"
+ },
+ "_transitions": "no two slide changes use the same move: slide 1 photos fade in place (8 frames, 0.27 s); whole-screen cross-dissolve (12 frames) into the grid, whose photos then hard-cut in; each grid photo swaps in place for a same-shape photo (8-frame fade); the finished grid fades out to cream (10 frames) for one beat; the wide stack hard-cuts in; a cross-dissolve into the finale, whose photos fade in. Every blend finishes on its beat."
+}

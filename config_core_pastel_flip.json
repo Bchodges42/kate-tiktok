@@ -1,0 +1,402 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's core board (kholthaus8/core): 10 moving clips play in their boxes. Same format and song as the beach edit.",
+ "name": "core",
+ "version": "pastel_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#C9DBE8",
+  "#F7ECCF",
+  "#F3D2CB",
+  "#D3DFC3"
+ ],
+ "_colors": "soft pastels from the board: misty sky, cream, pink-cloud blush, meadow sage",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "core-field-hug-clip": {},
+  "core-roses-in-bottles": {},
+  "core-seaside-wind-chimes": {},
+  "core-coffee-journal": {},
+  "core-pink-bird-cloud": {},
+  "core-clear-water-ripples": {},
+  "core-smoke-swirls": {},
+  "core-running-horses-clip": {},
+  "core-tree-road-drive-clip": {},
+  "core-turntable": {},
+  "core-watercolour-clip": {},
+  "core-sleeping-cream-cat": {},
+  "core-marble-wings": {},
+  "core-sunlit-curtains": {},
+  "core-cherry-blossom-village": {},
+  "core-tree-chair-by-water": {},
+  "core-milk-in-tea": {},
+  "core-subway-doors-clip": {},
+  "core-figs-on-linen": {},
+  "core-staircase-sunbeam": {},
+  "core-hammock-clip": {},
+  "core-piano-tea-book": {},
+  "core-waterfall-clip": {},
+  "core-painted-doors": {},
+  "core-ruffle-pillows": {},
+  "core-starling-cloud": {},
+  "core-wooden-steps": {},
+  "core-cats-lace-curtain": {},
+  "core-worn-parquet": {},
+  "core-striped-linen": {},
+  "core-museum-girl": {},
+  "core-marble-hands": {},
+  "core-eiffel-train-clip": {},
+  "core-drawn-flowers-clip": {},
+  "core-two-horses": {},
+  "core-blossom-courtyard": {},
+  "core-feet-in-water-bw": {
+   "crop": [
+    18,
+    17,
+    715,
+    524
+   ],
+   "_crop": "white print border"
+  },
+  "core-pouring-tea": {},
+  "core-chalk-horses": {},
+  "core-white-dining-room": {},
+  "core-green-mountain": {},
+  "core-pears-in-paper": {},
+  "core-five-swifts": {
+   "crop": [
+    10,
+    10,
+    1030,
+    615
+   ],
+   "_crop": "tan border line"
+  },
+  "core-white-staircase": {},
+  "core-waves-birds-clip": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "core-field-hug-clip"
+   ],
+   "tree": 0,
+   "beats": 3
+  },
+  {
+   "images": [
+    "core-roses-in-bottles",
+    "core-seaside-wind-chimes",
+    "core-coffee-journal",
+    "core-pink-bird-cloud",
+    "core-clear-water-ripples",
+    "core-smoke-swirls"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "core-running-horses-clip"
+   ],
+   "tree": 0,
+   "beats": 2,
+   "max_w": 800
+  },
+  {
+   "images": [
+    "core-tree-road-drive-clip",
+    "core-turntable",
+    "core-watercolour-clip"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 3,
+   "max_w": 720
+  },
+  {
+   "images": [
+    "core-sleeping-cream-cat",
+    "core-marble-wings"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 1,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "core-sunlit-curtains",
+    "core-cherry-blossom-village",
+    "core-tree-chair-by-water",
+    "core-milk-in-tea"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "core-subway-doors-clip"
+   ],
+   "tree": 0,
+   "beats": 2,
+   "max_w": 868
+  },
+  {
+   "images": [
+    "core-figs-on-linen",
+    "core-staircase-sunbeam"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 1,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "core-hammock-clip",
+    "core-piano-tea-book",
+    "core-waterfall-clip"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 3,
+   "max_w": 720
+  },
+  {
+   "images": [
+    "core-painted-doors",
+    "core-ruffle-pillows"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 1,
+   "max_w": 748
+  },
+  {
+   "images": [
+    "core-marble-hands",
+    "core-eiffel-train-clip",
+    "core-drawn-flowers-clip"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "core-starling-cloud",
+    "core-wooden-steps",
+    "core-cats-lace-curtain",
+    "core-worn-parquet",
+    "core-striped-linen",
+    "core-museum-girl"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "core-two-horses",
+    "core-blossom-courtyard",
+    "core-feet-in-water-bw",
+    "core-pouring-tea",
+    "core-chalk-horses",
+    "core-white-dining-room"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "core-green-mountain",
+    "core-pears-in-paper"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 1,
+   "max_w": 718
+  },
+  {
+   "images": [
+    "core-five-swifts",
+    "core-white-staircase"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 1,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "core-waves-birds-clip"
+   ],
+   "tree": 0,
+   "beats": 4,
+   "max_w": 868
+  }
+ ],
+ "not_used": {
+  "pin 5 quote": "typo in the text (initmacy)",
+  "pin 12 empty room": "website watermark",
+  "pins 18, 43": "under 450 px, too soft",
+  "pin 25": "small and dark, no slot",
+  "6 of 56 pins": "not shown by Pinterest's public feed"
+ },
+ "clip_scale": 2
+}

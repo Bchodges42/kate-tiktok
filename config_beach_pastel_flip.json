@@ -1,0 +1,369 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's beach board (kholthaus8/beach), same format and song as the a4 board edit.",
+ "name": "beach",
+ "version": "pastel_flip_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_reference_song.m4a",
+ "colors": [
+  "#BCDFEE",
+  "#FBE7A3",
+  "#F8CBC6",
+  "#C2E3CE"
+ ],
+ "_colors": "pastels Kate asked for: sky blue, butter yellow, shell pink, seafoam",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  376,
+  384,
+  391,
+  399,
+  406,
+  414,
+  421,
+  429,
+  436,
+  444,
+  451
+ ],
+ "end_frame": 459,
+ "_timing": "beat_frames measured from the reference video: about 0.47 s a beat, 0.38 s from 9.4 s, 0.25 s from 12.0 s, as the song swells",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "bch-double-rainbow-sea": {},
+  "bch-porthole-island": {},
+  "bch-fruit-in-mosaic-sink": {},
+  "bch-yellow-house-by-sea": {},
+  "bch-swimmers-dark-sea": {},
+  "bch-bed-by-leaded-windows": {},
+  "bch-cassia-blossoms": {},
+  "bch-book-staircase": {},
+  "bch-courtyard-tree-sky": {},
+  "bch-fridge-postcards": {},
+  "bch-silk-covered-skylight": {},
+  "bch-flowers-in-drain": {},
+  "bch-green-tile-shelves": {},
+  "bch-rock-pool-red-sandals": {},
+  "bch-mural-library-room": {},
+  "bch-yellow-house-dahlias": {},
+  "bch-misty-hall-lamp": {},
+  "bch-sun-glitter-sea": {},
+  "bch-picture-wall": {},
+  "bch-green-window-living-room": {},
+  "bch-lace-curtain-sea-view": {},
+  "bch-yellow-kitchen-window": {},
+  "bch-raspberry-bowl": {},
+  "bch-porch-rocking-chair-sea": {},
+  "bch-ping-pong-dining-table": {},
+  "bch-fabric-tent": {},
+  "bch-fridge-book-shelf": {},
+  "bch-piano-skylight": {},
+  "bch-pink-thatched-cottage": {},
+  "bch-garden-painter": {},
+  "bch-teal-iron-balcony": {},
+  "bch-feet-in-the-sea": {},
+  "bch-copper-bath-garden-doors": {},
+  "bch-coloured-glass-panes": {},
+  "bch-green-check-kitchen": {},
+  "bch-gilt-mirror-bathroom": {},
+  "bch-two-mugs-bench": {},
+  "bch-two-wine-bottles": {},
+  "bch-arched-green-window": {},
+  "bch-silver-fish-shoal": {},
+  "bch-cats-on-beach": {},
+  "bch-cabin-pink-sunset": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "bch-double-rainbow-sea"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "bch-porthole-island"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "bch-fruit-in-mosaic-sink",
+    "bch-yellow-house-by-sea",
+    "bch-swimmers-dark-sea",
+    "bch-bed-by-leaded-windows",
+    "bch-cassia-blossoms",
+    "bch-book-staircase"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "bch-courtyard-tree-sky"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "bch-fridge-postcards",
+    "bch-silk-covered-skylight",
+    "bch-flowers-in-drain",
+    "bch-green-tile-shelves"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "bch-rock-pool-red-sandals"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "bch-mural-library-room"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "bch-yellow-house-dahlias",
+    "bch-misty-hall-lamp",
+    "bch-sun-glitter-sea",
+    "bch-picture-wall",
+    "bch-green-window-living-room",
+    "bch-lace-curtain-sea-view"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "bch-yellow-kitchen-window"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "bch-raspberry-bowl",
+    "bch-porch-rocking-chair-sea",
+    "bch-ping-pong-dining-table"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 2,
+   "max_w": 720
+  },
+  {
+   "images": [
+    "bch-fabric-tent",
+    "bch-fridge-book-shelf",
+    "bch-piano-skylight"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "bch-pink-thatched-cottage"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 750
+  },
+  {
+   "images": [
+    "bch-garden-painter",
+    "bch-teal-iron-balcony",
+    "bch-feet-in-the-sea",
+    "bch-copper-bath-garden-doors"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "bch-coloured-glass-panes"
+   ],
+   "tree": 0,
+   "beats": 1,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "bch-green-check-kitchen"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "bch-gilt-mirror-bathroom",
+    "bch-two-mugs-bench",
+    "bch-two-wine-bottles"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beats": 3,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "bch-arched-green-window",
+    "bch-silver-fish-shoal",
+    "bch-cats-on-beach"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 3,
+   "max_w": 880
+  },
+  {
+   "images": [
+    "bch-cabin-pink-sunset"
+   ],
+   "tree": 0,
+   "beats": 4
+  }
+ ],
+ "not_used": {
+  "pin 15 studio": "Airbnb watermark",
+  "pin 24 glass bathroom": "400 px, too soft"
+ }
+}

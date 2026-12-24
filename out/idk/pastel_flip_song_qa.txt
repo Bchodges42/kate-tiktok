@@ -1,0 +1,26 @@
+35 photos, 17 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.199 -> PASS
+photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS
+clips: 3 playing in the finished video -> PASS
+  idk-surfer-clip: on screen 1.33s, peak movement 6.5
+  idk-stream-meditation-clip: on screen 1.27s, peak movement 2.9
+  idk-river-stones-clip: on screen 1.00s, peak movement 21.8
+
+slide 1:  0.00s  1 photo(s), 35% of the screen, side margin 74px: idk-girl-car-window
+slide 2:  0.97s  1 photo(s), 20% of the screen, side margin 110px: idk-surfer-clip
+slide 3:  2.40s  6 photo(s), 44% of the screen, side margin 74px: idk-puffins, idk-lace-table-chairs, idk-baby-turtles, idk-oak-hill, idk-hugging-big-tree, idk-cat-and-hand
+slide 4:  4.27s  1 photo(s), 74% of the screen, side margin 74px: idk-ridge-hiker
+slide 5:  4.73s  4 photo(s), 39% of the screen, side margin 74px: idk-freckles-and-lily, idk-love-everywhere, idk-lone-sheep, idk-buddha-and-cat
+slide 6:  6.17s  1 photo(s), 28% of the screen, side margin 74px: idk-lighthouse-wave
+slide 7:  6.63s  2 photo(s), 45% of the screen, side margin 173px: idk-monk-and-marmots, idk-little-kinder-note
+slide 8:  7.57s  3 photo(s), 38% of the screen, side margin 200px: idk-stream-meditation-clip, idk-white-wisteria, idk-buddha-eyes
+slide 9:  8.97s  1 photo(s), 27% of the screen, side margin 74px: idk-horses-hugging
+slide 10:  9.40s  6 photo(s), 39% of the screen, side margin 74px: idk-sleeping-in-clover, idk-wave-lines, idk-turquoise-wave, idk-windswept-tree, idk-sunlit-valley, idk-whales
+slide 11: 10.90s  3 photo(s), 25% of the screen, side margin 74px: idk-river-stones-clip, idk-dolphins-in-wave, idk-lace-on-branch
+slide 12: 12.03s  1 photo(s), 31% of the screen, side margin 74px: idk-rainbow-waterfall-backbend
+slide 13: 12.30s  1 photo(s), 32% of the screen, side margin 82px: idk-blue-satin-flat
+slide 14: 12.53s  1 photo(s), 28% of the screen, side margin 74px: idk-misty-green-ridge
+slide 15: 12.80s  1 photo(s), 40% of the screen, side margin 74px: idk-copy-my-soul
+slide 16: 13.80s  1 photo(s), 32% of the screen, side margin 74px: idk-mountain-to-go
+slide 17: 14.30s  1 photo(s), 31% of the screen, side margin 74px: idk-choose-peace

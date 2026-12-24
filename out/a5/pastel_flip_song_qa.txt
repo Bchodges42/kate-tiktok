@@ -1,0 +1,22 @@
+46 photos, 17 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.261 -> PASS
+photos: none cropped, stretched, enlarged, overlapping or repeated; gaps equal -> PASS
+
+slide 1:  0.00s  1 photo(s), 55% of the screen, side margin 74px: a5-roses-in-green-window
+slide 2:  0.97s  1 photo(s), 31% of the screen, side margin 74px: a5-cat-orchid-window
+slide 3:  1.43s  6 photo(s), 61% of the screen, side margin 125px: a5-agapanthus-bouquet, a5-carved-wardrobe, a5-pink-silk-street, a5-brass-door-handle, a5-bird-prints-bed, a5-crochet-dress
+slide 4:  3.33s  1 photo(s), 53% of the screen, side margin 74px: a5-black-cat-pink-sofa
+slide 5:  3.80s  4 photo(s), 49% of the screen, side margin 74px: a5-striped-suede-boots, a5-peony-tea-tray, a5-stained-glass-sunlight, a5-armful-of-bottles
+slide 6:  5.20s  1 photo(s), 42% of the screen, side margin 74px: a5-cosy-veranda
+slide 7:  5.70s  1 photo(s), 31% of the screen, side margin 74px: a5-gold-flats-blue-rug
+slide 8:  6.17s  6 photo(s), 43% of the screen, side margin 74px: a5-lace-tablecloth-journal, a5-plant-window-seat, a5-bags-on-door, a5-magazine-table, a5-green-wall-desk, a5-swan-gallery-wall
+slide 9:  8.03s  1 photo(s), 36% of the screen, side margin 74px: a5-green-range-kitchen
+slide 10:  8.50s  3 photo(s), 54% of the screen, side margin 161px: a5-black-cat-jeans, a5-heather-hills, a5-lace-skirt
+slide 11:  9.40s  3 photo(s), 61% of the screen, side margin 74px: a5-bouquet-bag-picnic-table, a5-wine-green-jumper, a5-pink-lamp
+slide 12: 10.53s  1 photo(s), 38% of the screen, side margin 74px: a5-olive-belt
+slide 13: 10.90s  6 photo(s), 61% of the screen, side margin 122px: a5-olive-chiffon-top, a5-lilac-peony-vase, a5-candles-in-bottles, a5-plum-fur-coats, a5-pink-ruffle-blouse, a5-painted-screen-boots
+slide 14: 12.30s  4 photo(s), 38% of the screen, side margin 74px: a5-green-mules, a5-weeping-cherry, a5-ramen-steam, a5-kitchen-bouquet
+slide 15: 13.03s  3 photo(s), 65% of the screen, side margin 74px: a5-dog-coloured-glass-doors, a5-crochet-hangers, a5-buckle-heels
+slide 16: 13.80s  3 photo(s), 32% of the screen, side margin 74px: a5-studded-green-boot, a5-lilies-window-candle, a5-wine-lace-top
+slide 17: 14.30s  1 photo(s), 56% of the screen, side margin 74px: a5-stained-glass-front-door

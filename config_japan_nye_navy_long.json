@@ -1,0 +1,298 @@
+{
+ "_comment": "Japan NYE, long version (Kate: at least 18 s). Pink Tokyo photos still to go first once available.",
+ "name": "japan-nye",
+ "version": "navy_grids_long_150",
+ "bpm": 150,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "safe": [
+  60,
+  130,
+  960,
+  1660
+ ],
+ "_safe": "Kate: bigger photos and slimmer margins, but not the whole screen: 60 px at the sides, block centred on the screen",
+ "background": "#141A3C",
+ "border": {
+  "px": 3,
+  "color": "#F4EBDD"
+ },
+ "gap_px": 18,
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.0,
+  "grain": 2.0,
+  "grain_seed": 12
+ },
+ "images_dir": "images",
+ "images": {
+  "jp-lantern-festival-dance": {},
+  "jp-shibuya-sign-night": {},
+  "jp-shinjuku-neon-street": {},
+  "jp-laughing-sushi-chefs": {},
+  "jp-lantern-castle-float": {},
+  "jp-giant-tuna-nigiri": {},
+  "jp-snowy-shinjuku-street": {},
+  "jp-sake-tasting-flight": {},
+  "jp-hot-pot-grill": {},
+  "jp-fuji-over-konbini": {},
+  "jp-nara-deer-stone-lanterns": {},
+  "jp-tea-ceremony-pour": {},
+  "jp-kyoto-teahouse": {},
+  "jp-fuji-view-couple": {},
+  "jp-snowy-vending-machines": {},
+  "jp-osaka-lantern-signs": {},
+  "jp-snowy-ryokan-window": {},
+  "jp-sushi-platter": {},
+  "jp-ramen-cat-hat": {},
+  "jp-snow-monkeys-onsen": {},
+  "jp-lantern-alley": {},
+  "jp-bento-grid": {},
+  "jp-konbini-drinks": {},
+  "jp-omiyage-masks-wall": {},
+  "jp-snow-view-onsen": {},
+  "jp-pagoda-dinner-counter": {},
+  "jp-solo-ramen-booth": {},
+  "jp-ryokan-futon": {},
+  "jp-tokyo-stamp-journal": {},
+  "jp-koi-pond": {},
+  "jp-new-year-osechi-spread": {},
+  "jp-rainy-shinjuku-crossing": {},
+  "jp-shinjuku-crossing-night": {},
+  "jp-candied-fruit-stall": {},
+  "jp-kimono-fireworks": {}
+ },
+ "soft_sources": {},
+ "_timeline": "150 BPM, one photo a beat, hard cuts, 48 beats = 19.2 s.",
+ "pages": [
+  {
+   "layout": "tree",
+   "images": [
+    "jp-lantern-festival-dance",
+    "jp-shibuya-sign-night",
+    "jp-shinjuku-neon-street"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beat": 0,
+   "beats": 4,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-laughing-sushi-chefs",
+    "jp-lantern-castle-float",
+    "jp-giant-tuna-nigiri"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    2
+   ],
+   "beat": 4,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-snowy-shinjuku-street",
+    "jp-sake-tasting-flight",
+    "jp-hot-pot-grill",
+    "jp-fuji-over-konbini"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 9,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-nara-deer-stone-lanterns",
+    "jp-tea-ceremony-pour",
+    "jp-kyoto-teahouse"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    2
+   ],
+   "beat": 14,
+   "beats": 4,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-fuji-view-couple",
+    "jp-snowy-vending-machines",
+    "jp-osaka-lantern-signs",
+    "jp-snowy-ryokan-window"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 18,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-sushi-platter",
+    "jp-ramen-cat-hat",
+    "jp-snow-monkeys-onsen"
+   ],
+   "tree": [
+    "v",
+    0,
+    [
+     "h",
+     1,
+     2
+    ]
+   ],
+   "beat": 23,
+   "beats": 4,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-lantern-alley",
+    "jp-bento-grid",
+    "jp-konbini-drinks",
+    "jp-omiyage-masks-wall"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 27,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-snow-view-onsen",
+    "jp-pagoda-dinner-counter",
+    "jp-solo-ramen-booth",
+    "jp-ryokan-futon"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 32,
+   "beats": 6,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-tokyo-stamp-journal",
+    "jp-koi-pond",
+    "jp-new-year-osechi-spread",
+    "jp-rainy-shinjuku-crossing"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beat": 38,
+   "beats": 5,
+   "build": true
+  },
+  {
+   "layout": "tree",
+   "images": [
+    "jp-shinjuku-crossing-night",
+    "jp-candied-fruit-stall",
+    "jp-kimono-fireworks"
+   ],
+   "tree": [
+    "h",
+    [
+     "v",
+     0,
+     1
+    ],
+    2
+   ],
+   "beat": 43,
+   "beats": 5,
+   "build": true
+  }
+ ]
+}

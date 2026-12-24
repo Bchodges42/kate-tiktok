@@ -1,0 +1,53 @@
+35 cuts, 35 photos, 150 BPM, 19.20 s, 1080x1920 @ 30 fps
+beat sync: worst cut 0.00 frames off its beat -> PASS
+hard cuts only: max change between held frames 0.009 -> PASS
+photos per page: 3, 3, 4, 3, 4, 3, 4, 4, 4, 3 -> PASS (never more than 4)
+every page centred in the safe area (within 1 px), rows/columns equal, gaps equal, no crop, no stretch, no upscale, no repeats -> PASS
+soft sources kept small enough to look sharp -> PASS
+
+page 1 (tree, 3 photos) beats 0-4: centre offset (+0, +0) px, largest shown at 76% of its own pixels, 57% of the screen, margins 60 px sides / 317 px top
+page 2 (tree, 3 photos) beats 4-9: centre offset (+0, +0) px, largest shown at 80% of its own pixels, 61% of the screen, margins 60 px sides / 270 px top
+page 3 (tree, 4 photos) beats 9-14: centre offset (+0, +0) px, largest shown at 52% of its own pixels, 56% of the screen, margins 60 px sides / 325 px top
+page 4 (tree, 3 photos) beats 14-18: centre offset (+0, +0) px, largest shown at 63% of its own pixels, 57% of the screen, margins 60 px sides / 317 px top
+page 5 (tree, 4 photos) beats 18-23: centre offset (+0, +0) px, largest shown at 65% of its own pixels, 55% of the screen, margins 60 px sides / 335 px top
+page 6 (tree, 3 photos) beats 23-27: centre offset (+0, +0) px, largest shown at 61% of its own pixels, 61% of the screen, margins 60 px sides / 277 px top
+page 7 (tree, 4 photos) beats 27-32: centre offset (+0, +0) px, largest shown at 63% of its own pixels, 56% of the screen, margins 60 px sides / 325 px top
+page 8 (tree, 4 photos) beats 32-38: centre offset (+0, +0) px, largest shown at 80% of its own pixels, 49% of the screen, margins 60 px sides / 400 px top
+page 9 (tree, 4 photos) beats 38-43: centre offset (+0, +0) px, largest shown at 63% of its own pixels, 56% of the screen, margins 60 px sides / 325 px top
+page 10 (tree, 3 photos) beats 43-48: centre offset (+0, +0) px, largest shown at 80% of its own pixels, 44% of the screen, margins 60 px sides / 461 px top
+
+ 1.   0.00s  page 1  jp-lantern-festival-dance
+ 2.   0.40s  page 1  jp-lantern-festival-dance, jp-shibuya-sign-night
+ 3.   0.80s  page 1  jp-lantern-festival-dance, jp-shibuya-sign-night, jp-shinjuku-neon-street
+ 4.   1.60s  page 2  jp-laughing-sushi-chefs
+ 5.   2.00s  page 2  jp-laughing-sushi-chefs, jp-lantern-castle-float
+ 6.   2.40s  page 2  jp-laughing-sushi-chefs, jp-lantern-castle-float, jp-giant-tuna-nigiri
+ 7.   3.60s  page 3  jp-snowy-shinjuku-street
+ 8.   4.00s  page 3  jp-snowy-shinjuku-street, jp-sake-tasting-flight
+ 9.   4.40s  page 3  jp-snowy-shinjuku-street, jp-sake-tasting-flight, jp-hot-pot-grill
+10.   4.80s  page 3  jp-snowy-shinjuku-street, jp-sake-tasting-flight, jp-hot-pot-grill, jp-fuji-over-konbini
+11.   5.60s  page 4  jp-nara-deer-stone-lanterns
+12.   6.00s  page 4  jp-nara-deer-stone-lanterns, jp-tea-ceremony-pour
+13.   6.40s  page 4  jp-nara-deer-stone-lanterns, jp-tea-ceremony-pour, jp-kyoto-teahouse
+14.   7.20s  page 5  jp-fuji-view-couple
+15.   7.60s  page 5  jp-fuji-view-couple, jp-snowy-vending-machines
+16.   8.00s  page 5  jp-fuji-view-couple, jp-snowy-vending-machines, jp-osaka-lantern-signs
+17.   8.40s  page 5  jp-fuji-view-couple, jp-snowy-vending-machines, jp-osaka-lantern-signs, jp-snowy-ryokan-window
+18.   9.20s  page 6  jp-sushi-platter
+19.   9.60s  page 6  jp-sushi-platter, jp-ramen-cat-hat
+20.  10.00s  page 6  jp-sushi-platter, jp-ramen-cat-hat, jp-snow-monkeys-onsen
+21.  10.80s  page 7  jp-lantern-alley
+22.  11.20s  page 7  jp-lantern-alley, jp-bento-grid
+23.  11.60s  page 7  jp-lantern-alley, jp-bento-grid, jp-konbini-drinks
+24.  12.00s  page 7  jp-lantern-alley, jp-bento-grid, jp-konbini-drinks, jp-omiyage-masks-wall
+25.  12.80s  page 8  jp-snow-view-onsen
+26.  13.20s  page 8  jp-snow-view-onsen, jp-pagoda-dinner-counter
+27.  13.60s  page 8  jp-snow-view-onsen, jp-pagoda-dinner-counter, jp-solo-ramen-booth
+28.  14.00s  page 8  jp-snow-view-onsen, jp-pagoda-dinner-counter, jp-solo-ramen-booth, jp-ryokan-futon
+29.  15.20s  page 9  jp-tokyo-stamp-journal
+30.  15.60s  page 9  jp-tokyo-stamp-journal, jp-koi-pond
+31.  16.00s  page 9  jp-tokyo-stamp-journal, jp-koi-pond, jp-new-year-osechi-spread
+32.  16.40s  page 9  jp-tokyo-stamp-journal, jp-koi-pond, jp-new-year-osechi-spread, jp-rainy-shinjuku-crossing
+33.  17.20s  page 10  jp-shinjuku-crossing-night
+34.  17.60s  page 10  jp-shinjuku-crossing-night, jp-candied-fruit-stall
+35.  18.00s  page 10  jp-shinjuku-crossing-night, jp-candied-fruit-stall, jp-kimono-fireworks
