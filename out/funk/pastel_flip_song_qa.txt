@@ -1,0 +1,28 @@
+43 photos, 19 slides, 40 colour flips, 15.30 s (459 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.019 -> PASS
+photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS
+clips: 3 playing in the finished video -> PASS
+  funk-sponge-dance-clip: on screen 0.90s, peak movement 95.1
+  funk-giraffe-rainbow-clip: on screen 1.27s, peak movement 8.6
+  funk-yellow-dancers-clip: on screen 0.90s, peak movement 29.5
+
+slide 1:  0.00s  1 photo(s), 28% of the screen, side margin 74px: funk-underwater-pink
+slide 2:  0.97s  1 photo(s), 26% of the screen, side margin 110px: funk-sponge-dance-clip
+slide 3:  1.93s  6 photo(s), 61% of the screen, side margin 125px: funk-pink-bed-books, funk-colour-chandelier, funk-pink-room-selfie, funk-yellow-bag-inside, funk-velvet-chair-room, funk-candles-in-bottles
+slide 4:  3.80s  1 photo(s), 31% of the screen, side margin 74px: funk-curlers-kiss
+slide 5:  4.27s  4 photo(s), 48% of the screen, side margin 74px: funk-beet-squares, funk-green-trainers, funk-mountain-pool-collage, funk-striped-pillows
+slide 6:  5.70s  2 photo(s), 42% of the screen, side margin 173px: funk-dalmatian-pink-boots, funk-green-tee-dancer
+slide 7:  6.17s  1 photo(s), 40% of the screen, side margin 74px: funk-five-bright-wigs
+slide 8:  6.63s  2 photo(s), 40% of the screen, side margin 140px: funk-giraffe-rainbow-clip, funk-twister-tights
+slide 9:  8.03s  2 photo(s), 64% of the screen, side margin 129px: funk-shoe-shelf, funk-backstage-crochet
+slide 10:  8.50s  3 photo(s), 32% of the screen, side margin 74px: funk-circle-top-runway, funk-busy-desk, funk-colour-block-house
+slide 11:  9.77s  6 photo(s), 61% of the screen, side margin 124px: funk-gingham-dresser, funk-striped-top-tiles, funk-yellow-tee-floor, funk-velvet-corner, funk-tile-table-magazines, funk-big-eyes-collage
+slide 12: 11.30s  1 photo(s), 24% of the screen, side margin 110px: funk-yellow-dancers-clip
+slide 13: 12.30s  1 photo(s), 26% of the screen, side margin 173px: funk-patterned-tights-row
+slide 14: 12.53s  3 photo(s), 34% of the screen, side margin 74px: funk-patchwork-diamond-top, funk-rainbow-vegetables, funk-gem-heels-confetti
+slide 15: 13.03s  1 photo(s), 38% of the screen, side margin 74px: funk-rings-lace-tights
+slide 16: 13.30s  3 photo(s), 24% of the screen, side margin 115px: funk-painted-elephant, funk-be-happy, funk-striped-skirt-runway
+slide 17: 13.80s  2 photo(s), 64% of the screen, side margin 134px: funk-tights-on-wall, funk-orange-tile-tray
+slide 18: 14.03s  1 photo(s), 48% of the screen, side margin 74px: funk-charm-necklaces
+slide 19: 14.30s  2 photo(s), 32% of the screen, side margin 239px: funk-pink-mane-pony, funk-funkify-your-life
