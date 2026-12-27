@@ -143,7 +143,7 @@ def main():
                 d[box] = 0
             still = max(still, float(d.mean()))
     frozen = [k for k in clips if k not in seen or seen[k][1] < 0.5]
-    rep = [f"{len(used)} photos, {len(cfg['slides'])} slides, {len(F)} colour flips, {N / fps:.2f} s ({len(V)} frames)",
+    rep = [f"{len(used)} photos, {len(cfg['slides'])} slides, {len(F)} {'colour flips' if len(cols) > 1 else 'beats, one plain background'}, {N / fps:.2f} s ({len(V)} frames)",
            f"timing: every frame shows the planned picture, each change on its exact frame -> {'PASS' if not bad and len(V) == N else f'FAIL {bad[:8]}'}",
            f"stillness: max held-frame change {still:.3f} -> {'PASS' if still < 1 else 'FAIL'}",
            "photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS"]

@@ -57,3 +57,4 @@ Chic, calm, Pinterest mood board. It should look like a person with taste laid r
 - Length: at least 18 seconds. Fill it with more photos from the board, not just longer holds.
 - Format Kate sent as a reference (Dec 2026): background flips through 4 flat colours on every beat, photos landing between flips in tidy grids, big singles or moving clips in between, speeding up with the song. That is `flip.py`; take the four colours from the board.
 - Colour flips: Kate asked for pastels over saturated colours on the beach board; start with pastels that match the photos.
+- Bigger alternative to a colour flip: flip.py with a single colour, safe [60,80,960,1760], gap 24, max 4 photos a slide (config_funk_big_photos.json). Aim for about 21 s.

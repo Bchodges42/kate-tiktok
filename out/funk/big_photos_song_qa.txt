@@ -1,0 +1,22 @@
+40 photos, 13 slides, 57 beats, one plain background, 21.17 s (635 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.032 -> PASS
+photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS
+clips: 3 playing in the finished video -> PASS
+  funk-sponge-dance-clip: on screen 1.77s, peak movement 95.9
+  funk-giraffe-rainbow-clip: on screen 1.50s, peak movement 8.8
+  funk-yellow-dancers-clip: on screen 1.27s, peak movement 28.8
+
+slide 1:  0.00s  2 photo(s), 77% of the screen, side margin 60px: funk-curlers-kiss, funk-shoe-shelf
+slide 2:  1.43s  4 photo(s), 69% of the screen, side margin 60px: funk-circle-top-runway, funk-colour-block-house, funk-beet-squares, funk-underwater-pink
+slide 3:  3.33s  4 photo(s), 55% of the screen, side margin 60px: funk-pink-bed-books, funk-colour-chandelier, funk-green-trainers, funk-yellow-bag-inside
+slide 4:  5.20s  2 photo(s), 77% of the screen, side margin 60px: funk-sponge-dance-clip, funk-green-tee-dancer
+slide 5:  7.10s  4 photo(s), 59% of the screen, side margin 60px: funk-patchwork-diamond-top, funk-candles-in-bottles, funk-velvet-corner, funk-striped-skirt-runway
+slide 6:  9.40s  3 photo(s), 58% of the screen, side margin 60px: funk-twister-tights, funk-charm-necklaces, funk-mountain-pool-collage
+slide 7: 10.90s  2 photo(s), 80% of the screen, side margin 60px: funk-giraffe-rainbow-clip, funk-striped-pillows
+slide 8: 12.57s  3 photo(s), 73% of the screen, side margin 60px: funk-pink-room-selfie, funk-orange-tile-tray, funk-rainbow-vegetables
+slide 9: 14.20s  4 photo(s), 70% of the screen, side margin 60px: funk-dalmatian-pink-boots, funk-busy-desk, funk-rainbow-bead-dress, funk-rings-lace-tights
+slide 10: 16.10s  2 photo(s), 72% of the screen, side margin 60px: funk-yellow-dancers-clip, funk-five-bright-wigs
+slide 11: 17.53s  4 photo(s), 54% of the screen, side margin 60px: funk-gingham-dresser, funk-striped-top-tiles, funk-petal-dress-runway, funk-tile-table-magazines
+slide 12: 18.90s  3 photo(s), 58% of the screen, side margin 60px: funk-yellow-tee-floor, funk-velvet-chair-room, funk-tights-on-wall
+slide 13: 19.90s  3 photo(s), 64% of the screen, side margin 60px: funk-pink-mane-pony, funk-funkify-your-life, funk-backstage-crochet
