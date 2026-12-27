@@ -1,0 +1,26 @@
+44 photos, 18 slides, 57 colour flips, 21.17 s (635 frames)
+timing: every frame shows the planned picture, each change on its exact frame -> PASS
+stillness: max held-frame change 0.096 -> PASS
+photos: no still enlarged, none stretched, overlapping or repeated; gaps equal -> PASS
+clips: 2 playing in the finished video -> PASS
+  sth-girls-running-clip: on screen 2.20s, peak movement 25.3
+  sth-lake-ripples-clip: on screen 1.73s, peak movement 13.3
+
+slide 1:  0.00s  1 photo(s), 52% of the screen, side margin 74px: sth-boot-on-horse
+slide 2:  0.97s  1 photo(s), 20% of the screen, side margin 106px: sth-girls-running-clip
+slide 3:  3.33s  6 photo(s), 61% of the screen, side margin 125px: sth-berries-on-bench, sth-deer-at-dawn, sth-bamboo-path, sth-muddy-shoes, sth-heart-of-dixie-shop, sth-woodland-creek
+slide 4:  5.70s  1 photo(s), 28% of the screen, side margin 74px: sth-red-dirt-road
+slide 5:  6.17s  4 photo(s), 39% of the screen, side margin 74px: sth-taco-casa-sign, sth-open-drawers, sth-kudzu-road, sth-taco-casa-meal
+slide 6:  8.03s  1 photo(s), 52% of the screen, side margin 74px: sth-elephant-sunset
+slide 7:  8.97s  3 photo(s), 64% of the screen, side margin 100px: sth-roll-tide-bridge, sth-still-lake, sth-chickens
+slide 8: 10.53s  1 photo(s), 38% of the screen, side margin 130px: sth-dolly-in-stripes
+slide 9: 11.30s  6 photo(s), 43% of the screen, side margin 74px: sth-deer-crossing, sth-main-street, sth-go-to-church-sign, sth-green-creek, sth-dog-on-farm-road, sth-five-and-dime
+slide 10: 13.03s  2 photo(s), 32% of the screen, side margin 173px: sth-lake-ripples-clip, sth-sunlit-fence
+slide 11: 14.97s  3 photo(s), 35% of the screen, side margin 74px: sth-dime-store, sth-lake-dock, sth-tuscaloosa-sign
+slide 12: 16.37s  1 photo(s), 31% of the screen, side margin 74px: sth-waterfall-swimmers
+slide 13: 16.87s  4 photo(s), 31% of the screen, side margin 74px: sth-dirt-road-puddle, sth-bama-marquee, sth-campus-bell-tower, sth-sweet-home-alabama
+slide 14: 17.90s  2 photo(s), 40% of the screen, side margin 180px: sth-old-theater, sth-big-dawg
+slide 15: 18.67s  2 photo(s), 27% of the screen, side margin 74px: sth-marching-band-steps, sth-autumn-canyon
+slide 16: 19.17s  4 photo(s), 29% of the screen, side margin 74px: sth-riverwalk-path, sth-dappled-skin, sth-blurry-sweet-home-sign, sth-park-bridge
+slide 17: 19.90s  1 photo(s), 56% of the screen, side margin 74px: sth-autumn-river
+slide 18: 20.17s  1 photo(s), 56% of the screen, side margin 74px: sth-alabama-the-beautiful

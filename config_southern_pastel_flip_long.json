@@ -1,0 +1,396 @@
+{
+ "_comment": "Colour-flip edit for flip.py. Kate's southern-childhood board: 2 moving clips play in their boxes. Lengthened song.",
+ "name": "southern-childhood",
+ "version": "pastel_flip_long_song",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "song": "audio/flip_song_long.wav",
+ "colors": [
+  "#F6D2B5",
+  "#CFDDBE",
+  "#F8EAB6",
+  "#C9DEE8"
+ ],
+ "_colors": "southern sunset pastels: peach, sage, butter, faded sky",
+ "safe": [
+  74,
+  130,
+  932,
+  1660
+ ],
+ "gap_px": 36,
+ "beat_frames": [
+  0,
+  15,
+  29,
+  43,
+  58,
+  72,
+  86,
+  100,
+  114,
+  128,
+  142,
+  156,
+  171,
+  185,
+  199,
+  213,
+  227,
+  241,
+  255,
+  269,
+  282,
+  293,
+  304,
+  316,
+  327,
+  339,
+  350,
+  361,
+  369,
+  377,
+  391,
+  404,
+  415,
+  426,
+  438,
+  449,
+  461,
+  472,
+  483,
+  491,
+  498,
+  506,
+  515,
+  526,
+  537,
+  545,
+  552,
+  560,
+  567,
+  575,
+  582,
+  590,
+  597,
+  605,
+  612,
+  620,
+  627
+ ],
+ "end_frame": 635,
+ "_timing": "song lengthened with extend_song.py --joins 29:18,31:25 from config_idk_pastel_flip.json; beats follow it",
+ "grade": {
+  "warmth": 0.02,
+  "lift": 4,
+  "saturation": 1.02,
+  "grain": 1.6,
+  "grain_seed": 14
+ },
+ "images_dir": "images",
+ "images": {
+  "sth-boot-on-horse": {},
+  "sth-girls-running-clip": {},
+  "sth-berries-on-bench": {},
+  "sth-deer-at-dawn": {},
+  "sth-bamboo-path": {},
+  "sth-muddy-shoes": {},
+  "sth-heart-of-dixie-shop": {},
+  "sth-woodland-creek": {},
+  "sth-red-dirt-road": {},
+  "sth-taco-casa-sign": {},
+  "sth-open-drawers": {},
+  "sth-kudzu-road": {},
+  "sth-taco-casa-meal": {},
+  "sth-elephant-sunset": {},
+  "sth-roll-tide-bridge": {},
+  "sth-still-lake": {},
+  "sth-chickens": {},
+  "sth-dolly-in-stripes": {},
+  "sth-deer-crossing": {},
+  "sth-main-street": {},
+  "sth-go-to-church-sign": {},
+  "sth-green-creek": {},
+  "sth-dog-on-farm-road": {},
+  "sth-five-and-dime": {},
+  "sth-lake-ripples-clip": {},
+  "sth-sunlit-fence": {},
+  "sth-dime-store": {},
+  "sth-lake-dock": {},
+  "sth-tuscaloosa-sign": {},
+  "sth-waterfall-swimmers": {},
+  "sth-dirt-road-puddle": {},
+  "sth-bama-marquee": {},
+  "sth-campus-bell-tower": {},
+  "sth-sweet-home-alabama": {},
+  "sth-old-theater": {},
+  "sth-big-dawg": {},
+  "sth-marching-band-steps": {},
+  "sth-autumn-canyon": {},
+  "sth-riverwalk-path": {},
+  "sth-dappled-skin": {},
+  "sth-blurry-sweet-home-sign": {},
+  "sth-park-bridge": {},
+  "sth-autumn-river": {},
+  "sth-alabama-the-beautiful": {}
+ },
+ "slides": [
+  {
+   "images": [
+    "sth-boot-on-horse"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "sth-girls-running-clip"
+   ],
+   "tree": 0,
+   "beats": 5,
+   "max_w": 868
+  },
+  {
+   "images": [
+    "sth-berries-on-bench",
+    "sth-deer-at-dawn",
+    "sth-bamboo-path",
+    "sth-muddy-shoes",
+    "sth-heart-of-dixie-shop",
+    "sth-woodland-creek"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 5
+  },
+  {
+   "images": [
+    "sth-red-dirt-road"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "sth-taco-casa-sign",
+    "sth-open-drawers",
+    "sth-kudzu-road",
+    "sth-taco-casa-meal"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "sth-elephant-sunset"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "sth-roll-tide-bridge",
+    "sth-still-lake",
+    "sth-chickens"
+   ],
+   "tree": [
+    "v",
+    0,
+    1,
+    2
+   ],
+   "beats": 4,
+   "max_w": 880
+  },
+  {
+   "images": [
+    "sth-dolly-in-stripes"
+   ],
+   "tree": 0,
+   "beats": 2,
+   "max_w": 820
+  },
+  {
+   "images": [
+    "sth-deer-crossing",
+    "sth-main-street",
+    "sth-go-to-church-sign",
+    "sth-green-creek",
+    "sth-dog-on-farm-road",
+    "sth-five-and-dime"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ],
+    [
+     "h",
+     4,
+     5
+    ]
+   ],
+   "beats": 5
+  },
+  {
+   "images": [
+    "sth-lake-ripples-clip",
+    "sth-sunlit-fence"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 5,
+   "max_w": 734
+  },
+  {
+   "images": [
+    "sth-dime-store",
+    "sth-lake-dock",
+    "sth-tuscaloosa-sign"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2
+    ]
+   ],
+   "beats": 4
+  },
+  {
+   "images": [
+    "sth-waterfall-swimmers"
+   ],
+   "tree": 0,
+   "beats": 2
+  },
+  {
+   "images": [
+    "sth-dirt-road-puddle",
+    "sth-bama-marquee",
+    "sth-campus-bell-tower",
+    "sth-sweet-home-alabama"
+   ],
+   "tree": [
+    "h",
+    0,
+    [
+     "v",
+     1,
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "sth-old-theater",
+    "sth-big-dawg"
+   ],
+   "tree": [
+    "v",
+    0,
+    1
+   ],
+   "beats": 3,
+   "max_w": 720
+  },
+  {
+   "images": [
+    "sth-marching-band-steps",
+    "sth-autumn-canyon"
+   ],
+   "tree": [
+    "h",
+    0,
+    1
+   ],
+   "beats": 2
+  },
+  {
+   "images": [
+    "sth-riverwalk-path",
+    "sth-dappled-skin",
+    "sth-blurry-sweet-home-sign",
+    "sth-park-bridge"
+   ],
+   "tree": [
+    "v",
+    [
+     "h",
+     0,
+     1
+    ],
+    [
+     "h",
+     2,
+     3
+    ]
+   ],
+   "beats": 3
+  },
+  {
+   "images": [
+    "sth-autumn-river"
+   ],
+   "tree": 0,
+   "beats": 1
+  },
+  {
+   "images": [
+    "sth-alabama-the-beautiful"
+   ],
+   "tree": 0,
+   "beats": 4
+  }
+ ],
+ "clip_scale": 2,
+ "not_used": {
+  "pins 19, 45": "400 px or less, too soft",
+  "pins 1, 11, 22": "no room; similar road sign, kudzu and bridge photos used"
+ }
+}
